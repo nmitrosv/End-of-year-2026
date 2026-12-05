@@ -1,0 +1,45 @@
+name: Respaldar la Google Sheet en el Excel del repo
+
+# Copia el contenido de la hoja en vivo a data/quindio.xlsx y data/db.json,
+# para que el Excel del repositorio quede siempre al día.
+# Requiere la variable del repositorio API_URL (Settings > Secrets and variables
+# > Actions > Variables) con la URL del Apps Script.
+
+on:
+  schedule:
+    - cron: "17 */3 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  respaldar:
+    if: ${{ vars.API_URL != '' }}
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Descargar la hoja y generar el Excel
+        env:
+          API_URL: ${{ vars.API_URL }}
+        run: |
+          pip install --quiet openpyxl
+          curl -fsSL "${API_URL}?accion=todo" -o /tmp/hoja.json
+          python -c "import json,sys; d=json.load(open('/tmp/hoja.json')); sys.exit(0 if d.get('ok') else 'La API respondió con error')"
+          python scripts/json_a_excel.py /tmp/hoja.json data/quindio.xlsx
+          python scripts/excel_a_json.py data/quindio.xlsx data/db.json
+      - name: Guardar si hubo cambios
+        run: |
+          if git diff --quiet -- data/db.json; then
+            echo "Sin cambios en la hoja."
+            git checkout -- data/quindio.xlsx
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/quindio.xlsx data/db.json
+          git commit -m "Respaldo automático de la Google Sheet"
+          git push

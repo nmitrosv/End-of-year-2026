@@ -1,0 +1,42 @@
+name: Publicar en GitHub Pages
+
+on:
+  push:
+    branches: [main, "claude/sweet-cori-imkj2c"]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: true
+
+jobs:
+  publicar:
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deploy.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Generar data/db.json desde el Excel
+        run: |
+          pip install --quiet openpyxl
+          python scripts/excel_a_json.py data/quindio.xlsx data/db.json
+      - name: Armar el sitio
+        run: |
+          mkdir -p _sitio
+          cp -r index.html css js assets data _sitio/
+          touch _sitio/.nojekyll
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: _sitio
+      - id: deploy
+        uses: actions/deploy-pages@v4

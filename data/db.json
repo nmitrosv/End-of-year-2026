@@ -1,0 +1,1490 @@
+{
+ "Dias": [
+  {
+   "id": "2026-12-27",
+   "etiqueta": "Domingo 27 de diciembre",
+   "corto": "Dom 27",
+   "nota": "llegada 3:00 p. m. · solo snack y cena"
+  },
+  {
+   "id": "2026-12-28",
+   "etiqueta": "Lunes 28 de diciembre",
+   "corto": "Lun 28",
+   "nota": ""
+  },
+  {
+   "id": "2026-12-29",
+   "etiqueta": "Martes 29 de diciembre",
+   "corto": "Mar 29",
+   "nota": ""
+  },
+  {
+   "id": "2026-12-30",
+   "etiqueta": "Miércoles 30 de diciembre",
+   "corto": "Mié 30",
+   "nota": ""
+  },
+  {
+   "id": "2026-12-31",
+   "etiqueta": "Jueves 31 de diciembre",
+   "corto": "Jue 31",
+   "nota": "cena de fin de año"
+  },
+  {
+   "id": "2027-01-01",
+   "etiqueta": "Viernes 1 de enero",
+   "corto": "Vie 1",
+   "nota": ""
+  },
+  {
+   "id": "2027-01-02",
+   "etiqueta": "Sábado 2 de enero",
+   "corto": "Sáb 2",
+   "nota": ""
+  },
+  {
+   "id": "2027-01-03",
+   "etiqueta": "Domingo 3 de enero",
+   "corto": "Dom 3",
+   "nota": "salida 11:00 a. m. · solo desayuno"
+  }
+ ],
+ "Menu": [
+  {
+   "id": "m01",
+   "dia": "2026-12-27",
+   "comida": "snack",
+   "personas": 23,
+   "restaurante": false,
+   "plato": "Empanadas de papa y carne con ají suave",
+   "detalle": "Bienvenida en la tarde. Se compran listas congeladas: solo descongelar y freír u hornear. Acompañar con limonada o jugo natural. Para 23 personas (incluye a las señoras de servicio)."
+  },
+  {
+   "id": "m02",
+   "dia": "2026-12-27",
+   "comida": "cena",
+   "personas": 21,
+   "restaurante": false,
+   "plato": "Pechuga a la plancha con arroz, patacones y ensalada",
+   "detalle": "Cena de llegada, ligera y rápida de montar. Arroz blanco, patacón de plátano verde y ensalada verde con tomate. Para 21 personas (sin señoras de servicio)."
+  },
+  {
+   "id": "m03",
+   "dia": "2026-12-28",
+   "comida": "desayuno",
+   "personas": 23,
+   "restaurante": false,
+   "plato": "Huevos pericos con arepa y queso",
+   "detalle": "Siempre: huevos, fruta del día, pan, arepas, jugo de naranja natural, café o té y agua. Para 23 personas."
+  },
+  {
+   "id": "m04",
+   "dia": "2026-12-28",
+   "comida": "almuerzo",
+   "personas": 23,
+   "restaurante": false,
+   "plato": "Sancocho de pollo con arroz y aguacate",
+   "detalle": "Olla grande: pollo, yuca, papa, plátano y mazorca. Se sirve con arroz blanco, aguacate y ají suave aparte. Para 23 personas."
+  },
+  {
+   "id": "m05",
+   "dia": "2026-12-28",
+   "comida": "snack",
+   "personas": 23,
+   "restaurante": false,
+   "plato": "Fruta picada con queso y bocadillo",
+   "detalle": "Papaya, piña y mango en trozos, con queso campesino y bocadillo veleño. Para 23 personas (incluye a las señoras de servicio)."
+  },
+  {
+   "id": "m06",
+   "dia": "2026-12-28",
+   "comida": "cena",
+   "personas": 21,
+   "restaurante": false,
+   "plato": "Sopa de lentejas con pollo desmechado y arepa",
+   "detalle": "Cena ligera: sopa de lentejas con pollo desmechado y verduras, arepa con queso. Aquí se usan las lentejas de la lista de compras. Para 21 personas."
+  },
+  {
+   "id": "m07",
+   "dia": "2026-12-29",
+   "comida": "desayuno",
+   "personas": 23,
+   "restaurante": false,
+   "plato": "Huevos revueltos con maíz tierno",
+   "detalle": "Siempre: huevos, fruta del día, pan, arepas, jugo de naranja natural, café o té y agua. Para 23 personas."
+  },
+  {
+   "id": "m08",
+   "dia": "2026-12-29",
+   "comida": "almuerzo",
+   "personas": 23,
+   "restaurante": false,
+   "plato": "Arroz con pollo y ensalada de la casa",
+   "detalle": "Un solo caldero grande, fácil para dos cocineras. Ensalada de lechuga, tomate, zanahoria y pepino. Para 23 personas."
+  },
+  {
+   "id": "m09",
+   "dia": "2026-12-29",
+   "comida": "snack",
+   "personas": 23,
+   "restaurante": false,
+   "plato": "Deditos de queso horneados con chocolate",
+   "detalle": "Deditos de queso listos congelados, solo hornear o freír, con chocolate caliente. Para 23 personas (incluye a las señoras de servicio)."
+  },
+  {
+   "id": "m10",
+   "dia": "2026-12-29",
+   "comida": "cena",
+   "personas": 21,
+   "restaurante": false,
+   "plato": "Cena ligera: tacos de pollo desmechado con queso",
+   "detalle": "Cena ligera: tortillas de maíz para hacer tacos de pollo desmechado con queso, guacamole, tomate, cebolla encurtida (con limón) y salsa de sour cream. Cada quien arma sus tacos. Para 21 personas."
+  },
+  {
+   "id": "m11",
+   "dia": "2026-12-30",
+   "comida": "desayuno",
+   "personas": 23,
+   "restaurante": false,
+   "plato": "Huevos fritos con arepa y queso",
+   "detalle": "Siempre: huevos, fruta del día, pan, arepas, jugo de naranja natural, café o té y agua. Para 23 personas."
+  },
+  {
+   "id": "m12",
+   "dia": "2026-12-30",
+   "comida": "almuerzo",
+   "personas": 23,
+   "restaurante": false,
+   "plato": "Bandeja paisa",
+   "detalle": "Plato fuerte de la semana, SOLO en almuerzo por lo pesado: fríjoles, arroz, carne molida, chicharrón, huevo frito, tajadas de plátano maduro, arepa y aguacate. Guardar fríjoles para el calentado del 31. Para 23 personas."
+  },
+  {
+   "id": "m13",
+   "dia": "2026-12-30",
+   "comida": "snack",
+   "personas": 23,
+   "restaurante": false,
+   "plato": "Pandebonos con café",
+   "detalle": "Pandebonos listos (se compran hechos, solo calentar) y café de la región. Para 23 personas (incluye a las señoras de servicio)."
+  },
+  {
+   "id": "m14",
+   "dia": "2026-12-30",
+   "comida": "cena",
+   "personas": 21,
+   "restaurante": false,
+   "plato": "Sopa ligera de verduras con pollo desmechado, arepa con queso y fruta picada",
+   "detalle": "Cena ligera después de la bandeja paisa del almuerzo: sopa de verduras (zanahoria, habichuela, arveja y demás verduras para sopas de la lista) con un poco de pollo desmechado de la bandeja, arepa con queso y fruta picada. Sin papa ni arroz extra. Para 21 personas."
+  },
+  {
+   "id": "m15",
+   "dia": "2026-12-31",
+   "comida": "desayuno",
+   "personas": 23,
+   "restaurante": false,
+   "plato": "Calentado de fríjoles con huevo",
+   "detalle": "Calentado con los fríjoles del 30, huevo frito o revuelto, arepa y queso. Siempre: huevos, fruta del día, pan, arepas, jugo de naranja natural, café o té y agua. Para 23 personas."
+  },
+  {
+   "id": "m16",
+   "dia": "2026-12-31",
+   "comida": "almuerzo",
+   "personas": 23,
+   "restaurante": false,
+   "plato": "Tilapia a la plancha con arroz, patacón y ensalada",
+   "detalle": "Pescado sencillo a la plancha con limón. Almuerzo ligero a propósito: en la noche es la cena de fin de año. Para 23 personas."
+  },
+  {
+   "id": "m17",
+   "dia": "2026-12-31",
+   "comida": "snack",
+   "personas": 23,
+   "restaurante": false,
+   "plato": "Mini empanadas y jugo natural",
+   "detalle": "Snack temprano y ligero para llegar con hambre a la cena de fin de año. Las empanadas se compran listas congeladas. Para 23 personas (incluye a las señoras de servicio)."
+  },
+  {
+   "id": "m18",
+   "dia": "2026-12-31",
+   "comida": "cena",
+   "personas": 21,
+   "restaurante": false,
+   "plato": "Cena de fin de año: pernil al horno, natilla y buñuelos",
+   "detalle": "Cena especial de Año Nuevo: pernil de cerdo al horno, ensalada de papa, arroz árabe y ensalada verde. Postre: natilla y buñuelos. A medianoche: brindis con vino espumoso o sidra y las 12 uvas por persona. Para 21 personas."
+  },
+  {
+   "id": "m19",
+   "dia": "2027-01-01",
+   "comida": "desayuno",
+   "personas": 23,
+   "restaurante": false,
+   "plato": "Huevos pericos con arepa y queso",
+   "detalle": "Desayuno sin afán después de la trasnochada. Siempre: huevos, fruta del día, pan, arepas, jugo de naranja natural, café o té y agua. Para 23 personas."
+  },
+  {
+   "id": "m20",
+   "dia": "2027-01-01",
+   "comida": "almuerzo",
+   "personas": 23,
+   "restaurante": false,
+   "plato": "Sudado de carne con papa, yuca y arroz",
+   "detalle": "Clásico y rendidor, en olla grande. Con aguacate. Para 23 personas."
+  },
+  {
+   "id": "m21",
+   "dia": "2027-01-01",
+   "comida": "snack",
+   "personas": 23,
+   "restaurante": false,
+   "plato": "Salpicón de frutas",
+   "detalle": "Frutas picadas en jugo de naranja y sandía, bien frío. Para 23 personas (incluye a las señoras de servicio)."
+  },
+  {
+   "id": "m22",
+   "dia": "2027-01-01",
+   "comida": "cena",
+   "personas": 21,
+   "restaurante": false,
+   "plato": "Perros calientes con papas fritas de paquete",
+   "detalle": "Cena informal y sin cocina complicada: perros calientes con salchicha, pan suave, salsa de tomate, mostaza y mayonesa al gusto, acompañados de papas fritas de paquete. Para 21 personas."
+  },
+  {
+   "id": "m23",
+   "dia": "2027-01-02",
+   "comida": "desayuno",
+   "personas": 23,
+   "restaurante": false,
+   "plato": "Huevos revueltos con queso y jamón",
+   "detalle": "Siempre: huevos, fruta del día, pan, arepas, jugo de naranja natural, café o té y agua. Para 23 personas."
+  },
+  {
+   "id": "m24",
+   "dia": "2027-01-02",
+   "comida": "almuerzo",
+   "personas": 23,
+   "restaurante": false,
+   "plato": "Parrillada completa al almuerzo",
+   "detalle": "Plato fuerte del día: carne asada, chorizo, morcilla, plátano maduro asado, papa salada, mazorca y guacamole, con arepas listas. Todo a la parrilla o plancha, sin complicación. Para 23 personas."
+  },
+  {
+   "id": "m25",
+   "dia": "2027-01-02",
+   "comida": "snack",
+   "personas": 23,
+   "restaurante": false,
+   "plato": "Arepitas con hogao y queso, con café",
+   "detalle": "Arepitas listas (se compran hechas, solo calentar) con hogao y queso rallado, con café. Para 23 personas (incluye a las señoras de servicio)."
+  },
+  {
+   "id": "m26",
+   "dia": "2027-01-02",
+   "comida": "cena",
+   "personas": 21,
+   "restaurante": false,
+   "plato": "Mazorcada con sobras de la parrillada",
+   "detalle": "Cena ligera porque el almuerzo fue parrillada: mazorcada con la carne de la parrillada picada en trozos, papa ripio, queso rallado, maíz tierno desgranado y salsa (mayonesa y salsa de tomate de la despensa). Solo calentar y mezclar, sin cocina pesada. Para 21 personas."
+  },
+  {
+   "id": "m27",
+   "dia": "2027-01-03",
+   "comida": "desayuno",
+   "personas": 23,
+   "restaurante": false,
+   "plato": "Huevos al gusto con arepa y queso",
+   "detalle": "Último desayuno antes del check-out de las 11 a. m. Siempre: huevos, fruta del día, pan, arepas, jugo de naranja natural, café o té y agua. Para 23 personas."
+  }
+ ],
+ "Compras": [
+  {
+   "id": "mercar-01",
+   "super": "mercar",
+   "categoria": "Frutas y verduras",
+   "producto": "Plátano verde (para patacones)",
+   "cantidad": "12 kg",
+   "comprado": false,
+   "responsables": "",
+   "comprado_por": "",
+   "actualizado": ""
+  },
+  {
+   "id": "mercar-02",
+   "super": "mercar",
+   "categoria": "Frutas y verduras",
+   "producto": "Plátano maduro (tajadas y bandeja paisa)",
+   "cantidad": "8 kg",
+   "comprado": false,
+   "responsables": "",
+   "comprado_por": "",
+   "actualizado": ""
+  },
+  {
+   "id": "mercar-03",
+   "super": "mercar",
+   "categoria": "Frutas y verduras",
+   "producto": "Papa pastusa (sopas, sudados, ensalada de papa)",
+   "cantidad": "20 kg",
+   "comprado": false,
+   "responsables": "",
+   "comprado_por": "",
+   "actualizado": ""
+  },
+  {
+   "id": "mercar-04",
+   "super": "mercar",
+   "categoria": "Frutas y verduras",
+   "producto": "Papa criolla (snack y parrillada)",
+   "cantidad": "6 kg",
+   "comprado": false,
+   "responsables": "",
+   "comprado_por": "",
+   "actualizado": ""
+  },
+  {
+   "id": "mercar-05",
+   "super": "mercar",
+   "categoria": "Frutas y verduras",
+   "producto": "Yuca (sancocho y sudado)",
+   "cantidad": "8 kg",
+   "comprado": false,
+   "responsables": "",
+   "comprado_por": "",
+   "actualizado": ""
+  },
+  {
+   "id": "mercar-06",
+   "super": "mercar",
+   "categoria": "Frutas y verduras",
+   "producto": "Mazorca tierna (sancocho)",
+   "cantidad": "25 unidades",
+   "comprado": false,
+   "responsables": "",
+   "comprado_por": "",
+   "actualizado": ""
+  },
+  {
+   "id": "mercar-07",
+   "super": "mercar",
+   "categoria": "Frutas y verduras",
+   "producto": "Maíz tierno desgranado (mazorcada del 2 de enero)",
+   "cantidad": "3 kg",
+   "comprado": false,
+   "responsables": "",
+   "comprado_por": "",
+   "actualizado": ""
+  },
+  {
+   "id": "mercar-08",
+   "super": "mercar",
+   "categoria": "Frutas y verduras",
+   "producto": "Naranjas para jugo (7 desayunos x 23)",
+   "cantidad": "25 kg",
+   "comprado": false,
+   "responsables": "",
+   "comprado_por": "",
+   "actualizado": ""
+  },
+  {
+   "id": "mercar-09",
+   "super": "mercar",
+   "categoria": "Frutas y verduras",
+   "producto": "Fruta para desayuno y snacks (papaya, piña, mango, sandía, banano)",
+   "cantidad": "20 kg surtida",
+   "comprado": false,
+   "responsables": "",
+   "comprado_por": "",
+   "actualizado": ""
+  },
+  {
+   "id": "mercar-10",
+   "super": "mercar",
+   "categoria": "Frutas y verduras",
+   "producto": "Aguacates",
+   "cantidad": "30 unidades",
+   "comprado": false,
+   "responsables": "",
+   "comprado_por": "",
+   "actualizado": ""
+  },
+  {
+   "id": "mercar-11",
+   "super": "mercar",
+   "categoria": "Frutas y verduras",
+   "producto": "Tomate chonto (hogao, pericos, ensaladas)",
+   "cantidad": "10 kg",
+   "comprado": false,
+   "responsables": "",
+   "comprado_por": "",
+   "actualizado": ""
+  },
+  {
+   "id": "mercar-12",
+   "super": "mercar",
+   "categoria": "Frutas y verduras",
+   "producto": "Cebolla larga y cebolla cabezona",
+   "cantidad": "6 kg de cada una",
+   "comprado": false,
+   "responsables": "",
+   "comprado_por": "",
+   "actualizado": ""
+  },
+  {
+   "id": "mercar-13",
+   "super": "mercar",
+   "categoria": "Frutas y verduras",
+   "producto": "Zanahoria, habichuela, arveja y verduras para sopas y cremas",
+   "cantidad": "10 kg surtidas",
+   "comprado": false,
+   "responsables": "",
+   "comprado_por": "",
+   "actualizado": ""
+  },
+  {
+   "id": "mercar-14",
+   "super": "mercar",
+   "categoria": "Frutas y verduras",
+   "producto": "Lechuga, pepino y hierbas (cilantro, perejil)",
+   "cantidad": "6 kg + 4 atados",
+   "comprado": false,
+   "responsables": "",
+   "comprado_por": "",
+   "actualizado": ""
+  },
+  {
+   "id": "mercar-15",
+   "super": "mercar",
+   "categoria": "Frutas y verduras",
+   "producto": "Limones",
+   "cantidad": "5 kg",
+   "comprado": false,
+   "responsables": "",
+   "comprado_por": "",
+   "actualizado": ""
+  },
+  {
+   "id": "mercar-16",
+   "super": "mercar",
+   "categoria": "Frutas y verduras",
+   "producto": "Uvas para el brindis (12 por persona)",
+   "cantidad": "3 kg (≈ 260 uvas)",
+   "comprado": false,
+   "responsables": "",
+   "comprado_por": "",
+   "actualizado": ""
+  },
+  {
+   "id": "mercar-17",
+   "super": "mercar",
+   "categoria": "Frutas y verduras",
+   "producto": "Ajo",
+   "cantidad": "1 kg",
+   "comprado": false,
+   "responsables": "",
+   "comprado_por": "",
+   "actualizado": ""
+  },
+  {
+   "id": "exito-01",
+   "super": "exito",
+   "categoria": "Lácteos y huevos",
+   "producto": "Huevos (7 desayunos x 23 pers. x 2 + extras de bandeja y calentado)",
+   "cantidad": "12 cubetas de 30",
+   "comprado": false,
+   "responsables": "",
+   "comprado_por": "",
+   "actualizado": ""
+  },
+  {
+   "id": "exito-02",
+   "super": "exito",
+   "categoria": "Lácteos y huevos",
+   "producto": "Queso campesino / queso para arepas y snacks",
+   "cantidad": "6 kg",
+   "comprado": false,
+   "responsables": "",
+   "comprado_por": "",
+   "actualizado": ""
+  },
+  {
+   "id": "exito-03",
+   "super": "exito",
+   "categoria": "Lácteos y huevos",
+   "producto": "Leche deslactosada (natilla, chocolate, café)",
+   "cantidad": "12 litros",
+   "comprado": false,
+   "responsables": "",
+   "comprado_por": "",
+   "actualizado": ""
+  },
+  {
+   "id": "exito-04",
+   "super": "exito",
+   "categoria": "Lácteos y huevos",
+   "producto": "Mantequilla",
+   "cantidad": "1 kg",
+   "comprado": false,
+   "responsables": "",
+   "comprado_por": "",
+   "actualizado": ""
+  },
+  {
+   "id": "exito-05",
+   "super": "exito",
+   "categoria": "Granos y despensa",
+   "producto": "Arroz blanco",
+   "cantidad": "15 kg",
+   "comprado": false,
+   "responsables": "",
+   "comprado_por": "",
+   "actualizado": ""
+  },
+  {
+   "id": "exito-06",
+   "super": "exito",
+   "categoria": "Granos y despensa",
+   "producto": "Fríjol cargamanto (bandeja paisa y calentado)",
+   "cantidad": "5 kg",
+   "comprado": false,
+   "responsables": "",
+   "comprado_por": "",
+   "actualizado": ""
+  },
+  {
+   "id": "exito-07",
+   "super": "exito",
+   "categoria": "Granos y despensa",
+   "producto": "Lentejas (sopa de lentejas del 28 de diciembre)",
+   "cantidad": "2 kg",
+   "comprado": false,
+   "responsables": "",
+   "comprado_por": "",
+   "actualizado": ""
+  },
+  {
+   "id": "exito-08",
+   "super": "exito",
+   "categoria": "Granos y despensa",
+   "producto": "Harina de maíz para arepas",
+   "cantidad": "6 kg",
+   "comprado": false,
+   "responsables": "",
+   "comprado_por": "",
+   "actualizado": ""
+  },
+  {
+   "id": "exito-09",
+   "super": "exito",
+   "categoria": "Panadería",
+   "producto": "Pan tajado y pan para desayunos",
+   "cantidad": "8 paquetes",
+   "comprado": false,
+   "responsables": "",
+   "comprado_por": "",
+   "actualizado": ""
+  },
+  {
+   "id": "exito-10",
+   "super": "exito",
+   "categoria": "Bebidas",
+   "producto": "Café molido del Quindío",
+   "cantidad": "4 paquetes de 500 g",
+   "comprado": false,
+   "responsables": "",
+   "comprado_por": "",
+   "actualizado": ""
+  },
+  {
+   "id": "exito-11",
+   "super": "exito",
+   "categoria": "Bebidas",
+   "producto": "Té (bolsitas, sabores surtidos)",
+   "cantidad": "2 cajas",
+   "comprado": false,
+   "responsables": "",
+   "comprado_por": "",
+   "actualizado": ""
+  },
+  {
+   "id": "exito-12",
+   "super": "exito",
+   "categoria": "Bebidas",
+   "producto": "Chocolate de mesa",
+   "cantidad": "2 paquetes",
+   "comprado": false,
+   "responsables": "",
+   "comprado_por": "",
+   "actualizado": ""
+  },
+  {
+   "id": "exito-13",
+   "super": "exito",
+   "categoria": "Granos y despensa",
+   "producto": "Panela",
+   "cantidad": "3 kg",
+   "comprado": false,
+   "responsables": "",
+   "comprado_por": "",
+   "actualizado": ""
+  },
+  {
+   "id": "exito-14",
+   "super": "exito",
+   "categoria": "Granos y despensa",
+   "producto": "Aceite vegetal para cocinar y freír",
+   "cantidad": "6 litros",
+   "comprado": false,
+   "responsables": "",
+   "comprado_por": "",
+   "actualizado": ""
+  },
+  {
+   "id": "exito-15",
+   "super": "exito",
+   "categoria": "Granos y despensa",
+   "producto": "Sal, azúcar, comino, color y aliños",
+   "cantidad": "1 paquete de cada uno",
+   "comprado": false,
+   "responsables": "",
+   "comprado_por": "",
+   "actualizado": ""
+  },
+  {
+   "id": "exito-16",
+   "super": "exito",
+   "categoria": "Granos y despensa",
+   "producto": "Maicena / fécula para natilla y buñuelos (mezcla lista vale)",
+   "cantidad": "3 cajas de mezcla para natilla y 2 de buñuelos",
+   "comprado": false,
+   "responsables": "",
+   "comprado_por": "",
+   "actualizado": ""
+  },
+  {
+   "id": "exito-17",
+   "super": "exito",
+   "categoria": "Bebidas",
+   "producto": "Vino espumoso o sidra para el brindis del 31",
+   "cantidad": "6 botellas",
+   "comprado": false,
+   "responsables": "",
+   "comprado_por": "",
+   "actualizado": ""
+  },
+  {
+   "id": "exito-18",
+   "super": "exito",
+   "categoria": "Bebidas",
+   "producto": "Agua embotellada (botellones)",
+   "cantidad": "4 botellones de 20 L",
+   "comprado": false,
+   "responsables": "",
+   "comprado_por": "",
+   "actualizado": ""
+  },
+  {
+   "id": "exito-19",
+   "super": "exito",
+   "categoria": "Bebidas",
+   "producto": "Gaseosas y jugos para snacks",
+   "cantidad": "12 botellas de 1,5 L surtidas",
+   "comprado": false,
+   "responsables": "",
+   "comprado_por": "",
+   "actualizado": ""
+  },
+  {
+   "id": "exito-20",
+   "super": "exito",
+   "categoria": "Bebidas",
+   "producto": "Coca-Cola Zero (bebida de almuerzos y snacks)",
+   "cantidad": "12 botellas de 1,5 L",
+   "comprado": false,
+   "responsables": "",
+   "comprado_por": "",
+   "actualizado": ""
+  },
+  {
+   "id": "exito-21",
+   "super": "exito",
+   "categoria": "Panadería",
+   "producto": "Arepas listas empacadas (solo calentar)",
+   "cantidad": "12 paquetes",
+   "comprado": false,
+   "responsables": "",
+   "comprado_por": "",
+   "actualizado": ""
+  },
+  {
+   "id": "exito-22",
+   "super": "exito",
+   "categoria": "Carnes y pollo",
+   "producto": "Salchichas para perros calientes (cena del 1 de enero)",
+   "cantidad": "25 unidades",
+   "comprado": false,
+   "responsables": "",
+   "comprado_por": "",
+   "actualizado": ""
+  },
+  {
+   "id": "exito-23",
+   "super": "exito",
+   "categoria": "Panadería",
+   "producto": "Pan para perros calientes",
+   "cantidad": "3 paquetes",
+   "comprado": false,
+   "responsables": "",
+   "comprado_por": "",
+   "actualizado": ""
+  },
+  {
+   "id": "exito-24",
+   "super": "exito",
+   "categoria": "Granos y despensa",
+   "producto": "Salsa de tomate (perros calientes del 1 de enero)",
+   "cantidad": "1 botella de 500 ml",
+   "comprado": false,
+   "responsables": "",
+   "comprado_por": "",
+   "actualizado": ""
+  },
+  {
+   "id": "exito-25",
+   "super": "exito",
+   "categoria": "Granos y despensa",
+   "producto": "Mostaza (perros calientes del 1 de enero)",
+   "cantidad": "1 frasco de 400 g",
+   "comprado": false,
+   "responsables": "",
+   "comprado_por": "",
+   "actualizado": ""
+  },
+  {
+   "id": "exito-26",
+   "super": "exito",
+   "categoria": "Granos y despensa",
+   "producto": "Mayonesa (perros calientes del 1 de enero)",
+   "cantidad": "1 frasco de 500 g",
+   "comprado": false,
+   "responsables": "",
+   "comprado_por": "",
+   "actualizado": ""
+  },
+  {
+   "id": "exito-27",
+   "super": "exito",
+   "categoria": "Lácteos y huevos",
+   "producto": "Jamón tajado (desayuno del 2 de enero)",
+   "cantidad": "1,5 kg",
+   "comprado": false,
+   "responsables": "",
+   "comprado_por": "",
+   "actualizado": ""
+  },
+  {
+   "id": "exito-28",
+   "super": "exito",
+   "categoria": "Panadería",
+   "producto": "Tortillas de maíz para tacos (cena del 29 de diciembre)",
+   "cantidad": "5 paquetes de 12 unidades",
+   "comprado": false,
+   "responsables": "",
+   "comprado_por": "",
+   "actualizado": ""
+  },
+  {
+   "id": "exito-29",
+   "super": "exito",
+   "categoria": "Lácteos y huevos",
+   "producto": "Crema agria / sour cream (tacos del 29 de diciembre)",
+   "cantidad": "2 frascos de 400 g",
+   "comprado": false,
+   "responsables": "",
+   "comprado_por": "",
+   "actualizado": ""
+  },
+  {
+   "id": "olimpica-01",
+   "super": "olimpica",
+   "categoria": "Carnes y pollo",
+   "producto": "Pollo entero / presas (sancocho, sudados, sopas)",
+   "cantidad": "14 kg",
+   "comprado": false,
+   "responsables": "",
+   "comprado_por": "",
+   "actualizado": ""
+  },
+  {
+   "id": "olimpica-02",
+   "super": "olimpica",
+   "categoria": "Carnes y pollo",
+   "producto": "Pechuga de pollo (plancha, arroz con pollo y tacos desmechados)",
+   "cantidad": "12 kg",
+   "comprado": false,
+   "responsables": "",
+   "comprado_por": "",
+   "actualizado": ""
+  },
+  {
+   "id": "olimpica-03",
+   "super": "olimpica",
+   "categoria": "Carnes y pollo",
+   "producto": "Pernil de cerdo para el horno (cena del 31)",
+   "cantidad": "8 kg",
+   "comprado": false,
+   "responsables": "",
+   "comprado_por": "",
+   "actualizado": ""
+  },
+  {
+   "id": "olimpica-04",
+   "super": "olimpica",
+   "categoria": "Carnes y pollo",
+   "producto": "Carne molida (bandeja paisa y empanadas)",
+   "cantidad": "6 kg",
+   "comprado": false,
+   "responsables": "",
+   "comprado_por": "",
+   "actualizado": ""
+  },
+  {
+   "id": "olimpica-05",
+   "super": "olimpica",
+   "categoria": "Carnes y pollo",
+   "producto": "Chicharrón / tocino carnudo (bandeja paisa)",
+   "cantidad": "4 kg",
+   "comprado": false,
+   "responsables": "",
+   "comprado_por": "",
+   "actualizado": ""
+  },
+  {
+   "id": "olimpica-06",
+   "super": "olimpica",
+   "categoria": "Carnes y pollo",
+   "producto": "Carne para sudar y asar (sobrebarriga o muchacho)",
+   "cantidad": "8 kg",
+   "comprado": false,
+   "responsables": "",
+   "comprado_por": "",
+   "actualizado": ""
+  },
+  {
+   "id": "olimpica-07",
+   "super": "olimpica",
+   "categoria": "Carnes y pollo",
+   "producto": "Filetes de tilapia (almuerzo del 31 de diciembre)",
+   "cantidad": "5,5 kg",
+   "comprado": false,
+   "responsables": "",
+   "comprado_por": "",
+   "actualizado": ""
+  },
+  {
+   "id": "olimpica-08",
+   "super": "olimpica",
+   "categoria": "Carnes y pollo",
+   "producto": "Carne para la parrillada del almuerzo (2 de enero)",
+   "cantidad": "6 kg",
+   "comprado": false,
+   "responsables": "",
+   "comprado_por": "",
+   "actualizado": ""
+  },
+  {
+   "id": "olimpica-09",
+   "super": "olimpica",
+   "categoria": "Carnes y pollo",
+   "producto": "Chorizos para la parrillada (2 de enero)",
+   "cantidad": "25 unidades",
+   "comprado": false,
+   "responsables": "",
+   "comprado_por": "",
+   "actualizado": ""
+  },
+  {
+   "id": "olimpica-10",
+   "super": "olimpica",
+   "categoria": "Carnes y pollo",
+   "producto": "Morcilla para la parrillada (2 de enero)",
+   "cantidad": "2 kg",
+   "comprado": false,
+   "responsables": "",
+   "comprado_por": "",
+   "actualizado": ""
+  },
+  {
+   "id": "ara_d1-01",
+   "super": "ara_d1",
+   "categoria": "Snacks y tardes",
+   "producto": "Empanadas listas congeladas (descongelar y freír u hornear)",
+   "cantidad": "4 paquetes",
+   "comprado": false,
+   "responsables": "",
+   "comprado_por": "",
+   "actualizado": ""
+  },
+  {
+   "id": "ara_d1-02",
+   "super": "ara_d1",
+   "categoria": "Snacks y tardes",
+   "producto": "Deditos de queso y pandebonos listos congelados (solo calentar)",
+   "cantidad": "4 paquetes",
+   "comprado": false,
+   "responsables": "",
+   "comprado_por": "",
+   "actualizado": ""
+  },
+  {
+   "id": "ara_d1-03",
+   "super": "ara_d1",
+   "categoria": "Snacks y tardes",
+   "producto": "Papas fritas de paquete (perros calientes del 1 de enero)",
+   "cantidad": "4 paquetes grandes",
+   "comprado": false,
+   "responsables": "",
+   "comprado_por": "",
+   "actualizado": ""
+  },
+  {
+   "id": "ara_d1-04",
+   "super": "ara_d1",
+   "categoria": "Snacks y tardes",
+   "producto": "Papa ripio de paquete (mazorcada del 2 de enero)",
+   "cantidad": "4 paquetes grandes",
+   "comprado": false,
+   "responsables": "",
+   "comprado_por": "",
+   "actualizado": ""
+  },
+  {
+   "id": "ara_d1-05",
+   "super": "ara_d1",
+   "categoria": "Snacks y tardes",
+   "producto": "Bocadillo veleño",
+   "cantidad": "2 cajas",
+   "comprado": false,
+   "responsables": "",
+   "comprado_por": "",
+   "actualizado": ""
+  },
+  {
+   "id": "ara_d1-06",
+   "super": "ara_d1",
+   "categoria": "Snacks y tardes",
+   "producto": "Galletas y pasabocas surtidos",
+   "cantidad": "6 paquetes",
+   "comprado": false,
+   "responsables": "",
+   "comprado_por": "",
+   "actualizado": ""
+  },
+  {
+   "id": "ara_d1-07",
+   "super": "ara_d1",
+   "categoria": "Aseo y cocina",
+   "producto": "Servilletas, papel aluminio y bolsas para basura",
+   "cantidad": "2 paquetes de cada uno",
+   "comprado": false,
+   "responsables": "",
+   "comprado_por": "",
+   "actualizado": ""
+  },
+  {
+   "id": "ara_d1-08",
+   "super": "ara_d1",
+   "categoria": "Aseo y cocina",
+   "producto": "Jabón lavaplatos y esponjas",
+   "cantidad": "2 unidades de cada uno",
+   "comprado": false,
+   "responsables": "",
+   "comprado_por": "",
+   "actualizado": ""
+  },
+  {
+   "id": "ara_d1-09",
+   "super": "ara_d1",
+   "categoria": "Aseo y cocina",
+   "producto": "Detergente y jabón de manos (baños y cocina)",
+   "cantidad": "1 paquete de cada uno",
+   "comprado": false,
+   "responsables": "",
+   "comprado_por": "",
+   "actualizado": ""
+  }
+ ],
+ "Supermercados": [
+  {
+   "id": "mercar",
+   "nombre": "Mercar: Central Mayorista",
+   "corto": "Mercar",
+   "rol": "Frutas, verduras y frescos al por mayor",
+   "direccion": "Cra. 19 #40, vía a Montenegro, Armenia",
+   "distancia": "17,6 km · 24 min en carro desde la finca (Terralago)",
+   "horario": "Plaza mayorista · conviene ir temprano en la mañana",
+   "recomendacion": "El mejor precio para volúmenes grandes: fruta, verdura, papa, plátano y aguacate para 23 personas salen mucho más baratos aquí que en supermercado.",
+   "mapa": "Central Mayorista de Armenia Mercar Cra. 19 #40 Armenia Quindío",
+   "responsables": ""
+  },
+  {
+   "id": "exito",
+   "nombre": "Éxito Unicentro",
+   "corto": "Éxito",
+   "rol": "La compra grande inicial",
+   "direccion": "Centro Comercial Unicentro, Cra. 14 #14-34, Armenia",
+   "distancia": "19,0 km · 32 min en carro desde la finca (Terralago)",
+   "horario": "Todos los días 7:00 a. m. – 9:00 p. m.",
+   "recomendacion": "Para la compra grande del 27: granos, huevos por cubetas, lácteos, bebidas y el brindis del 31. Parqueadero amplio para cargar todo de una vez.",
+   "mapa": "Éxito Unicentro Armenia Cra. 14 #14-34 Armenia Quindío",
+   "responsables": ""
+  },
+  {
+   "id": "olimpica",
+   "nombre": "Olímpica",
+   "corto": "Olímpica",
+   "rol": "Carnes, pollo y resurtidos",
+   "direccion": "Norte: Cra. 14 #8N-13 · El Bosque: Calle 22 #22-65 · Portal del Quindío: Calle 19N #13-09, Armenia",
+   "distancia": "Sede SAO San Diego (Calle 30 No. 15): 17,9 km · 25 min en carro desde la finca (Terralago)",
+   "horario": "8:00 a. m. – 9:00 p. m. (domingos hasta las 8:00 p. m.)",
+   "recomendacion": "Buena carnicería para el pernil del 31, el pollo y las carnes de la semana. Con varias sedes, es la opción práctica para resurtir a mitad de semana.",
+   "mapa": "Olímpica Armenia Quindío supermercado",
+   "responsables": "Nikolas Mitrosbaras, Lorena Valencia, Virginia Vargas"
+  },
+  {
+   "id": "ara_d1",
+   "nombre": "Ara y D1",
+   "corto": "Ara y D1",
+   "rol": "Básicos, snacks y aseo al mejor precio",
+   "direccion": "Varias sedes en Armenia: Ara: Cra. 23 #12-60 · D1: Cra. 19 #34-48",
+   "distancia": "D1 Senior's Mall: 6,0 km · 8 min en carro desde la finca (Terralago) · Ara La Tebaida (Cra. 6 #11-69): 8,5 km · 14 min",
+   "horario": "8:00 a. m. – 9:00 p. m. (domingos hasta las 8:00 p. m.)",
+   "recomendacion": "Masas listas, congelados, bocadillo, galletas y todo lo de aseo y cocina sale más barato aquí. Perfecto para reponer snacks entre semana.",
+   "mapa": "Tiendas Ara Armenia Quindío",
+   "responsables": ""
+  },
+  {
+   "id": "otro",
+   "nombre": "Otro lugar",
+   "corto": "Otro",
+   "rol": "Tienda de barrio, panadería o compra especial",
+   "direccion": "Lo asignas tú según el producto",
+   "distancia": "",
+   "horario": "",
+   "recomendacion": "Para lo que prefieras comprar en otro sitio: panadería del barrio, tienda especializada o domicilio.",
+   "mapa": "Armenia Quindío",
+   "responsables": ""
+  }
+ ],
+ "Personas": [
+  {
+   "id": "p01",
+   "nombre": "Nikolas Mitrosbaras"
+  },
+  {
+   "id": "p02",
+   "nombre": "Lorena Valencia"
+  },
+  {
+   "id": "p03",
+   "nombre": "Stephano Mitrosbaras"
+  },
+  {
+   "id": "p04",
+   "nombre": "Virginia Vargas"
+  },
+  {
+   "id": "p05",
+   "nombre": "Ana Maria Guerrero"
+  },
+  {
+   "id": "p06",
+   "nombre": "Juan Pablo Perdomo"
+  },
+  {
+   "id": "p07",
+   "nombre": "Manuel Guerrero"
+  },
+  {
+   "id": "p08",
+   "nombre": "Clara Guerrero"
+  },
+  {
+   "id": "p09",
+   "nombre": "Mariela Vargas"
+  },
+  {
+   "id": "p10",
+   "nombre": "Carlos Vargas"
+  },
+  {
+   "id": "p11",
+   "nombre": "Silvia Borda"
+  },
+  {
+   "id": "p12",
+   "nombre": "Olga Sin"
+  },
+  {
+   "id": "p13",
+   "nombre": "Julio Mario Vargas"
+  },
+  {
+   "id": "p14",
+   "nombre": "Santiago Vargas"
+  },
+  {
+   "id": "p15",
+   "nombre": "Mariana Vargas"
+  },
+  {
+   "id": "p16",
+   "nombre": "Costantino Mitrosbaras"
+  },
+  {
+   "id": "p17",
+   "nombre": "Christian Riquelme"
+  },
+  {
+   "id": "p18",
+   "nombre": "Liliana Guerrero"
+  },
+  {
+   "id": "p19",
+   "nombre": "Caldo Maggie"
+  },
+  {
+   "id": "p20",
+   "nombre": "Jorge Valencia"
+  },
+  {
+   "id": "p21",
+   "nombre": "Mariela Orozco"
+  }
+ ],
+ "Ingredientes": [
+  {
+   "id": "g01",
+   "palabras": "tilapia",
+   "producto": "Filetes de tilapia (almuerzo del 31 de diciembre)",
+   "cantidad": "5,5 kg",
+   "super": "olimpica",
+   "categoria": "Carnes y pollo"
+  },
+  {
+   "id": "g02",
+   "palabras": "pernil",
+   "producto": "Pernil de cerdo para el horno (cena del 31)",
+   "cantidad": "8 kg",
+   "super": "olimpica",
+   "categoria": "Carnes y pollo"
+  },
+  {
+   "id": "g03",
+   "palabras": "lentejas",
+   "producto": "Lentejas (sopa de lentejas del 28 de diciembre)",
+   "cantidad": "2 kg",
+   "super": "exito",
+   "categoria": "Granos y despensa"
+  },
+  {
+   "id": "g04",
+   "palabras": "fríjol, frijol, calentado",
+   "producto": "Fríjol cargamanto (bandeja paisa y calentado)",
+   "cantidad": "5 kg",
+   "super": "exito",
+   "categoria": "Granos y despensa"
+  },
+  {
+   "id": "g05",
+   "palabras": "taco",
+   "producto": "Tortillas de maíz para tacos (cena del 29 de diciembre)",
+   "cantidad": "5 paquetes de 12 unidades",
+   "super": "exito",
+   "categoria": "Panadería"
+  },
+  {
+   "id": "g06",
+   "palabras": "sour cream",
+   "producto": "Crema agria / sour cream (tacos del 29 de diciembre)",
+   "cantidad": "2 frascos de 400 g",
+   "super": "exito",
+   "categoria": "Lácteos y huevos"
+  },
+  {
+   "id": "g07",
+   "palabras": "perros calientes, perro caliente",
+   "producto": "Salchichas para perros calientes (cena del 1 de enero)",
+   "cantidad": "25 unidades",
+   "super": "exito",
+   "categoria": "Carnes y pollo"
+  },
+  {
+   "id": "g08",
+   "palabras": "perros calientes, perro caliente",
+   "producto": "Pan para perros calientes",
+   "cantidad": "3 paquetes",
+   "super": "exito",
+   "categoria": "Panadería"
+  },
+  {
+   "id": "g09",
+   "palabras": "papas fritas de paquete",
+   "producto": "Papas fritas de paquete (perros calientes del 1 de enero)",
+   "cantidad": "4 paquetes grandes",
+   "super": "ara_d1",
+   "categoria": "Snacks y tardes"
+  },
+  {
+   "id": "g10",
+   "palabras": "papa ripio",
+   "producto": "Papa ripio de paquete (mazorcada del 2 de enero)",
+   "cantidad": "4 paquetes grandes",
+   "super": "ara_d1",
+   "categoria": "Snacks y tardes"
+  },
+  {
+   "id": "g11",
+   "palabras": "maíz tierno desgranado, maiz tierno desgranado",
+   "producto": "Maíz tierno desgranado (mazorcada del 2 de enero)",
+   "cantidad": "3 kg",
+   "super": "mercar",
+   "categoria": "Frutas y verduras"
+  },
+  {
+   "id": "g12",
+   "palabras": "empanada",
+   "producto": "Empanadas listas congeladas (descongelar y freír u hornear)",
+   "cantidad": "4 paquetes",
+   "super": "ara_d1",
+   "categoria": "Snacks y tardes"
+  },
+  {
+   "id": "g13",
+   "palabras": "deditos de queso",
+   "producto": "Deditos de queso y pandebonos listos congelados (solo calentar)",
+   "cantidad": "4 paquetes",
+   "super": "ara_d1",
+   "categoria": "Snacks y tardes"
+  },
+  {
+   "id": "g14",
+   "palabras": "pandebono",
+   "producto": "Deditos de queso y pandebonos listos congelados (solo calentar)",
+   "cantidad": "4 paquetes",
+   "super": "ara_d1",
+   "categoria": "Snacks y tardes"
+  },
+  {
+   "id": "g15",
+   "palabras": "bocadillo",
+   "producto": "Bocadillo veleño",
+   "cantidad": "2 cajas",
+   "super": "ara_d1",
+   "categoria": "Snacks y tardes"
+  },
+  {
+   "id": "g16",
+   "palabras": "chicharrón, chicharron",
+   "producto": "Chicharrón / tocino carnudo (bandeja paisa)",
+   "cantidad": "4 kg",
+   "super": "olimpica",
+   "categoria": "Carnes y pollo"
+  },
+  {
+   "id": "g17",
+   "palabras": "carne molida",
+   "producto": "Carne molida (bandeja paisa y empanadas)",
+   "cantidad": "6 kg",
+   "super": "olimpica",
+   "categoria": "Carnes y pollo"
+  },
+  {
+   "id": "g18",
+   "palabras": "chorizo",
+   "producto": "Chorizos para la parrillada (2 de enero)",
+   "cantidad": "25 unidades",
+   "super": "olimpica",
+   "categoria": "Carnes y pollo"
+  },
+  {
+   "id": "g19",
+   "palabras": "morcilla",
+   "producto": "Morcilla para la parrillada (2 de enero)",
+   "cantidad": "2 kg",
+   "super": "olimpica",
+   "categoria": "Carnes y pollo"
+  },
+  {
+   "id": "g20",
+   "palabras": "parrillada, carne asada",
+   "producto": "Carne para la parrillada del almuerzo (2 de enero)",
+   "cantidad": "6 kg",
+   "super": "olimpica",
+   "categoria": "Carnes y pollo"
+  },
+  {
+   "id": "g21",
+   "palabras": "sudado",
+   "producto": "Carne para sudar y asar (sobrebarriga o muchacho)",
+   "cantidad": "8 kg",
+   "super": "olimpica",
+   "categoria": "Carnes y pollo"
+  },
+  {
+   "id": "g22",
+   "palabras": "sancocho",
+   "producto": "Pollo entero / presas (sancocho, sudados, sopas)",
+   "cantidad": "14 kg",
+   "super": "olimpica",
+   "categoria": "Carnes y pollo"
+  },
+  {
+   "id": "g23",
+   "palabras": "pechuga, arroz con pollo, pollo desmechado",
+   "producto": "Pechuga de pollo (plancha, arroz con pollo y tacos desmechados)",
+   "cantidad": "12 kg",
+   "super": "olimpica",
+   "categoria": "Carnes y pollo"
+  },
+  {
+   "id": "g24",
+   "palabras": "huevo",
+   "producto": "Huevos (7 desayunos x 23 pers. x 2 + extras de bandeja y calentado)",
+   "cantidad": "12 cubetas de 30",
+   "super": "exito",
+   "categoria": "Lácteos y huevos"
+  },
+  {
+   "id": "g25",
+   "palabras": "natilla, buñuelos, buñuelo",
+   "producto": "Maicena / fécula para natilla y buñuelos (mezcla lista vale)",
+   "cantidad": "3 cajas de mezcla para natilla y 2 de buñuelos",
+   "super": "exito",
+   "categoria": "Granos y despensa"
+  },
+  {
+   "id": "g26",
+   "palabras": "vino espumoso, brindis, sidra",
+   "producto": "Vino espumoso o sidra para el brindis del 31",
+   "cantidad": "6 botellas",
+   "super": "exito",
+   "categoria": "Bebidas"
+  },
+  {
+   "id": "g27",
+   "palabras": "uvas",
+   "producto": "Uvas para el brindis (12 por persona)",
+   "cantidad": "3 kg (≈ 260 uvas)",
+   "super": "mercar",
+   "categoria": "Frutas y verduras"
+  },
+  {
+   "id": "g28",
+   "palabras": "jamón, jamon",
+   "producto": "Jamón tajado (desayuno del 2 de enero)",
+   "cantidad": "1,5 kg",
+   "super": "exito",
+   "categoria": "Lácteos y huevos"
+  },
+  {
+   "id": "g29",
+   "palabras": "arepa",
+   "producto": "Arepas listas empacadas (solo calentar)",
+   "cantidad": "12 paquetes",
+   "super": "exito",
+   "categoria": "Panadería"
+  },
+  {
+   "id": "g30",
+   "palabras": "queso",
+   "producto": "Queso campesino / queso para arepas y snacks",
+   "cantidad": "6 kg",
+   "super": "exito",
+   "categoria": "Lácteos y huevos"
+  },
+  {
+   "id": "g31",
+   "palabras": "arroz",
+   "producto": "Arroz blanco",
+   "cantidad": "15 kg",
+   "super": "exito",
+   "categoria": "Granos y despensa"
+  },
+  {
+   "id": "g32",
+   "palabras": "patacón, patacon",
+   "producto": "Plátano verde (para patacones)",
+   "cantidad": "12 kg",
+   "super": "mercar",
+   "categoria": "Frutas y verduras"
+  },
+  {
+   "id": "g33",
+   "palabras": "plátano maduro, platano maduro, tajadas",
+   "producto": "Plátano maduro (tajadas y bandeja paisa)",
+   "cantidad": "8 kg",
+   "super": "mercar",
+   "categoria": "Frutas y verduras"
+  },
+  {
+   "id": "g34",
+   "palabras": "mazorca",
+   "producto": "Mazorca tierna (sancocho)",
+   "cantidad": "25 unidades",
+   "super": "mercar",
+   "categoria": "Frutas y verduras"
+  },
+  {
+   "id": "g35",
+   "palabras": "yuca",
+   "producto": "Yuca (sancocho y sudado)",
+   "cantidad": "8 kg",
+   "super": "mercar",
+   "categoria": "Frutas y verduras"
+  },
+  {
+   "id": "g36",
+   "palabras": "aguacate, guacamole",
+   "producto": "Aguacates",
+   "cantidad": "30 unidades",
+   "super": "mercar",
+   "categoria": "Frutas y verduras"
+  },
+  {
+   "id": "g37",
+   "palabras": "salpicón, salpicon, fruta",
+   "producto": "Fruta para desayuno y snacks (papaya, piña, mango, sandía, banano)",
+   "cantidad": "20 kg surtida",
+   "super": "mercar",
+   "categoria": "Frutas y verduras"
+  },
+  {
+   "id": "g38",
+   "palabras": "jugo de naranja, naranja",
+   "producto": "Naranjas para jugo (7 desayunos x 23)",
+   "cantidad": "25 kg",
+   "super": "mercar",
+   "categoria": "Frutas y verduras"
+  },
+  {
+   "id": "g39",
+   "palabras": "chocolate",
+   "producto": "Chocolate de mesa",
+   "cantidad": "2 paquetes",
+   "super": "exito",
+   "categoria": "Bebidas"
+  },
+  {
+   "id": "g40",
+   "palabras": "café, cafe",
+   "producto": "Café molido del Quindío",
+   "cantidad": "4 paquetes de 500 g",
+   "super": "exito",
+   "categoria": "Bebidas"
+  }
+ ],
+ "Notas": [
+  {
+   "id": "general",
+   "valor": ""
+  }
+ ]
+}

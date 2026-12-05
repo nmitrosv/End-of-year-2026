@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<meta name="color-scheme" content="light dark" />
+<meta name="theme-color" content="#1e4634" />
+<meta name="description" content="Menú día a día y lista de compras compartida del viaje de Año Nuevo en el Quindío." />
+<title>Año nuevo en el Quindío</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E%E2%98%95%3C/text%3E%3C/svg%3E" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet" />
+<link rel="preload" as="image" href="assets/portada.jpg" />
+<link rel="stylesheet" href="css/estilos.css" />
+</head>
+<body>
+<a class="skip" href="#principal">Saltar al contenido</a>
+
+<header class="cover">
+  <img src="assets/portada.jpg" width="1080" height="900" alt="Colinas verdes de cafetales en el Quindío" />
+  <div class="shade">
+    <div class="container">
+      <p class="countdown" id="cuentaRegresiva"></p>
+      <h1>Año nuevo en el Quindío</h1>
+      <p class="sub">Finca en Armenia · 27 de diciembre al 3 de enero</p>
+    </div>
+  </div>
+</header>
+
+<section class="container" aria-label="Datos del viaje">
+  <div class="stats" id="resumen"></div>
+  <div class="trip-row">
+    <a class="btn accent" href="https://maps.app.goo.gl/pxbzGu2aM4azXihD8?g_st=ic" target="_blank" rel="noopener">Ubicación de la finca</a>
+    <p class="dim">Llegada: dom 27 dic, 3:00 p. m. · Salida: dom 3 ene, 11:00 a. m.</p>
+  </div>
+</section>
+
+<nav class="stickynav" aria-label="Secciones">
+  <div class="container inner">
+    <div class="navtop">
+      <div class="tabs" role="tablist" aria-label="Vistas">
+        <button role="tab" id="tab-menu" aria-controls="vista-menu" aria-selected="true" data-tab="menu">Menú</button>
+        <button role="tab" id="tab-compras" aria-controls="vista-compras" aria-selected="false" data-tab="compras">Compras <span class="tab-count" id="cuentaCompras"></span></button>
+        <button role="tab" id="tab-notas" aria-controls="vista-notas" aria-selected="false" data-tab="notas">Notas</button>
+      </div>
+      <button type="button" class="status" id="estado" aria-live="polite" title="Estado de la conexión con la base de datos"></button>
+    </div>
+    <div class="searchwrap">
+      <input id="buscar" type="search" enterkeyhint="search" autocomplete="off"
+        aria-label="Buscar en el menú y en la lista de compras" aria-controls="resultados" aria-expanded="false"
+        placeholder="Buscar plato o producto (ej.: chorizo, leche)" />
+      <div id="resultados" class="search-results" hidden></div>
+    </div>
+    <div id="chips" class="chips" role="group"></div>
+  </div>
+</nav>
+
+<main id="principal" class="container">
+  <div id="carga" class="loading" role="status">Cargando datos…</div>
+  <div id="vista-menu" role="tabpanel" aria-labelledby="tab-menu" class="stack" hidden></div>
+  <div id="vista-compras" role="tabpanel" aria-labelledby="tab-compras" class="stack" hidden></div>
+  <div id="vista-notas" role="tabpanel" aria-labelledby="tab-notas" class="stack" hidden></div>
+</main>
+
+<dialog id="dialogo" aria-labelledby="dialogo-titulo">
+  <form method="dialog" id="dialogo-form" novalidate></form>
+</dialog>
+
+<div id="toast" class="toast" role="status" aria-live="polite" hidden></div>
+
+<script src="js/config.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>
