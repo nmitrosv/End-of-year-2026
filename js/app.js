@@ -477,7 +477,8 @@
       "<span class='count" + (items.length && hechos === items.length ? " ok" : "") + "'>" + hechos + "/" + items.length + "</span></div>" +
       (s.rol ? "<p class='store-role'>" + esc(s.rol) + "</p>" : "") +
       "<div class='store-team'><span>Responsables: <strong>" + esc(equipo.length ? equipo.join(", ") : "sin asignar") + "</strong></span>" +
-      "<button type='button' class='btn ghost small' data-accion='equipo-super' data-id='" + esc(s.id) + "'>Cambiar</button></div>" +
+      "<button type='button' class='btn small team-btn" + (equipo.length ? "" : " accent") + "' data-accion='equipo-super' data-id='" + esc(s.id) + "' data-foco='eq-" + esc(s.id) + "'>" +
+      "<span aria-hidden='true'>👤</span>" + (equipo.length ? "Cambiar responsables" : "Asignar responsables") + "</button></div>" +
       "<details class='store-info' data-abierto='info-" + esc(s.id) + "'><summary>Dirección, horario y cómo llegar</summary><dl>" +
       (s.direccion ? "<div><dt>Ubicación: </dt><dd>" + esc(s.direccion) + "</dd></div>" : "") +
       (s.distancia ? "<div><dt>Desde la finca: </dt><dd>" + esc(s.distancia) + "</dd></div>" : "") +

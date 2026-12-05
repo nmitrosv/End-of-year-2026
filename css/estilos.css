@@ -152,7 +152,12 @@ main{padding-top:1.25rem;padding-bottom:5rem}
 .store-role{font-size:.875rem;font-weight:600;color:var(--accent);margin-top:.15rem}
 .store-team{margin-top:.4rem;display:flex;flex-wrap:wrap;gap:.4rem;align-items:center;font-size:.85rem}
 .store-info{margin-top:.5rem;font-size:.875rem}
-.store-info summary{cursor:pointer;color:var(--accent);font-weight:600;min-height:2.25rem;display:flex;align-items:center}
+.store-info summary{cursor:pointer;color:var(--accent);font-weight:600;min-height:2.25rem;display:flex;align-items:center;gap:.4rem;list-style:none}
+.store-info summary::-webkit-details-marker{display:none}
+.store-info summary::before{content:"▸";font-size:.8rem;transition:transform .2s}
+.store-info[open] summary::before{transform:rotate(90deg)}
+.team-btn{border-color:var(--accent);color:var(--accent);background:var(--surface)}
+.team-btn.accent{color:var(--on-accent);background:var(--accent)}
 .store-info dl{margin:.25rem 0 0;line-height:1.55}
 .store-info dl div{margin-top:.3rem}
 .store-info dt{display:inline;font-weight:700}
