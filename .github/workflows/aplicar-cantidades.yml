@@ -1,0 +1,53 @@
+name: Aplicar cantidades auditadas a la Google Sheet
+
+# Uso único: escribe en la hoja las cantidades de AUDITORIA-CANTIDADES.md.
+# Primero ejecútalo en modo "simular" para ver qué cambiaría; después en "aplicar".
+# Requiere la variable del repositorio API_URL.
+
+on:
+  workflow_dispatch:
+    inputs:
+      modo:
+        description: "simular = solo mostrar los cambios; aplicar = guardarlos en la hoja"
+        type: choice
+        options: [simular, aplicar]
+        default: simular
+
+permissions:
+  contents: write
+
+jobs:
+  aplicar:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Revisar la configuración
+        env:
+          API_URL: ${{ vars.API_URL }}
+        run: |
+          if [ -z "$API_URL" ]; then
+            echo "::error::Falta la variable del repositorio API_URL (Settings > Secrets and variables > Actions > Variables)."
+            exit 1
+          fi
+      - name: Cambios en la lista (${{ inputs.modo }})
+        env:
+          API_URL: ${{ vars.API_URL }}
+        run: python scripts/aplicar_cantidades.py "$API_URL" "${{ inputs.modo }}"
+      - name: Actualizar el Excel del repositorio
+        if: ${{ inputs.modo == 'aplicar' }}
+        env:
+          API_URL: ${{ vars.API_URL }}
+        run: |
+          pip install --quiet openpyxl
+          curl -fsSL "${API_URL}?accion=todo" -o /tmp/hoja.json
+          python scripts/json_a_excel.py /tmp/hoja.json data/quindio.xlsx
+          python scripts/excel_a_json.py data/quindio.xlsx data/db.json
+          if git diff --quiet -- data/db.json; then exit 0; fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/quindio.xlsx data/db.json
+          git commit -m "Cantidades auditadas aplicadas a la Google Sheet"
+          git push
