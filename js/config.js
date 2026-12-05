@@ -11,7 +11,7 @@
  */
 window.QUINDIO_CONFIG = {
   API_URL: "https://script.google.com/macros/s/AKfycbxtMpRLqnbLB5RYRLhzi6Dn1-N-bkNMeHwYZ7VAUIgAADNBTZgDW2y2gooYeLN8sCn3Sg/exec",
-  HOJA_URL: "",
+  HOJA_URL: "https://docs.google.com/spreadsheets/d/1hFnSX2JZr6FPEeSsr3fqhlPNEJ3Yl1IWjGjQSo4Qmeg/edit",
   /* Cada cuántos segundos se buscan cambios de otras personas. */
   REFRESCO_SEGUNDOS: 10
 };
