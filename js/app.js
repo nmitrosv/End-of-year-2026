@@ -24,13 +24,14 @@
   var CATEGORIAS = ["Frutas y verduras", "Carnes y pollo", "Lácteos y huevos", "Granos y despensa",
     "Panadería", "Bebidas", "Snacks y tardes", "Aseo y cocina", "Despensa"];
   var K = { datos: "quindio3:datos", version: "quindio3:version", cola: "quindio3:cola",
-    yo: "quindio3:yo", ignoradas: "quindio3:ignoradas" };
+    yo: "quindio3:yo", ignoradas: "quindio3:ignoradas", plegados: "quindio3:plegados" };
 
   var db = null;
   var version = 0;
   var cola = leerLS(K.cola, []);
   var yo = leerLS(K.yo, "");
   var ignoradas = leerLS(K.ignoradas, {});
+  var plegados = leerLS(K.plegados, {}); /* supermercados contraídos en este dispositivo */
   var ui = { tab: "menu", filtro: "todo", dia: null, abiertos: {}, expandido: {}, primeraVez: true };
   var red = { enviando: false, error: false, reintento: 0, ultima: 0, timer: null };
 
@@ -450,6 +451,11 @@
         return "<li>" + esc(p.nombre) + "<button type='button' data-accion='quitar-persona' data-id='" + esc(p.id) + "' aria-label='Quitar a " + esc(p.nombre) + "'>×</button></li>";
       }).join("") + "</ul><div class='inline-form'><button type='button' class='btn accent small' data-accion='agregar-persona'>+ Agregar persona</button></div></div></details>";
 
+    var visiblesSuper = db.Supermercados.filter(function (s) { return s.id !== "otro" || db.Compras.some(function (c) { return c.super === s.id; }); });
+    var todosPlegados = visiblesSuper.every(function (s) { return plegados[s.id]; });
+    html += "<div class='stores-bar'><h2>Supermercados</h2><button type='button' class='btn small' data-accion='plegar-todos' data-foco='plegar-todos' aria-label='" +
+      (todosPlegados ? "Expandir todos los supermercados" : "Contraer todos los supermercados") + "'>" + (todosPlegados ? "Expandir todos ▾" : "Contraer todos ▴") + "</button></div>";
+
     var algo = false;
     db.Supermercados.forEach(function (s) {
       var items = db.Compras.filter(function (c) { return c.super === s.id; });
@@ -472,11 +478,17 @@
   function seccionSuper(s, items, visibles) {
     var hechos = items.filter(function (c) { return c.comprado; }).length;
     var equipo = lista(s.responsables);
-    var html = "<section class='card store-card' id='super-" + esc(s.id) + "' aria-labelledby='hs-" + esc(s.id) + "'>" +
+    var plegado = !!plegados[s.id];
+    var pct = items.length ? Math.round(hechos / items.length * 100) : 0;
+    var html = "<section class='card store-card" + (plegado ? " plegado" : "") + "' id='super-" + esc(s.id) + "' aria-labelledby='hs-" + esc(s.id) + "'>" +
       "<div class='store-head'><div class='store-top'><h2 id='hs-" + esc(s.id) + "'>" + esc(s.nombre) + "</h2>" +
-      "<span class='count" + (items.length && hechos === items.length ? " ok" : "") + "'>" + hechos + "/" + items.length + "</span></div>" +
+      "<span class='count" + (items.length && hechos === items.length ? " ok" : "") + "'>" + hechos + "/" + items.length + "</span>" +
+      "<button type='button' class='fold-btn' data-accion='plegar' data-id='" + esc(s.id) + "' data-foco='pl-" + esc(s.id) + "' aria-expanded='" + !plegado + "' aria-controls='cab-" + esc(s.id) + " cuerpo-" + esc(s.id) + "'>" +
+      "<span>" + (plegado ? "Ver lista" : "Ocultar") + "</span><span class='chev' aria-hidden='true'>▾</span><span class='sr'> " + esc(s.nombre) + "</span></button></div>" +
       (s.rol ? "<p class='store-role'>" + esc(s.rol) + "</p>" : "") +
-      "<div class='store-team'><span>Responsables: <strong>" + esc(equipo.length ? equipo.join(", ") : "sin asignar") + "</strong></span>" +
+      (plegado ? "<div class='mini-progress' aria-hidden='true'><div style='width:" + pct + "%'></div></div>" +
+        "<p class='store-folded'>Responsables: <strong>" + esc(equipo.length ? equipo.join(", ") : "sin asignar") + "</strong></p>" : "") +
+      "<div id='cab-" + esc(s.id) + "'" + (plegado ? " hidden" : "") + "><div class='store-team'><span>Responsables: <strong>" + esc(equipo.length ? equipo.join(", ") : "sin asignar") + "</strong></span>" +
       "<button type='button' class='btn small team-btn" + (equipo.length ? "" : " accent") + "' data-accion='equipo-super' data-id='" + esc(s.id) + "' data-foco='eq-" + esc(s.id) + "'>" +
       "<span aria-hidden='true'>👤</span>" + (equipo.length ? "Cambiar responsables" : "Asignar responsables") + "</button></div>" +
       "<details class='store-info' data-abierto='info-" + esc(s.id) + "'><summary>Dirección, horario y cómo llegar</summary><dl>" +
@@ -485,7 +497,7 @@
       (s.horario ? "<div><dt>Horario: </dt><dd>" + esc(s.horario) + "</dd></div>" : "") +
       (s.recomendacion ? "<div><dt>Recomendación: </dt><dd class='tip'>" + esc(s.recomendacion) + "</dd></div>" : "") + "</dl>" +
       (s.mapa ? "<p style='margin-top:.5rem'><a class='btn accent small' target='_blank' rel='noopener' href='https://www.google.com/maps/search/?api=1&query=" + encodeURIComponent(s.mapa) + "'>Cómo llegar</a></p>" : "") +
-      "</details></div><div class='store-body'>";
+      "</details></div></div><div id='cuerpo-" + esc(s.id) + "'" + (plegado ? " hidden" : "") + "><div class='store-body'>";
 
     var cats = [];
     visibles.forEach(function (c) { if (cats.indexOf(c.categoria) === -1) cats.push(c.categoria); });
@@ -495,7 +507,7 @@
       html += "</ul>";
     });
     if (!visibles.length) html += "<p class='store-empty'>Todavía no hay productos aquí.</p>";
-    html += "</div><div class='add-zone'><button type='button' class='link-btn' data-accion='agregar-item' data-id='" + esc(s.id) + "'>+ Agregar un producto</button></div></section>";
+    html += "</div><div class='add-zone'><button type='button' class='link-btn' data-accion='agregar-item' data-id='" + esc(s.id) + "'>+ Agregar un producto</button></div></div></section>";
     return html;
   }
 
@@ -832,13 +844,30 @@
 
   var acciones = {
     "ir-dia": function (b) { ui.dia = b.dataset.id; renderChips(); centrarChip(); irA("dia-" + b.dataset.id, false); },
-    "ir-super": function (b) { irA("super-" + b.dataset.id, true); },
+    "ir-super": function (b) {
+      if (plegados[b.dataset.id]) { delete plegados[b.dataset.id]; guardarLS(K.plegados, plegados); renderCompras(); }
+      irA("super-" + b.dataset.id, true);
+    },
+    "plegar": function (b) {
+      var id = b.dataset.id;
+      if (plegados[id]) delete plegados[id]; else plegados[id] = 1;
+      guardarLS(K.plegados, plegados); render();
+    },
+    "plegar-todos": function () {
+      var ids = db.Supermercados.map(function (s) { return s.id; });
+      var todos = ids.every(function (id) { return plegados[id]; });
+      plegados = {};
+      if (!todos) ids.forEach(function (id) { plegados[id] = 1; });
+      guardarLS(K.plegados, plegados); render();
+    },
     "ir-plato": function (b) {
       var p = porId("Menu", b.dataset.id); buscar.value = ""; cerrarBusqueda();
       ui.tab = "menu"; ui.expandido[p.id] = true; render(); irA("plato-" + p.id, true);
     },
     "ir-item": function (b) {
       buscar.value = ""; cerrarBusqueda();
+      var it = porId("Compras", b.dataset.id);
+      if (it && plegados[it.super]) { delete plegados[it.super]; guardarLS(K.plegados, plegados); }
       ui.tab = "compras"; ui.filtro = "todo"; render(); irA("item-" + b.dataset.id, true);
     },
     "expandir": function (b) { ui.expandido[b.dataset.id] = !ui.expandido[b.dataset.id]; renderMenu(); },

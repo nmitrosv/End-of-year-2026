@@ -149,6 +149,15 @@ main{padding-top:1.25rem;padding-bottom:5rem}
 .store-top h2{flex:1;font-size:1.2rem;margin:0;min-width:0}
 .store-top .count{font-size:.85rem;font-weight:700;color:var(--dim);white-space:nowrap}
 .store-top .count.ok{color:var(--ok)}
+.stores-bar{display:flex;align-items:center;justify-content:space-between;gap:.5rem}
+.stores-bar h2{font-size:1.3rem;margin:0}
+.fold-btn{flex:none;display:inline-flex;align-items:center;gap:.35rem;min-height:2.4rem;border:1px solid var(--accent);border-radius:999px;background:var(--surface);color:var(--accent);padding:0 .8rem;font-size:.85rem;font-weight:700}
+.fold-btn .chev{display:inline-block;transition:transform .2s;transform:rotate(180deg)}
+.plegado .fold-btn .chev{transform:none}
+.plegado .fold-btn{background:var(--accent);color:var(--on-accent)}
+.mini-progress{margin-top:.5rem;height:.4rem;border-radius:999px;background:var(--surface);overflow:hidden}
+.mini-progress > div{height:100%;background:var(--accent);border-radius:999px}
+.store-folded{margin-top:.4rem;font-size:.85rem}
 .store-role{font-size:.875rem;font-weight:600;color:var(--accent);margin-top:.15rem}
 .store-team{margin-top:.4rem;display:flex;flex-wrap:wrap;gap:.4rem;align-items:center;font-size:.85rem}
 .store-info{margin-top:.5rem;font-size:.875rem}
