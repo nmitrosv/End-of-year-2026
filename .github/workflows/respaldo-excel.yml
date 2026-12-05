@@ -4,6 +4,7 @@ name: Respaldar la Google Sheet en el Excel del repo
 # para que el Excel del repositorio quede siempre al día.
 # Requiere la variable del repositorio API_URL (Settings > Secrets and variables
 # > Actions > Variables) con la URL del Apps Script.
+# También se puede ejecutar a mano desde la pestaña Actions (Run workflow).
 
 on:
   schedule:
