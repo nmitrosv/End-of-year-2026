@@ -10,7 +10,7 @@
  * HOJA_URL (opcional): enlace a la Google Sheet, para el botón "Abrir la hoja".
  */
 window.QUINDIO_CONFIG = {
-  API_URL: "",
+  API_URL: "https://script.google.com/macros/s/AKfycbxtMpRLqnbLB5RYRLhzi6Dn1-N-bkNMeHwYZ7VAUIgAADNBTZgDW2y2gooYeLN8sCn3Sg/exec",
   HOJA_URL: "",
   /* Cada cuántos segundos se buscan cambios de otras personas. */
   REFRESCO_SEGUNDOS: 10
