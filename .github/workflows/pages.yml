@@ -34,6 +34,9 @@ jobs:
           mkdir -p _sitio
           cp -r index.html css js assets data _sitio/
           touch _sitio/.nojekyll
+          # Versión única por publicación: obliga a los navegadores a bajar el CSS y JS nuevos.
+          sed -i "s/?v=dev/?v=${GITHUB_SHA::8}/g" _sitio/index.html
+          grep -c "?v=${GITHUB_SHA::8}" _sitio/index.html
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v3
         with:
