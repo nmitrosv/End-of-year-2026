@@ -301,10 +301,10 @@
    "categoria": "Frutas y verduras",
    "producto": "Plátano verde (para patacones)",
    "cantidad": "12 kg",
-   "comprado": false,
+   "comprado": true,
    "responsables": "",
-   "comprado_por": "",
-   "actualizado": ""
+   "comprado_por": "Nikolas Mitrosbaras",
+   "actualizado": "2026-12-05T16:33:59.838Z"
   },
   {
    "id": "mercar-02",
@@ -312,10 +312,10 @@
    "categoria": "Frutas y verduras",
    "producto": "Plátano maduro (tajadas y bandeja paisa)",
    "cantidad": "8 kg",
-   "comprado": false,
+   "comprado": true,
    "responsables": "",
-   "comprado_por": "",
-   "actualizado": ""
+   "comprado_por": "Nikolas Mitrosbaras",
+   "actualizado": "2026-12-05T16:34:01.025Z"
   },
   {
    "id": "mercar-03",
@@ -345,10 +345,10 @@
    "categoria": "Frutas y verduras",
    "producto": "Yuca (sancocho y sudado)",
    "cantidad": "8 kg",
-   "comprado": false,
+   "comprado": true,
    "responsables": "",
-   "comprado_por": "",
-   "actualizado": ""
+   "comprado_por": "Lorena Valencia",
+   "actualizado": "2026-12-05T16:34:22.912Z"
   },
   {
    "id": "mercar-06",
@@ -356,10 +356,10 @@
    "categoria": "Frutas y verduras",
    "producto": "Mazorca tierna (sancocho)",
    "cantidad": "25 unidades",
-   "comprado": false,
+   "comprado": true,
    "responsables": "",
-   "comprado_por": "",
-   "actualizado": ""
+   "comprado_por": "Lorena Valencia",
+   "actualizado": "2026-12-05T16:34:24.734Z"
   },
   {
    "id": "mercar-07",
