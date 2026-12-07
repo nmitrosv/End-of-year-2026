@@ -65,8 +65,8 @@
    "comida": "cena",
    "personas": 21,
    "restaurante": false,
-   "plato": "Pechuga a la plancha con arroz, patacones y ensalada",
-   "detalle": "Cena de llegada, ligera y rápida de montar. Arroz blanco, patacón de plátano verde y ensalada verde con tomate. Para 21 personas (sin señoras de servicio)."
+   "plato": "Pechuga a la plancha con arroz, patacones. Vegetales al vapor",
+   "detalle": "Cena de llegada, ligera y rápida de montar. Arroz blanco, patacón de plátano verde. Vegetales al vapor. Brócoli, coliflor y zanahoria.\nAderezo para la ensalada."
   },
   {
    "id": "m03",
@@ -119,8 +119,8 @@
    "comida": "almuerzo",
    "personas": 23,
    "restaurante": false,
-   "plato": "Arroz con pollo y ensalada de la casa",
-   "detalle": "Un solo caldero grande, fácil para dos cocineras. Ensalada de lechuga, tomate, zanahoria y pepino. Para 23 personas."
+   "plato": "Arroz con pollo y ensalada de la casa. Ensalada Fresca campesina",
+   "detalle": "Un solo caldero grande, fácil para dos cocineras. Para 23 personas.\nEnsalada fresca campesina. Aguacate, tomate, pepino cohombro, y cilantro. Aderezo para la ensalada."
   },
   {
    "id": "m09",
@@ -153,16 +153,16 @@
    "id": "m12",
    "dia": "2026-12-30",
    "comida": "almuerzo",
-   "personas": 23,
+   "personas": 27,
    "restaurante": false,
    "plato": "Bandeja paisa",
-   "detalle": "Plato fuerte de la semana, SOLO en almuerzo por lo pesado: fríjoles, arroz, carne molida, chicharrón, huevo frito, tajadas de plátano maduro, arepa y aguacate. Guardar fríjoles para el calentado del 31. Para 23 personas."
+   "detalle": "Plato fuerte de la semana, SOLO en almuerzo por lo pesado: fríjoles, arroz, carne molida, chicharrón, huevo frito, tajadas de plátano maduro, arepa y aguacate. Guardar fríjoles para el calentado del 31. Para 23 personas. Ensalada de zanahoria rallada, pimenton en tiras y nueces"
   },
   {
    "id": "m13",
    "dia": "2026-12-30",
    "comida": "snack",
-   "personas": 23,
+   "personas": 27,
    "restaurante": false,
    "plato": "Pandebonos con café",
    "detalle": "Pandebonos listos (se compran hechos, solo calentar) y café de la región. Para 23 personas (incluye a las señoras de servicio)."
@@ -171,7 +171,7 @@
    "id": "m14",
    "dia": "2026-12-30",
    "comida": "cena",
-   "personas": 21,
+   "personas": 25,
    "restaurante": false,
    "plato": "Sopa ligera de verduras con pollo desmechado, arepa con queso y fruta picada",
    "detalle": "Cena ligera después de la bandeja paisa del almuerzo: sopa de verduras (zanahoria, habichuela, arveja y demás verduras para sopas de la lista) con un poco de pollo desmechado de la bandeja, arepa con queso y fruta picada. Sin papa ni arroz extra. Para 21 personas."
@@ -180,7 +180,7 @@
    "id": "m15",
    "dia": "2026-12-31",
    "comida": "desayuno",
-   "personas": 23,
+   "personas": 27,
    "restaurante": false,
    "plato": "Calentado de fríjoles con huevo",
    "detalle": "Calentado con los fríjoles del 30, huevo frito o revuelto, arepa y queso. Siempre: huevos, fruta del día, pan, arepas, jugo de naranja natural, café o té y agua. Para 23 personas."
@@ -189,10 +189,10 @@
    "id": "m16",
    "dia": "2026-12-31",
    "comida": "almuerzo",
-   "personas": 23,
+   "personas": 27,
    "restaurante": false,
-   "plato": "Tilapia a la plancha con arroz, patacón y ensalada",
-   "detalle": "Pescado sencillo a la plancha con limón. Almuerzo ligero a propósito: en la noche es la cena de fin de año. Para 23 personas."
+   "plato": "Tilapia a la plancha con arroz, patacón. Ensalada verde con mango",
+   "detalle": "Pescado sencillo a la plancha con limón. Ensalada verde con mango: lechuga, mango firme pelado, aguacate , cilantro fresco. Almuerzo ligero a propósito: en la noche es la cena de fin de año. Para 23 personas."
   },
   {
    "id": "m17",
@@ -210,7 +210,7 @@
    "personas": 21,
    "restaurante": false,
    "plato": "Cena de fin de año: pernil al horno, natilla y buñuelos",
-   "detalle": "Cena especial de Año Nuevo: pernil de cerdo al horno, ensalada de papa, arroz árabe y ensalada verde. Postre: natilla y buñuelos. A medianoche: brindis con vino espumoso o sidra y las 12 uvas por persona. Para 21 personas."
+   "detalle": "Cena especial de Año Nuevo: pernil de cerdo al horno, ensalada de papa, arroz árabe. Ensalada de espinaca, manzana, pepino y nueces.  Postre: natilla y buñuelos. A medianoche: brindis con vino espumoso o sidra y las 12 uvas por persona. Para 21 personas."
   },
   {
    "id": "m19",
@@ -227,8 +227,8 @@
    "comida": "almuerzo",
    "personas": 23,
    "restaurante": false,
-   "plato": "Sudado de carne con papa, yuca y arroz",
-   "detalle": "Clásico y rendidor, en olla grande. Con aguacate. Para 23 personas."
+   "plato": "Sudado de carne con papa, yuca y arroz. Ensalada verde de vegetales cocidos",
+   "detalle": "Clásico y rendidor, en olla grande. Con aguacate. Para 23 personas. Ensalada verde de vegetales cocidos: habichuela, brocoli, manojo de perejil y giso de tomate cebolla y ajo."
   },
   {
    "id": "m21",
@@ -542,7 +542,7 @@
    "super": "exito",
    "categoria": "Granos y despensa",
    "producto": "Fríjol cargamanto (bandeja paisa y calentado)",
-   "cantidad": "3 kg",
+   "cantidad": "4 kg",
    "comprado": false,
    "responsables": "",
    "comprado_por": "",
@@ -839,7 +839,7 @@
    "super": "olimpica",
    "categoria": "Carnes y pollo",
    "producto": "Carne molida (bandeja paisa)",
-   "cantidad": "3 kg",
+   "cantidad": "4 kg",
    "comprado": false,
    "responsables": "",
    "comprado_por": "",
@@ -872,7 +872,7 @@
    "super": "olimpica",
    "categoria": "Carnes y pollo",
    "producto": "Filetes de tilapia (almuerzo del 31 de diciembre)",
-   "cantidad": "5 kg",
+   "cantidad": "6 kg",
    "comprado": false,
    "responsables": "",
    "comprado_por": "",
@@ -893,8 +893,8 @@
    "id": "olimpica-09",
    "super": "olimpica",
    "categoria": "Carnes y pollo",
-   "producto": "Chorizos para la parrillada (2 de enero)",
-   "cantidad": "25 unidades",
+   "producto": "Chorizos para la parrillada y bandeja paisa",
+   "cantidad": "40 unidades",
    "comprado": false,
    "responsables": "",
    "comprado_por": "",
@@ -1016,6 +1016,61 @@
    "categoria": "Bebidas",
    "producto": "Sidra sin alcohol o jugo de uva espumoso (brindis del niño)",
    "cantidad": "1 botella",
+   "comprado": false,
+   "responsables": "",
+   "comprado_por": "",
+   "actualizado": ""
+  },
+  {
+   "id": "c-mxcdag10sdoe",
+   "super": "exito",
+   "categoria": "Carnes y pollo",
+   "producto": "Salchichas rancheras desayunos",
+   "cantidad": "2 paquetes",
+   "comprado": false,
+   "responsables": "",
+   "comprado_por": "",
+   "actualizado": ""
+  },
+  {
+   "id": "c-mxcdevmmmga8",
+   "super": "exito",
+   "categoria": "Despensa",
+   "producto": "Cereal/ Feoot loops- Chocapic",
+   "cantidad": "2 cajas",
+   "comprado": false,
+   "responsables": "",
+   "comprado_por": "",
+   "actualizado": ""
+  },
+  {
+   "id": "c-mxcgzklekh5w",
+   "super": "mercar",
+   "categoria": "Frutas y verduras",
+   "producto": "Ají",
+   "cantidad": "2 tarros",
+   "comprado": false,
+   "responsables": "",
+   "comprado_por": "",
+   "actualizado": ""
+  },
+  {
+   "id": "c-mxch1uwyof9r",
+   "super": "mercar",
+   "categoria": "Frutas y verduras",
+   "producto": "Brocoli",
+   "cantidad": "2 kg",
+   "comprado": false,
+   "responsables": "",
+   "comprado_por": "",
+   "actualizado": ""
+  },
+  {
+   "id": "c-mxch48lzqe5d",
+   "super": "mercar",
+   "categoria": "Frutas y verduras",
+   "producto": "Coliflor",
+   "cantidad": "2 kg",
    "comprado": false,
    "responsables": "",
    "comprado_por": "",
@@ -1483,7 +1538,7 @@
  "Notas": [
   {
    "id": "general",
-   "valor": ""
+   "valor": "Hola! Nanis no come huevo. Si se pueden agregar cereales, chocolisto y salchichas para el desayuno! "
   }
  ]
 }
