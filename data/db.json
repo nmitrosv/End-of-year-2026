@@ -57,7 +57,7 @@
    "personas": 19,
    "restaurante": false,
    "plato": "Empanadas de papa y carne con ají suave",
-   "detalle": "Bienvenida en la tarde. Se compran listas congeladas: solo descongelar y freír u hornear. Acompañar con limonada o jugo natural. Para 23 personas (incluye a las señoras de servicio)."
+   "detalle": "Bienvenida en la tarde. Se compran listas congeladas: solo descongelar y freír u hornear. Acompañar con limonada o jugo natural."
   },
   {
    "id": "m02",
@@ -156,7 +156,7 @@
    "personas": 27,
    "restaurante": false,
    "plato": "Bandeja paisa con Ensalada",
-   "detalle": "Plato fuerte de la semana, SOLO en almuerzo por lo pesado: fríjoles, arroz, carne molida, chicharrón, huevo frito, tajadas de plátano maduro, arepa y aguacate. Guardar fríjoles para el calentado del 31. Para 23 personas. Ensalada de zanahoria rallada, pimenton en tiras y nueces"
+   "detalle": "Plato fuerte de la semana, SOLO en almuerzo por lo pesado: fríjoles, arroz, carne molida, chorizo, chicharrón, huevo frito, tajadas de plátano maduro, arepa y aguacate. Guardar fríjoles para el calentado del 31. Ensalada de zanahoria rallada, pimenton en tiras y nueces"
   },
   {
    "id": "m13",
@@ -165,7 +165,7 @@
    "personas": 27,
    "restaurante": false,
    "plato": "Pandebonos y Pandeyucas con café",
-   "detalle": "Pandebonos listos (se compran hechos, solo calentar) y café de la región. Para 23 personas (incluye a las señoras de servicio)."
+   "detalle": "Pandebonos listos (se compran hechos, solo calentar) y café de la región. Para 27 personas (incluye a las señoras de servicio)."
   },
   {
    "id": "m14",
@@ -174,7 +174,7 @@
    "personas": 25,
    "restaurante": false,
    "plato": "Sopa ligera de verduras con pollo desmechado, arepa con queso y fruta picada",
-   "detalle": "Cena ligera después de la bandeja paisa del almuerzo: sopa de verduras (zanahoria, habichuela, arveja y demás verduras para sopas de la lista) con un poco de pollo desmechado de la bandeja, arepa con queso y fruta picada. Sin papa ni arroz extra. Para 21 personas."
+   "detalle": "Cena ligera después de la bandeja paisa del almuerzo: sopa de verduras (zanahoria, habichuela, arveja y demás verduras para sopas de la lista) con un poco de pollo desmechado de la bandeja, arepa con queso y fruta picada. Sin papa ni arroz extra."
   },
   {
    "id": "m15",
@@ -183,7 +183,7 @@
    "personas": 27,
    "restaurante": false,
    "plato": "Calentado de fríjoles con huevo",
-   "detalle": "Calentado con los fríjoles del 30, huevo frito o revuelto, arepa y queso. Siempre: huevos, fruta del día, pan, arepas, jugo de naranja natural, café o té y agua. Para 23 personas."
+   "detalle": "Calentado con los fríjoles del 30, huevo frito o revuelto, arepa y queso. Siempre: huevos, fruta del día, pan, arepas, jugo de naranja natural, café o té y agua."
   },
   {
    "id": "m16",
@@ -192,7 +192,7 @@
    "personas": 27,
    "restaurante": false,
    "plato": "Tilapia a la plancha al curry con arroz, patacón. Ensalada verde con mango",
-   "detalle": "Pescado sencillo a la plancha con limón. Ensalada verde con mango: lechuga, mango firme pelado, aguacate , cilantro fresco. Almuerzo ligero a propósito: en la noche es la cena de fin de año. Para 23 personas."
+   "detalle": "Pescado sencillo a la plancha con limón. Ensalada verde con mango: lechuga, mango firme pelado, aguacate , cilantro fresco. Almuerzo ligero a propósito: en la noche es la cena de fin de año."
   },
   {
    "id": "m17",
