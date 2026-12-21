@@ -69,35 +69,20 @@ CAMBIOS_REVISION_2 = {  # ya aplicados el 21 de diciembre (versión 315 de la ho
 }
 
 # Ajustes pedidos después de la revisión, ya aplicados: costilla de res
-# (exito-costilla, versión 316) y líquido para vegetales (ara_d1-vegetales, versión 317).
+# (exito-costilla, versión 316), líquido para vegetales (ara_d1-vegetales, versión 317),
+# notas generales (versiones 318 y 319). Ahora se agrega el hielo.
 CAMBIOS = {}
-NUEVOS = []
+
+NUEVOS = [
+    {"id": "otro-hielo", "super": "otro", "categoria": "Bebidas",
+     "producto": "Hielo en bolsa (la finca no tiene máquina de hielo)",
+     "cantidad": "unos 40 kg en toda la estadía, en 3 o 4 compras (más para la noche del 31)",
+     "comprado": False, "responsables": "", "comprado_por": "", "actualizado": ""},
+]
 
 # Líneas de las notas generales que se cambian (texto nuevo) o se borran (None).
 # Se comparan sin importar mayúsculas ni espacios; el resto de la nota queda igual.
-# Ya aplicado antes: se borró "Liquido limpiar vegetales" (versión 318).
-LINEAS_NOTA_CAMBIAR = {
-    "Confirmar si hay air fryer.":
-        "Air fryer: sí hay una en la finca.",
-    "Horario personal de servicio.":
-        "Personal de servicio: de 8:00 a. m. a 5:00 p. m., con una hora de descanso para "
-        "almorzar. El almuerzo del personal lo damos nosotros (los huéspedes).",
-    "¿Cuántas neveras hay? De que capacidad?":
-        "Neveras: hay dos de gran capacidad, un nevecón de dos puertas y una nevera grande "
-        "de una puerta.",
-    "Reconfirmar personal de servicio para el 1 de enero.":
-        "El personal de servicio sí trabaja el 1 de enero.",
-    "Preguntar si la finca da el papel higiénico.":
-        "Papel higiénico: Terralago da la dotación inicial en todos los baños. Cuando se "
-        "acabe, lo reponemos nosotros.",
-    "Preguntar si hay hieleras aparte.":
-        "Hielo: hay recipientes para guardar hielo, pero no hay máquina de hielo.",
-    "Preguntar si se pueden descargar maletas antes de las 3pm.":
-        "Maletas: se pueden dejar antes de las 3:00 p. m. sin problema.",
-    "Preguntar si hay que llevar sabanas y toallas (incluidas de piscina).":
-        "Sábanas y toallas: la finca da ropa de cama, toallas de baño y una toalla de "
-        "piscina por huésped.",
-}
+LINEAS_NOTA_CAMBIAR = {}
 
 
 def norm(s):
