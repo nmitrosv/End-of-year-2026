@@ -68,15 +68,15 @@ CAMBIOS_REVISION_2 = {  # ya aplicados el 21 de diciembre (versión 315 de la ho
     "c-mxckuplq6i8d": ("22 rollos", "30 rollos (además de la dotación inicial de la finca)", None, None),
 }
 
-# Ajustes pedidos después de la revisión. La costilla de res (exito-costilla, 2 kg)
-# ya se agregó en la versión 316 de la hoja; ahora se agrega el líquido para vegetales.
+# Ajustes pedidos después de la revisión, ya aplicados: costilla de res
+# (exito-costilla, versión 316) y líquido para vegetales (ara_d1-vegetales, versión 317).
 CAMBIOS = {}
+NUEVOS = []
 
-NUEVOS = [
-    {"id": "ara_d1-vegetales", "super": "ara_d1", "categoria": "Aseo y cocina",
-     "producto": "Líquido para limpiar y desinfectar frutas y verduras",
-     "cantidad": "1 frasco grande", "comprado": False, "responsables": "",
-     "comprado_por": "", "actualizado": ""},
+# Líneas que se quitan de las notas generales (se comparan sin importar mayúsculas
+# ni espacios; el resto de la nota queda igual).
+LINEAS_NOTA_QUITAR = [
+    "Liquido limpiar vegetales",  # ya está en la lista de compras
 ]
 
 
@@ -137,6 +137,19 @@ def main():
             continue
         ops.append({"tipo": "guardar", "tabla": "Compras", "fila": n})
         aplicar.append((n["producto"], "(nuevo)", n["cantidad"]))
+
+    for nota in datos.get("Notas", []):
+        if nota["id"] != "general":
+            continue
+        lineas = str(nota.get("valor") or "").split("\n")
+        quitar = {norm(x) for x in LINEAS_NOTA_QUITAR}
+        quedan = [l for l in lineas if norm(l) not in quitar]
+        for l in lineas:
+            if norm(l) in quitar:
+                aplicar.append(("Notas generales", l.strip(), "(se borra la línea)"))
+        if len(quedan) != len(lineas):
+            ops.append({"tipo": "guardar", "tabla": "Notas",
+                        "fila": {"id": "general", "valor": "\n".join(quedan).rstrip()}})
 
     # La tabla Ingredientes alimenta las sugerencias de la página: se mantiene coherente.
     nuevas_q = {}
