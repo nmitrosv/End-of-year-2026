@@ -16,10 +16,10 @@
   var REFRESCO = Math.max(5, Number(CFG.REFRESCO_SEGUNDOS) || 10) * 1000;
 
   var COMIDAS = [
-    { id: "desayuno", nombre: "Desayuno", personas: 23 },
-    { id: "almuerzo", nombre: "Almuerzo", personas: 23 },
-    { id: "snack", nombre: "Snack de tarde", personas: 23 },
-    { id: "cena", nombre: "Cena", personas: 21 }
+    { id: "desayuno", nombre: "Desayuno", personas: 22 },
+    { id: "almuerzo", nombre: "Almuerzo", personas: 22 },
+    { id: "snack", nombre: "Snack de tarde", personas: 22 },
+    { id: "cena", nombre: "Cena", personas: 20 }
   ];
   var CATEGORIAS = ["Frutas y verduras", "Carnes y pollo", "Lácteos y huevos", "Granos y despensa",
     "Panadería", "Bebidas", "Snacks y tardes", "Aseo y cocina", "Despensa"];
@@ -60,7 +60,7 @@
     return (mismoDia ? "hoy " : d.getDate() + "/" + (d.getMonth() + 1) + " ") +
       d.toLocaleTimeString("es-CO", { hour: "numeric", minute: "2-digit" });
   }
-  function comida(id) { for (var i = 0; i < COMIDAS.length; i++) if (COMIDAS[i].id === id) return COMIDAS[i]; return { id: id, nombre: id, personas: 23 }; }
+  function comida(id) { for (var i = 0; i < COMIDAS.length; i++) if (COMIDAS[i].id === id) return COMIDAS[i]; return { id: id, nombre: id, personas: 22 }; }
   function ordenComida(id) { for (var i = 0; i < COMIDAS.length; i++) if (COMIDAS[i].id === id) return i; return 9; }
   function porId(tabla, id) { var t = db[tabla] || []; for (var i = 0; i < t.length; i++) if (t[i].id === id) return t[i]; return null; }
   function dia(id) { return porId("Dias", id) || { id: id, etiqueta: id, corto: id, nota: "" }; }
@@ -361,7 +361,11 @@
     var nSug = sug.agregar.length + sug.quitar.length;
     var html = "";
     if (!VIVO) html += bannerLocal();
-    html += "<p class='intro'>Platos sencillos para que dos cocineras los saquen sin complicarse. Desayuno, almuerzo y snack: <strong>23 personas</strong> (21 + 2 de servicio). Cena: <strong>21</strong>. El desayuno siempre trae huevos, fruta, pan, arepas, jugo de naranja y café o té; solo rota la preparación de los huevos.</p>";
+    html += "<p class='intro'>Platos sencillos para que dos cocineras los saquen sin complicarse. " +
+      "Desayuno, almuerzo y snack: <strong>" + rangoPersonas(["desayuno", "almuerzo", "snack"]) + "</strong> según el día, " +
+      "incluidas las 2 señoras de servicio (trabajan de 8:00 a. m. a 5:00 p. m., también el 1 de enero). " +
+      "Cena: <strong>" + rangoPersonas(["cena"]) + "</strong>. Cada plato dice para cuántas personas es. " +
+      "El desayuno siempre trae huevos, fruta, pan, arepas, jugo de naranja y café o té; solo rota la preparación de los huevos.</p>";
     html += "<section class='card sync-card" + (nSug ? " pendiente" : "") + "' aria-label='Lista de compras frente al menú'><div class='grow'>" +
       "<h2>" + (nSug ? plural(nSug, "ajuste sugerido", "ajustes sugeridos") + " para la lista" : "La lista de compras cubre el menú") + "</h2>" +
       "<p>" + (nSug
@@ -383,6 +387,16 @@
     });
     $("vista-menu").innerHTML = html;
     espiarDias();
+  }
+
+  /* "18 a 26 personas" con los números que tiene hoy el menú (sin los platos por fuera) */
+  function rangoPersonas(comidas) {
+    var ns = db.Menu.filter(function (p) { return comidas.indexOf(p.comida) >= 0 && !p.restaurante; })
+      .map(function (p) { return Number(p.personas); })
+      .filter(function (n) { return n > 0; });
+    if (!ns.length) return "sin platos";
+    var min = Math.min.apply(null, ns), max = Math.max.apply(null, ns);
+    return (min === max ? min : min + " a " + max) + " personas";
   }
 
   function filaPlato(p) {

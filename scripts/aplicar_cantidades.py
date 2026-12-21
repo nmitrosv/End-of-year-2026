@@ -70,15 +70,25 @@ CAMBIOS_REVISION_2 = {  # ya aplicados el 21 de diciembre (versión 315 de la ho
 
 # Ajustes pedidos después de la revisión, ya aplicados: costilla de res
 # (exito-costilla, versión 316), líquido para vegetales (ara_d1-vegetales, versión 317),
-# notas generales (versiones 318 y 319). Ahora se agrega el hielo.
+# notas generales (versiones 318 y 319) y hielo (otro-hielo, versión 320).
 CAMBIOS = {}
+NUEVOS = []
 
-NUEVOS = [
-    {"id": "otro-hielo", "super": "otro", "categoria": "Bebidas",
-     "producto": "Hielo en bolsa (la finca no tiene máquina de hielo)",
-     "cantidad": "unos 40 kg en toda la estadía, en 3 o 4 compras (más para la noche del 31)",
-     "comprado": False, "responsables": "", "comprado_por": "", "actualizado": ""},
-]
+# La tabla Ingredientes alimenta los "ajustes sugeridos" de la página. Estos productos se
+# renombraron en la lista de compras pero no en Ingredientes, así que la página sugería
+# agregarlos aunque ya estaban. Se copia el nombre y la cantidad del producto de la lista.
+# id_ingrediente: (nombre_viejo_en_ingredientes, id_en_compras)
+INGREDIENTES_ALINEAR = {
+    "g05": ("Tortillas de maíz para tacos (cena del 29 de diciembre)", "exito-28"),
+    "g11": ("Maíz tierno desgranado (mazorcada del 2 de enero)", "mercar-07"),
+    "g18": ("Chorizos para la parrillada (2 de enero)", "exito-36"),
+    "g22": ("Pollo entero / presas (sancocho y sopa de lentejas)", "exito-30"),
+    "g23": ("Pechuga de pollo (plancha, arroz con pollo y tacos desmechados)", "c-mxckyod3o1qe"),
+    "g25": ("Maicena / fécula para natilla y buñuelos (mezcla lista vale)", "exito-16"),
+    "g30": ("Queso campesino / queso para arepas y snacks", "exito-02"),
+    "g34": ("Mazorca tierna (sancocho)", "mercar-06"),
+    "g37": ("Fruta para desayuno y snacks (papaya, piña, mango, sandía, banano)", "mercar-09"),
+}
 
 # Líneas de las notas generales que se cambian (texto nuevo) o se borran (None).
 # Se comparan sin importar mayúsculas ni espacios; el resto de la nota queda igual.
@@ -164,6 +174,22 @@ def main():
         if quedan != lineas:
             ops.append({"tipo": "guardar", "tabla": "Notas",
                         "fila": {"id": "general", "valor": "\n".join(quedan).rstrip()}})
+
+    ingr = {g["id"]: g for g in datos["Ingredientes"]}
+    for gid, (n_viejo, cid) in INGREDIENTES_ALINEAR.items():
+        g, c = ingr.get(gid), compras.get(cid)
+        if not g or not c:
+            saltar.append((gid, "el ingrediente o el producto ya no existe"))
+            continue
+        if norm(g["producto"]) == norm(c["producto"]):
+            saltar.append(("Ingrediente " + c["producto"], "ya estaba alineado"))
+            continue
+        if norm(g["producto"]) != norm(n_viejo):
+            saltar.append(("Ingrediente " + g["producto"], "alguien lo cambió a mano"))
+            continue
+        ops.append({"tipo": "guardar", "tabla": "Ingredientes",
+                    "fila": {"id": gid, "producto": c["producto"], "cantidad": c["cantidad"]}})
+        aplicar.append(("Ingrediente (sugerencias)", g["producto"], c["producto"]))
 
     # La tabla Ingredientes alimenta las sugerencias de la página: se mantiene coherente.
     nuevas_q = {}
