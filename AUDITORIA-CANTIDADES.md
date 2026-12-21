@@ -102,9 +102,15 @@ galletas, Clight, café instantáneo): sin un plato que los use no hay con qué 
   reponer allá.
 - **Gaseosas (12 + 12 botellas de 1,5 L):** dan unos 300 ml por persona en almuerzos y cenas
   si la mitad toma gaseosa. Depende del gusto del grupo.
-- **El menú pide cosas que no están en la lista** (no se agregaron, como pediste):
-  costilla de res para el sancocho, nueces para la ensalada de la bandeja y la del 31, y
-  curry para la tilapia (puede estar en los aliños).
+- **El menú pide cosas que no están en la lista:** nueces para la ensalada de la bandeja y
+  la del 31, y curry para la tilapia (puede estar en los aliños).
+
+## Ajuste posterior: costilla de res
+
+Se agregó **Costilla de res para el sancocho del 28: 2 kg** (unos 90 g por persona para 22).
+Es una cantidad prudente porque el sancocho ya lleva 6,6 kg de pollo pierna pernil
+(300 g por persona): la costilla complementa y da sabor al caldo, no es la proteína
+principal. Cerca de la mitad del peso es hueso. Por eso no se tocó el pollo.
 
 ## Efecto total
 

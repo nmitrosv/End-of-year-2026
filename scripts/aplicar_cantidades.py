@@ -19,7 +19,7 @@ import urllib.request
 # que tiene hoy el menú. Detalle y cálculos en AUDITORIA-CANTIDADES.md.
 # Solo cambian cantidades: no se agregan, quitan ni renombran productos.
 # id: (cantidad_original, cantidad_nueva, nombre_original, nombre_nuevo o None)
-CAMBIOS = {
+CAMBIOS_REVISION_2 = {  # ya aplicados el 21 de diciembre (versión 315 de la hoja)
     # Frutas y verduras
     "mercar-01": ("3 kg", "8 kg (unos 25 plátanos)", None, None),
     "mercar-02": ("3 kg", "5,5 kg (unos 14 plátanos grandes)", None, None),
@@ -68,8 +68,15 @@ CAMBIOS = {
     "c-mxckuplq6i8d": ("22 rollos", "30 rollos (además de la dotación inicial de la finca)", None, None),
 }
 
-# En esta revisión no se agregan productos.
-NUEVOS = []
+# Ajuste pedido después de la revisión: solo se agrega la costilla del sancocho.
+CAMBIOS = {}
+
+NUEVOS = [
+    {"id": "exito-costilla", "super": "exito", "categoria": "Carnes y pollo",
+     "producto": "Costilla de res (sancocho del 28 de diciembre)",
+     "cantidad": "2 kg", "comprado": False, "responsables": "",
+     "comprado_por": "", "actualizado": ""},
+]
 
 
 def norm(s):
