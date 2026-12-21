@@ -1350,6 +1350,17 @@
    "responsables": "",
    "comprado_por": "",
    "actualizado": ""
+  },
+  {
+   "id": "ara_d1-vegetales",
+   "super": "ara_d1",
+   "categoria": "Aseo y cocina",
+   "producto": "Líquido para limpiar y desinfectar frutas y verduras",
+   "cantidad": "1 frasco grande",
+   "comprado": false,
+   "responsables": "",
+   "comprado_por": "",
+   "actualizado": ""
   }
  ],
  "Supermercados": [
