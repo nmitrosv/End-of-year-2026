@@ -73,11 +73,31 @@ CAMBIOS_REVISION_2 = {  # ya aplicados el 21 de diciembre (versión 315 de la ho
 CAMBIOS = {}
 NUEVOS = []
 
-# Líneas que se quitan de las notas generales (se comparan sin importar mayúsculas
-# ni espacios; el resto de la nota queda igual).
-LINEAS_NOTA_QUITAR = [
-    "Liquido limpiar vegetales",  # ya está en la lista de compras
-]
+# Líneas de las notas generales que se cambian (texto nuevo) o se borran (None).
+# Se comparan sin importar mayúsculas ni espacios; el resto de la nota queda igual.
+# Ya aplicado antes: se borró "Liquido limpiar vegetales" (versión 318).
+LINEAS_NOTA_CAMBIAR = {
+    "Confirmar si hay air fryer.":
+        "Air fryer: sí hay una en la finca.",
+    "Horario personal de servicio.":
+        "Personal de servicio: de 8:00 a. m. a 5:00 p. m., con una hora de descanso para "
+        "almorzar. El almuerzo del personal lo damos nosotros (los huéspedes).",
+    "¿Cuántas neveras hay? De que capacidad?":
+        "Neveras: hay dos de gran capacidad, un nevecón de dos puertas y una nevera grande "
+        "de una puerta.",
+    "Reconfirmar personal de servicio para el 1 de enero.":
+        "El personal de servicio sí trabaja el 1 de enero.",
+    "Preguntar si la finca da el papel higiénico.":
+        "Papel higiénico: Terralago da la dotación inicial en todos los baños. Cuando se "
+        "acabe, lo reponemos nosotros.",
+    "Preguntar si hay hieleras aparte.":
+        "Hielo: hay recipientes para guardar hielo, pero no hay máquina de hielo.",
+    "Preguntar si se pueden descargar maletas antes de las 3pm.":
+        "Maletas: se pueden dejar antes de las 3:00 p. m. sin problema.",
+    "Preguntar si hay que llevar sabanas y toallas (incluidas de piscina).":
+        "Sábanas y toallas: la finca da ropa de cama, toallas de baño y una toalla de "
+        "piscina por huésped.",
+}
 
 
 def norm(s):
@@ -142,12 +162,21 @@ def main():
         if nota["id"] != "general":
             continue
         lineas = str(nota.get("valor") or "").split("\n")
-        quitar = {norm(x) for x in LINEAS_NOTA_QUITAR}
-        quedan = [l for l in lineas if norm(l) not in quitar]
+        cambios = {norm(k): v for k, v in LINEAS_NOTA_CAMBIAR.items()}
+        quedan, vistas = [], set()
         for l in lineas:
-            if norm(l) in quitar:
-                aplicar.append(("Notas generales", l.strip(), "(se borra la línea)"))
-        if len(quedan) != len(lineas):
+            k = norm(l)
+            if k in cambios:
+                vistas.add(k)
+                aplicar.append(("Notas generales", l.strip(), cambios[k] or "(se borra la línea)"))
+                if cambios[k]:
+                    quedan.append(cambios[k])
+            else:
+                quedan.append(l)
+        for k, v in LINEAS_NOTA_CAMBIAR.items():
+            if norm(k) not in vistas:
+                saltar.append(("Nota: " + k, "esa línea ya no está en la nota"))
+        if quedan != lineas:
             ops.append({"tipo": "guardar", "tabla": "Notas",
                         "fila": {"id": "general", "valor": "\n".join(quedan).rstrip()}})
 
