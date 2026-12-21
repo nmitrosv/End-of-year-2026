@@ -68,13 +68,14 @@ CAMBIOS_REVISION_2 = {  # ya aplicados el 21 de diciembre (versión 315 de la ho
     "c-mxckuplq6i8d": ("22 rollos", "30 rollos (además de la dotación inicial de la finca)", None, None),
 }
 
-# Ajuste pedido después de la revisión: solo se agrega la costilla del sancocho.
+# Ajustes pedidos después de la revisión. La costilla de res (exito-costilla, 2 kg)
+# ya se agregó en la versión 316 de la hoja; ahora se agrega el líquido para vegetales.
 CAMBIOS = {}
 
 NUEVOS = [
-    {"id": "exito-costilla", "super": "exito", "categoria": "Carnes y pollo",
-     "producto": "Costilla de res (sancocho del 28 de diciembre)",
-     "cantidad": "2 kg", "comprado": False, "responsables": "",
+    {"id": "ara_d1-vegetales", "super": "ara_d1", "categoria": "Aseo y cocina",
+     "producto": "Líquido para limpiar y desinfectar frutas y verduras",
+     "cantidad": "1 frasco grande", "comprado": False, "responsables": "",
      "comprado_por": "", "actualizado": ""},
 ]
 
