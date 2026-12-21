@@ -1339,6 +1339,17 @@
    "responsables": "",
    "comprado_por": "",
    "actualizado": ""
+  },
+  {
+   "id": "exito-costilla",
+   "super": "exito",
+   "categoria": "Carnes y pollo",
+   "producto": "Costilla de res (sancocho del 28 de diciembre)",
+   "cantidad": "2 kg",
+   "comprado": false,
+   "responsables": "",
+   "comprado_por": "",
+   "actualizado": ""
   }
  ],
  "Supermercados": [
