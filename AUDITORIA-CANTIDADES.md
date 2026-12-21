@@ -1,83 +1,121 @@
 # Auditoría de cantidades de la lista de compras
 
-Revisión de los 65 productos contra los 27 platos del menú (fecha: 5 de diciembre de 2026).
+**Segunda revisión: 21 de diciembre de 2026.** Revisión de los 95 productos de la lista
+contra los 27 platos del menú, con el número de personas que tiene hoy cada comida.
+Solo se cambiaron cantidades: no se agregó, quitó ni renombró ningún producto.
+(La primera revisión, del 5 de diciembre, está en el historial del repositorio.)
 
 ## Supuestos
 
-- **Personas:** desayuno, almuerzo y snack para 23 (21 del grupo + 2 de servicio); cena para 21.
-  Dentro del grupo hay **un niño que no toma alcohol**.
-- **Comidas reales del menú:** 7 desayunos (28 dic a 3 ene), 6 almuerzos (28 dic a 2 ene),
-  7 snacks (27 dic a 2 ene) y 7 cenas (27 dic a 2 ene).
-- **Porciones de referencia por persona (crudo):** arroz 80 g, pollo con hueso 300 g,
-  pechuga 150 a 180 g, carne de res 200 g, filete de pescado 200 g, papa 150 a 200 g,
-  fríjol seco 80 g, lenteja seca 70 g. Son porciones de adulto generosas; el niño come menos,
-  lo que deja un margen natural.
-- Cada producto se cruzó con los platos donde realmente se usa. Varias cantidades de la lista
-  original contaban usos que el menú ya no tiene (por ejemplo, carne molida "para empanadas",
-  cuando las empanadas se compran listas).
+- **Personas por comida** (tal como están en el menú; incluyen a las 2 señoras de servicio
+  en desayuno, almuerzo y snack, todos los días):
 
-## 1. Se está comprando de más (reducir)
+  | Día | Desayuno | Almuerzo | Snack | Cena |
+  | --- | --- | --- | --- | --- |
+  | 27 dic | | | 18 | 16 |
+  | 28 dic | 18 | 22 | 22 | 20 |
+  | 29 dic | 22 | restaurante | 22 | 20 |
+  | 30 dic | 22 | 26 | 26 | 24 |
+  | 31 dic | 26 | 26 | 22 | 20 |
+  | 1 ene | 22 | 22 | 22 | 20 |
+  | 2 ene | 22 | 22 | 22 | 20 |
+  | 3 ene | 22 | | | |
 
-| Producto | Lista actual | Propuesta | Por qué |
+  En total: 154 desayunos, 118 almuerzos cocinados, 154 snacks y 140 cenas.
+- **Hay un niño** que come como un adulto pero no toma alcohol.
+- **El almuerzo del 29 es en restaurante**: el sudado ya no suma yuca, papa ni carne.
+- **Porciones por persona (crudo):** carnes 200 g (regla de las notas), pollo con hueso
+  unos 300 g cuando es el plato fuerte, arroz 80 g, papa 150 a 200 g, fríjol seco 90 g,
+  filete de pescado 200 g, un plátano maduro grande para 4 personas (regla de las notas),
+  un aguacate papelillo grande para 5 personas.
+- **Arepas:** no todo el mundo come arepa en cada comida. Se calculó 60 % en los desayunos
+  (también hay pan) y 75 % en sopa, bandeja y parrillada. Paquetes de 5.
+- Las compras de la cena y el snack del 27 (que se hacen en Manizales) siguen contadas en
+  la lista.
+
+## 1. Se compraba de más (baja)
+
+| Producto | Antes | Ahora | Cálculo |
 | --- | --- | --- | --- |
-| Papa pastusa | 20 kg | **13 kg** | Se usa en sancocho (3,5 kg), sudado (4,6 kg), ensalada de papa del 31 (3,2 kg) y un poco en lentejas. La sopa del 30 es "sin papa" y la parrillada usa papa criolla. |
-| Cebolla larga y cabezona | 6 kg de cada una (12 kg) | **4 kg cabezona + 2 kg larga** | Sumando pericos, hogao, sudado, sancocho, arroz con pollo, encurtido y ensaladas no se pasa de 6 kg en total. |
-| Ajo | 1 kg | **400 g** (unas 8 cabezas) | Ninguna receta del menú usa más de 2 o 3 cabezas. |
-| Zanahoria, habichuela, arveja | 10 kg | **6 kg** | Lentejas (1 kg), arroz con pollo (1,2 kg), sopa de verduras del 30 (2,5 kg), ensalada (0,5 kg). El menú no tiene cremas. |
-| Plátano verde | 12 kg | **10 kg** | Patacones dos veces (27 y 31) más el sancocho: unos 33 plátanos. |
-| Plátano maduro | 8 kg | **7 kg** | Tajadas de la bandeja y plátano asado de la parrillada: medio plátano por persona cada vez. |
-| Pollo entero / presas | 14 kg | **10 kg** | Sancocho (7 kg) y sopa de lentejas con pollo (2 a 3 kg). El sudado del 1 de enero es de **carne**, no de pollo. |
-| Pechuga de pollo | 12 kg | **9 kg** | Plancha del 27 (3,8 kg), arroz con pollo (2,8 kg) y tacos del 29 (2,1 kg). |
-| Carne molida | 6 kg | **3 kg** | Solo la bandeja paisa la usa. Las empanadas se compran **listas**. |
-| Carne para sudar | 8 kg | **5 kg** | Solo el sudado del 1 de enero (23 × 200 g). La parrillada ya tiene su propia carne en otra línea. |
-| Fríjol cargamanto | 5 kg | **3 kg** | Bandeja (1,9 kg seco) más lo que se guarda para el calentado del 31. |
-| Lentejas | 2 kg | **1,5 kg** | Una sopa para 21 personas. |
-| Filetes de tilapia | 5,5 kg | **5 kg** | 23 filetes de 200 g son 4,6 kg. |
-| Morcilla | 2 kg | **1,5 kg** | Con carne y chorizo en la misma parrillada, media morcilla por persona alcanza. |
-| Jamón tajado | 1,5 kg | **1 kg** | Un solo desayuno (revueltos con jamón del 2 de enero). |
-| Papa ripio | 4 paquetes grandes | **2 paquetes** | Es solo el topping de la mazorcada (unos 20 g por persona). |
-| Limones | 5 kg | **3,5 kg** | Limonada del 27, tilapia, cebolla encurtida y guacamoles. |
-| Maíz tierno desgranado | 3 kg | **2,5 kg** | Mazorcada del 2 (1,7 kg) y huevos con maíz del 29 (0,7 kg). |
-| Mostaza | 1 frasco de 400 g | **1 frasco de 200 g** | Solo se usa en los perros del 1 de enero. |
-| Panela | 3 kg | **1,5 kg** | El menú no tiene aguapanela; queda para la natilla y algún café. |
-| **Vino espumoso o sidra** | **6 botellas** | **4 botellas + 1 sin alcohol** | Brindis para **20 adultos** (21 del grupo menos el niño): una botella da 6 copas de brindis, así que 4 botellas son 24 copas. Agregar **1 sidra sin alcohol o jugo de uva espumoso** para el niño. |
+| Papa pastusa | 13 kg | **7 kg** | Sancocho del 28 (22 × 160 g = 3,5 kg) y ensalada de papa del 31 (20 × 150 g = 3 kg). La sopa del 30 es sin papa, el sudado es en restaurante y la parrillada usa criolla. |
+| Papa criolla | 6 kg | **4 kg** | Solo la parrillada del 2 (22 × 180 g). Ningún snack del menú lleva papa criolla. |
+| Yuca | 8 kg | **4 kg** | Solo el sancocho (22 × 180 g, con cáscara). El sudado es en restaurante. |
+| Mazorca tierna | 25 | **22** | Sancocho (8 mazorcas en trozos) y parrillada (media o una por persona: 14). |
+| Tomate chonto | 10 kg | **8 kg** | Pericos ×2 (2 kg), hogao (0,7), hamburguesas (0,8), tacos (0,8), ensalada campesina (1,3), guisos de sancocho, fríjoles, arroz con pollo y sopa (2 kg), guacamoles (0,5). |
+| Lechuga, pepino y hierbas | 6 kg + 4 atados | **5 kg + 4 atados** | Ensalada de la tilapia (1,6 kg), ensalada de verdes del 31 (1,5 kg), ensalada campesina (1,1 kg), hamburguesas (0,3 kg). |
+| Limones | 7 kg | **4 kg** | Limonada del 27 (1,2 kg), tilapia, cebolla encurtida, 4 guacamoles, aderezos y para servir con sopas. |
+| Uvas del brindis | 3 kg | **2,5 kg** | 20 personas en la cena × 12 uvas = 240 uvas (el niño también). |
+| Brócoli | 2 kg | **1,5 kg** | Solo los vegetales al vapor del 27 (16 personas). |
+| Coliflor | 2 kg | **1 kg** | Igual: una cabeza grande alcanza para 16. |
+| Pimentón | 8 | **6** | Ensalada de la bandeja (3), arroz con pollo (2), sopa (1). |
+| Huevos | 12 cubetas | **11 cubetas** (330) | 2 por persona en 6 desayunos y 1,5 en el calentado (unos 295), 26 para la bandeja y unos 10 de cocina. |
+| Arroz blanco | 15 kg | **13 kg** | Cena del 27 (1,3), sancocho (1,8), bandeja (2,1), calentado (1), tilapia (2,1), arroz árabe (1,6), arroz con pollo (2,2): 12,1 kg más margen. |
+| Fríjol cargamanto | 4 kg | **3,5 kg** | Bandeja (26 × 90 g = 2,3 kg) y calentado del 31 (26 × 50 g = 1,3 kg). |
+| Filete de pechuga (plancha) | 4 kg | **3,5 kg** | Cena del 27 para 16 × 200 g = 3,2 kg. |
+| Carne molida | 4 kg | **3,5 kg** | Bandeja para 26 × 135 g. La bandeja ya lleva chicharrón, chorizo y huevo, así que no aplica la regla de 200 g para esta carne sola. |
+| Filetes de tilapia | 6 kg | **5,5 kg** | 26 × 200 g = 5,2 kg. |
+| Lomo de cerdo | 6 unidades | **4,5 kg** | Cena del 31 para 20 × 200 g = 4 kg, más margen por ser la cena especial. Se pasa a kilos porque el tamaño de "una unidad" cambia mucho. |
+| Empanadas congeladas | 46 + 70 mini | **45 + 66 mini** | 18 × 2,5 el 27 y 22 × 3 mini el 31 (snack ligero antes de la cena). |
+| Buñuelos listos | 50 | **40** | 2 por persona en la cena del 31, que además tiene torta, natilla y helado. Se ponen duros en un par de días. |
+| Pepinillos | 2 tarros | **1 tarro** | Solo las hamburguesas del 28. |
 
-## 2. Probablemente falta (revisar)
+## 2. Faltaba (sube)
 
-Estas no son compras de más, pero salieron cortas al cruzarlas con el menú. Conviene saberlo
-antes de la compra grande.
-
-| Producto | Lista actual | Propuesta | Por qué |
+| Producto | Antes | Ahora | Cálculo |
 | --- | --- | --- | --- |
-| Pan para perros calientes | 3 paquetes | **4 paquetes** (25 panes) | Hay 25 salchichas y los paquetes traen 6 u 8 panes: con 3 paquetes sobran salchichas sin pan. |
-| Salsa de tomate | 1 botella de 500 ml | **1 kg** (2 botellas) | Se usa en los perros del 1 y en la mazorcada del 2. |
-| Mayonesa | 1 frasco de 500 g | **1 kg** | Igual que la salsa de tomate: perros y mazorcada. |
-| Leche deslactosada | 12 L | **16 L** | Café con leche de 7 desayunos (unos 8 L), chocolate del 29 (6 L) y natilla (3 L). |
-| Queso campesino | 6 kg | **8 kg**, en dos compras | Aparece en unas 12 comidas: arepas con queso casi todos los días, tacos, mazorcada, arepitas y la fruta con queso. |
-| Naranjas para jugo | 25 kg | **30 kg**, en dos compras | 25 kg dan unos 60 vasos y el menú pide jugo en 7 desayunos para 23. Aun suponiendo que no todos toman jugo a diario, queda corto. |
-| Fruta surtida | 20 kg | **30 kg**, en dos compras | Fruta en 7 desayunos, la fruta picada del 28, el salpicón del 1 y la fruta de la cena del 30. La piña, la papaya y la sandía pierden casi la mitad en cáscara. |
-| Empanadas congeladas | 4 paquetes | **Contar unidades** | Cubren dos snacks: unas 46 empanadas para el 27 y unas 70 mini para el 31. Según el tamaño del paquete pueden hacer falta 6 a 7. |
-| Deditos y pandebonos | 4 paquetes | **8 paquetes** (4 de cada uno) | Son dos snacks distintos (29 y 30) para 23 personas cada uno. |
+| Plátano verde | 3 kg | **8 kg** (unos 25) | Patacones del 27 (16 personas: 8 plátanos) y del 31 (26: 13), más sancocho (5). |
+| Plátano maduro | 3 kg | **5,5 kg** (unos 14) | Regla de las notas, uno grande para 4: bandeja (26: 7) y parrillada (22: 6), más uno de margen. |
+| Fruta surtida | 30 kg | **40 kg**, en dos compras | Unos 25 kg comestibles: 154 desayunos × 80 g (12 kg), fruta picada del 28 y salpicón del 1 (6,6 kg), fruta de la cena del 30 (2,4 kg), mango y manzana de ensaladas (1,5 kg), jugo natural del 31 (2 kg). Piña, papaya y sandía pierden casi la mitad en cáscara. |
+| Aguacates | 30 | **32 papelillo** | Sancocho (5), tacos (5), bandeja (7), ensalada de la tilapia (3), ensalada campesina (3), perros (4), parrillada (5). Comprar un día antes de cada uso. |
+| Queso | 8 kg | **9 kg**, en dos compras | Arepas con queso en 7 desayunos (3,7 kg), revueltos del 2 (0,7), fruta con queso (0,9), hamburguesas (0,5), tacos (0,8), arepa con queso del 30 (0,7), arepitas (0,7), mazorcada (0,8). |
+| Leche deslactosada | 16 L | **20 L** | Café con leche de 7 desayunos (11 L), chocolate del 29 (3 L), natilla (2,5 L), cereal (3 L), café de los snacks del 30 y del 2 (1 L). |
+| Arepas listas | 12 paquetes | **35 paquetes de 5** (unas 175) | 154 desayunos × 60 % (92), sopa del 30 (18), bandeja (20), parrillada (17), arepitas del 2 (22): unas 170. Mitad el 27 y mitad el 30. |
+| Salsa de tomate | 1 kg | **1,5 kg** | Tres noches con salsa: hamburguesas con papas, perros con papas y mazorcada. |
+| Mayonesa | 1 kg | **1,5 kg** | Hamburguesas, perros y mazorcada (1 kg) más la ensalada de papa del 31. |
+| Pechuga entera (arroz con pollo y tacos) | 4 kg | **7 kg** | Arroz con pollo (22) y tacos (20): 42 porciones × 165 g con hueso. Con 4 kg quedaban menos de 100 g por persona. |
+| Chorizos | 40 | **48** | Uno por persona en la bandeja (26) y en la parrillada (22). |
+| Carne de hamburguesa y pan | 21 y 21 | **24 y 24** | 20 personas en la cena y algunos repiten. |
+| Papas precocidas | 2 paquetes | **3 kg** | 20 × 150 g. Se pasa a kilos porque el tamaño del paquete varía. |
+| Deditos y pandebonos | 8 paquetes | **66 deditos + 52 pandebonos** | 22 × 3 deditos el 29 y 26 × 2 pandebonos o pandeyucas el 30. Contar unidades por paquete al comprar. |
+| Papel higiénico | 22 rollos | **30 rollos** | La finca da la dotación inicial; para 22 personas durante 7 días se gastan unos 35 a 40 rollos. |
 
-## 3. Cantidades razonables (sin cambio)
+## 3. Se quedan igual (están bien)
 
-Huevos (12 cubetas: 2 por persona en 7 desayunos más la bandeja), aguacates (30), tomate,
-mazorcas, yuca, lechuga y pepino, uvas del brindis (12 por persona, **incluido el niño**),
-arroz (15 kg, con margen; lo que sobre no se daña), harina y arepas listas, pan tajado, café,
-té, chocolate, mantequilla, aceite, pernil (8 kg con hueso para 21), chicharrón, carne de
-parrillada (6 kg: también alimenta la mazorcada de esa noche), chorizos, salchichas, tortillas,
-crema agria, gaseosas, agua, papas fritas, bocadillo y los productos de aseo.
+Naranjas (30 kg: un vaso de 150 ml para el 60 % de los desayunos), maíz tierno desgranado,
+cebollas, zanahoria y verduras para sopa (6 kg), ajo, mantequilla, pan tajado, café, té,
+chocolate, panela, aceite, aliños, mezcla de natilla, vino espumoso (4 botellas: 24 copas para
+19 adultos) y la sidra sin alcohol del niño, salchichas y pan de perros (25), mostaza, salsa de
+piña, jamón, tortillas, crema agria, pollo pierna pernil (10 kg: sancocho 6,6 kg y sopa 3,6 kg),
+chicharrón (4 kg), carne de parrillada (6 kg: también alimenta la mazorcada), morcilla,
+papas de paquete, papa ripio, bocadillo, ají, apio, jengibre, leche de coco, aceite de oliva,
+balsámico, salsa soya, salsa de ciruelas, fideos, cerveza para adobar, torta negra y los
+productos de aseo.
+
+Tampoco se tocaron los productos que **no aparecen en ningún plato del menú** y que el grupo
+agregó por gusto (helado, arequipe, obleas, mora, cereal, salchichas rancheras, champiñones,
+galletas, Clight, café instantáneo): sin un plato que los use no hay con qué calcularlos.
+
+## Para revisar ustedes (no se cambió nada)
+
+- **Agua (4 botellones de 20 L):** alcanza si el agua de la llave de la finca se puede tomar
+  o usar para cocinar. Si solo se va a tomar agua embotellada, harían falta unos 8; se puede
+  reponer allá.
+- **Gaseosas (12 + 12 botellas de 1,5 L):** dan unos 300 ml por persona en almuerzos y cenas
+  si la mitad toma gaseosa. Depende del gusto del grupo.
+- **El menú pide cosas que no están en la lista** (no se agregaron, como pediste):
+  costilla de res para el sancocho, nueces para la ensalada de la bandeja y la del 31, y
+  curry para la tilapia (puede estar en los aliños).
 
 ## Efecto total
 
-- **Se dejan de comprar unos 41 kg** entre papa, cebolla, verduras, plátano, pollo y carnes,
-  más 2 botellas de vino y 2 paquetes de papa ripio. Las carnes son lo que más pesa en el
-  presupuesto: solo pollo, pechuga, carne molida y carne para sudar bajan 13 kg.
-- **Se agregan unos 17 kg** de fruta, naranja y queso, y 4 L de leche, salsas y pan,
-  repartidos en dos compras para que no se dañen.
+- **Bajan unos 22 kg** entre papa (8), yuca (4), limón (3), tomate (2), arroz (2), verduras,
+  uvas y fríjol, más 1,5 kg de pechuga, carne molida y tilapia.
+- **Suben unos 18 kg** entre fruta (10), plátano (7,5) y queso (1), más 3 kg de pechuga
+  entera, 4 L de leche y unas 115 arepas. Lo que más faltaba eran las arepas, el plátano y
+  la pechuga entera.
 
 ## Recomendación de compra
 
-Fruta, naranjas, queso, pan y verduras de hoja se dañan rápido: conviene comprar la mitad
-el 27 y la otra mitad en Mercar u Olímpica hacia el 30. Lo seco (arroz, granos, harina,
-enlatados, bebidas) y las carnes congelables pueden ir en la compra grande inicial.
+Fruta, arepas, queso, tomate y verduras de hoja se dañan rápido: mitad el 27 y la otra mitad
+hacia el 30. Los aguacates, un día antes de cada uso. Lo seco y las carnes congelables pueden
+ir en la compra grande inicial.

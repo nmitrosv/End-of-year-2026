@@ -1,4 +1,5 @@
-"""Aplica a la Google Sheet las cantidades propuestas en AUDITORIA-CANTIDADES.md.
+"""Aplica a la Google Sheet las cantidades propuestas en AUDITORIA-CANTIDADES.md
+(segunda revisión, 21 de diciembre de 2026).
 
 Uso:
   python scripts/aplicar_cantidades.py URL_DEL_APPS_SCRIPT simular
@@ -14,56 +15,61 @@ import json
 import sys
 import urllib.request
 
+# Segunda revisión (21 de diciembre de 2026), con el número de personas por comida
+# que tiene hoy el menú. Detalle y cálculos en AUDITORIA-CANTIDADES.md.
+# Solo cambian cantidades: no se agregan, quitan ni renombran productos.
 # id: (cantidad_original, cantidad_nueva, nombre_original, nombre_nuevo o None)
 CAMBIOS = {
-    # Se compra de más
-    "mercar-01": ("12 kg", "10 kg", None, None),
-    "mercar-02": ("8 kg", "7 kg", None, None),
-    "mercar-03": ("20 kg", "13 kg", None, None),
-    "mercar-07": ("3 kg", "2,5 kg", None, None),
-    "mercar-12": ("6 kg de cada una", "4 kg de cabezona y 2 kg de larga", None, None),
-    "mercar-13": ("10 kg surtidas", "6 kg surtidas",
-                  "Zanahoria, habichuela, arveja y verduras para sopas y cremas",
-                  "Zanahoria, habichuela, arveja y verduras para sopas"),
-    "mercar-15": ("5 kg", "3,5 kg", None, None),
-    "mercar-17": ("1 kg", "400 g (unas 8 cabezas)", None, None),
-    "exito-06": ("5 kg", "3 kg", None, None),
-    "exito-07": ("2 kg", "1,5 kg", None, None),
-    "exito-13": ("3 kg", "1,5 kg", None, None),
-    "exito-17": ("6 botellas", "4 botellas (brindis de 20 adultos)", None, None),
-    "exito-25": ("1 frasco de 400 g", "1 frasco de 200 g", None, None),
-    "exito-27": ("1,5 kg", "1 kg", None, None),
-    "olimpica-01": ("14 kg", "10 kg",
-                    "Pollo entero / presas (sancocho, sudados, sopas)",
-                    "Pollo entero / presas (sancocho y sopa de lentejas)"),
-    "olimpica-02": ("12 kg", "9 kg", None, None),
-    "olimpica-04": ("6 kg", "3 kg",
-                    "Carne molida (bandeja paisa y empanadas)",
-                    "Carne molida (bandeja paisa)"),
-    "olimpica-06": ("8 kg", "5 kg",
-                    "Carne para sudar y asar (sobrebarriga o muchacho)",
-                    "Carne para sudar (sobrebarriga o muchacho)"),
-    "olimpica-07": ("5,5 kg", "5 kg", None, None),
-    "olimpica-10": ("2 kg", "1,5 kg", None, None),
-    "ara_d1-04": ("4 paquetes grandes", "2 paquetes grandes", None, None),
-    # Probablemente falta
-    "mercar-08": ("25 kg", "30 kg (mitad el 27, mitad el 30)", None, None),
-    "mercar-09": ("20 kg surtida", "30 kg surtida (mitad el 27, mitad el 30)", None, None),
-    "exito-02": ("6 kg", "8 kg (mitad el 27, mitad el 30)", None, None),
-    "exito-03": ("12 litros", "16 litros", None, None),
-    "exito-23": ("3 paquetes", "4 paquetes (25 panes, uno por salchicha)", None, None),
-    "exito-24": ("1 botella de 500 ml", "1 kg (perros y mazorcada)", None, None),
-    "exito-26": ("1 frasco de 500 g", "1 kg (perros y mazorcada)", None, None),
-    "ara_d1-01": ("4 paquetes", "unas 46 empanadas (27) + unas 70 mini (31): contar unidades por paquete", None, None),
-    "ara_d1-02": ("4 paquetes", "8 paquetes: 4 de deditos y 4 de pandebonos", None, None),
+    # Frutas y verduras
+    "mercar-01": ("3 kg", "8 kg (unos 25 plátanos)", None, None),
+    "mercar-02": ("3 kg", "5,5 kg (unos 14 plátanos grandes)", None, None),
+    "mercar-03": ("13 kg", "7 kg", None, None),
+    "mercar-04": ("6 kg", "4 kg", None, None),
+    "mercar-05": ("8 kg", "4 kg", None, None),
+    "mercar-06": ("25 unidades", "22 unidades", None, None),
+    "mercar-09": ("30 kg surtida (mitad el 27, mitad el 30)",
+                  "40 kg surtida (mitad el 27, mitad el 30)", None, None),
+    "mercar-10": ("30 unidades", "32 papelillo (comprar un día antes de cada uso)", None, None),
+    "mercar-11": ("10 kg", "8 kg (en dos compras)", None, None),
+    "mercar-14": ("6 kg + 4 atados", "5 kg + 4 atados", None, None),
+    "mercar-15": ("7 kg", "4 kg", None, None),
+    "mercar-16": ("3 kg (≈ 260 uvas)", "2,5 kg (≈ 240 uvas, 12 por persona)", None, None),
+    "c-mxch1uwyof9r": ("2 kg", "1,5 kg", None, None),
+    "c-mxch48lzqe5d": ("2 kg", "1 kg (una cabeza grande)", None, None),
+    "c-mxcjwzgek2oz": ("8 unidades", "6 unidades", None, None),
+    # Lácteos, huevos, granos y panadería
+    "exito-01": ("12 cubetas de 30", "11 cubetas de 30", None, None),
+    "exito-02": ("8 kg (mitad el 27, mitad el 30)", "9 kg (mitad el 27, mitad el 30)", None, None),
+    "exito-03": ("16 litros", "20 litros", None, None),
+    "exito-05": ("15 kg", "13 kg", None, None),
+    "exito-06": ("4 kg", "3,5 kg", None, None),
+    "exito-21": ("12 paquetes", "35 paquetes de 5 (unas 175 arepas): mitad el 27, mitad el 30", None, None),
+    "exito-24": ("1 kg (perros y mazorcada)", "1,5 kg (hamburguesas, perros y mazorcada)", None, None),
+    "exito-26": ("1 kg (perros y mazorcada)", "1,5 kg (hamburguesas, perros, mazorcada y ensalada de papa)", None, None),
+    "c-mxcl42vvwxxr": ("21 unidades", "24 unidades", None, None),
+    # Carnes
+    "exito-31": ("4 kg", "3,5 kg", None, None),
+    "exito-32": ("4 kg", "3,5 kg", None, None),
+    "exito-34": ("6 kg", "5,5 kg (unos 26 filetes de 200 g)", None, None),
+    "exito-36": ("40 unidades", "48 unidades (26 bandeja y 22 parrillada)", None, None),
+    "c-mxckyod3o1qe": ("4 Kg", "7 kg", None, None),
+    "c-mxcl2dmxhm1c": ("21 unidades", "24 unidades", None, None),
+    "c-mxclb77v7eaf": ("6 unidades", "4,5 kg", None, None),
+    # Listos, congelados y despensa
+    "ara_d1-01": ("unas 46 empanadas (27) + unas 70 mini (31): contar unidades por paquete",
+                  "unas 45 empanadas (27) y unas 66 mini (31): contar unidades por paquete", None, None),
+    "ara_d1-02": ("8 paquetes: 4 de deditos y 4 de pandebonos",
+                  "unos 66 deditos (29) y unos 52 pandebonos o pandeyucas (30): contar unidades por paquete",
+                  None, None),
+    "c-mxcl8ayuh7uw": ("2 paquetes", "3 kg", None, None),
+    "c-mxckoewmv44x": ("50 unidades", "40 unidades", None, None),
+    "c-mxckpvu6046b": ("2 tarros", "1 tarro", None, None),
+    # Aseo
+    "c-mxckuplq6i8d": ("22 rollos", "30 rollos (además de la dotación inicial de la finca)", None, None),
 }
 
-NUEVOS = [
-    {"id": "exito-sin-alcohol", "super": "exito", "categoria": "Bebidas",
-     "producto": "Sidra sin alcohol o jugo de uva espumoso (brindis del niño)",
-     "cantidad": "1 botella", "comprado": False, "responsables": "",
-     "comprado_por": "", "actualizado": ""},
-]
+# En esta revisión no se agregan productos.
+NUEVOS = []
 
 
 def norm(s):
