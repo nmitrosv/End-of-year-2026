@@ -1510,7 +1510,7 @@
   {
    "id": "g05",
    "palabras": "taco",
-   "producto": "Tortillas de maíz para tacos (cena del 29 de diciembre)",
+   "producto": "Tortillas de maíz y de harina para tacos (cena del 29 de diciembre)",
    "cantidad": "5 paquetes de 12 unidades",
    "super": "exito",
    "categoria": "Panadería"
@@ -1558,7 +1558,7 @@
   {
    "id": "g11",
    "palabras": "maíz tierno desgranado, maiz tierno desgranado",
-   "producto": "Maíz tierno desgranado (mazorcada del 2 de enero)",
+   "producto": "Maíz tierno desgranado (mazorcada del 2 de enero y para huevos al desayuno)",
    "cantidad": "2,5 kg",
    "super": "mercar",
    "categoria": "Frutas y verduras"
@@ -1614,8 +1614,8 @@
   {
    "id": "g18",
    "palabras": "chorizo",
-   "producto": "Chorizos para la parrillada (2 de enero)",
-   "cantidad": "25 unidades",
+   "producto": "Chorizos para la parrillada y bandeja paisa (Ver si se compra en Santa Rosa)",
+   "cantidad": "48 unidades (26 bandeja y 22 parrillada)",
    "super": "exito",
    "categoria": "Carnes y pollo"
   },
@@ -1646,7 +1646,7 @@
   {
    "id": "g22",
    "palabras": "sancocho",
-   "producto": "Pollo entero / presas (sancocho y sopa de lentejas)",
+   "producto": "Pollo pierna pernil (sancocho y sopa)",
    "cantidad": "10 kg",
    "super": "exito",
    "categoria": "Carnes y pollo"
@@ -1654,8 +1654,8 @@
   {
    "id": "g23",
    "palabras": "pechuga, arroz con pollo, pollo desmechado",
-   "producto": "Pechuga de pollo (plancha, arroz con pollo y tacos desmechados)",
-   "cantidad": "9 kg",
+   "producto": "Pechuga de Pollo entera (arroz con pollo y tacos desmechados)",
+   "cantidad": "7 kg",
    "super": "exito",
    "categoria": "Carnes y pollo"
   },
@@ -1670,8 +1670,8 @@
   {
    "id": "g25",
    "palabras": "natilla, buñuelos, buñuelo",
-   "producto": "Maicena / fécula para natilla y buñuelos (mezcla lista vale)",
-   "cantidad": "3 cajas de mezcla para natilla y 2 de buñuelos",
+   "producto": "Mezcla lista para natilla",
+   "cantidad": "3 cajas de mezcla para natilla",
    "super": "exito",
    "categoria": "Granos y despensa"
   },
@@ -1710,8 +1710,8 @@
   {
    "id": "g30",
    "palabras": "queso",
-   "producto": "Queso campesino / queso para arepas y snacks",
-   "cantidad": "8 kg (mitad el 27, mitad el 30)",
+   "producto": "Queso campesino / Queso Mozarella rayado / queso para arepas y snacks",
+   "cantidad": "9 kg (mitad el 27, mitad el 30)",
    "super": "exito",
    "categoria": "Lácteos y huevos"
   },
@@ -1742,8 +1742,8 @@
   {
    "id": "g34",
    "palabras": "mazorca",
-   "producto": "Mazorca tierna (sancocho)",
-   "cantidad": "25 unidades",
+   "producto": "Mazorca tierna (sancocho y asado)",
+   "cantidad": "22 unidades",
    "super": "mercar",
    "categoria": "Frutas y verduras"
   },
@@ -1766,8 +1766,8 @@
   {
    "id": "g37",
    "palabras": "salpicón, salpicon, fruta",
-   "producto": "Fruta para desayuno y snacks (papaya, piña, mango, sandía, banano)",
-   "cantidad": "30 kg surtida (mitad el 27, mitad el 30)",
+   "producto": "Fruta para desayuno y snacks (papaya, Kiwi, Manzanas, Mandarina, granadilla, piña, mango, sandía, banano)",
+   "cantidad": "40 kg surtida (mitad el 27, mitad el 30)",
    "super": "mercar",
    "categoria": "Frutas y verduras"
   },
