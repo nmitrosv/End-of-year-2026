@@ -54,7 +54,7 @@
    "id": "m01",
    "dia": "2026-12-27",
    "comida": "snack",
-   "personas": 19,
+   "personas": 18,
    "restaurante": false,
    "plato": "Empanadas de papa y carne con ají suave",
    "detalle": "Bienvenida en la tarde. Se compran listas congeladas: solo descongelar y freír u hornear. Acompañar con limonada o jugo natural."
@@ -63,7 +63,7 @@
    "id": "m02",
    "dia": "2026-12-27",
    "comida": "cena",
-   "personas": 19,
+   "personas": 16,
    "restaurante": false,
    "plato": "Pechuga a la plancha con arroz, patacones. Vegetales al vapor",
    "detalle": "Cena de llegada, ligera y rápida de montar. Arroz blanco, patacón de plátano verde. Vegetales al vapor. Brócoli, coliflor y zanahoria.\nAderezo para la ensalada."
@@ -72,34 +72,34 @@
    "id": "m03",
    "dia": "2026-12-28",
    "comida": "desayuno",
-   "personas": 23,
+   "personas": 18,
    "restaurante": false,
    "plato": "Huevos pericos con arepa y queso",
-   "detalle": "Siempre: huevos, fruta del día, pan, arepas, jugo de naranja natural, café o té y agua. Para 23 personas."
+   "detalle": "Siempre: huevos, fruta del día, pan, arepas, jugo de naranja natural, café o té y agua."
   },
   {
    "id": "m04",
    "dia": "2026-12-28",
    "comida": "almuerzo",
-   "personas": 23,
+   "personas": 22,
    "restaurante": false,
    "plato": "Sancocho de pollo con costilla de res, arroz y aguacate",
-   "detalle": "Olla grande: pollo, yuca, papa, plátano y mazorca. Se sirve con arroz blanco, aguacate y ají suave aparte. Para 23 personas."
+   "detalle": "Olla grande: pollo, yuca, papa, plátano y mazorca. Se sirve con arroz blanco, aguacate y ají suave aparte."
   },
   {
    "id": "m05",
    "dia": "2026-12-28",
    "comida": "snack",
-   "personas": 23,
+   "personas": 22,
    "restaurante": false,
    "plato": "Fruta picada con queso y bocadillo",
-   "detalle": "Papaya, piña y mango en trozos, con queso campesino y bocadillo veleño. Para 23 personas (incluye a las señoras de servicio)."
+   "detalle": "Papaya, piña y mango en trozos, con queso campesino y bocadillo veleño. (incluye a las señoras de servicio)."
   },
   {
    "id": "m06",
    "dia": "2026-12-28",
    "comida": "cena",
-   "personas": 21,
+   "personas": 20,
    "restaurante": false,
    "plato": "Hamburguesas de carne con papas fritas congeladas pre-cocidas",
    "detalle": "Hamburguesas a la parilla con tomate, cebolla, pepinillos, queso, salsas, papas fritas pre-cocidas."
@@ -108,52 +108,52 @@
    "id": "m07",
    "dia": "2026-12-29",
    "comida": "desayuno",
-   "personas": 23,
+   "personas": 22,
    "restaurante": false,
    "plato": "Huevos revueltos con maíz tierno",
-   "detalle": "Siempre: huevos, fruta del día, pan, arepas, jugo de naranja natural, café o té y agua. Para 23 personas."
+   "detalle": "Siempre: huevos, fruta del día, pan, arepas, jugo de naranja natural, café o té y agua."
   },
   {
    "id": "m08",
    "dia": "2027-01-01",
    "comida": "almuerzo",
-   "personas": 23,
+   "personas": 22,
    "restaurante": false,
    "plato": "Arroz con pollo y ensalada de la casa. Ensalada Fresca campesina",
-   "detalle": "Un solo caldero grande, fácil para dos cocineras. Para 23 personas.\nEnsalada fresca campesina. Aguacate, tomate, pepino cohombro, y cilantro. Aderezo para la ensalada."
+   "detalle": "Un solo caldero grande, fácil para dos cocineras.\nEnsalada fresca campesina. Aguacate, tomate, pepino cohombro, y cilantro. Aderezo para la ensalada."
   },
   {
    "id": "m09",
    "dia": "2026-12-29",
    "comida": "snack",
-   "personas": 23,
+   "personas": 22,
    "restaurante": false,
    "plato": "Deditos de queso horneados.",
-   "detalle": "Deditos de queso listos congelados, solo hornear o freír, con chocolate caliente u otras bebidas. Para 23 personas (incluye a las señoras de servicio)."
+   "detalle": "Deditos de queso listos congelados, solo hornear o freír, con chocolate caliente u otras bebidas. (incluye a las señoras de servicio)."
   },
   {
    "id": "m10",
    "dia": "2026-12-29",
    "comida": "cena",
-   "personas": 21,
+   "personas": 20,
    "restaurante": false,
    "plato": "Cena ligera: tacos de pollo desmechado con queso",
-   "detalle": "Cena ligera: tortillas de maíz para hacer tacos de pollo desmechado con queso, guacamole, tomate, cebolla encurtida (con limón) y salsa de sour cream. Cada quien arma sus tacos. Para 21 personas."
+   "detalle": "Cena ligera: tortillas de maíz para hacer tacos de pollo desmechado con queso, guacamole, tomate, cebolla encurtida (con limón) y salsa de sour cream. Cada quien arma sus tacos."
   },
   {
    "id": "m11",
    "dia": "2026-12-30",
    "comida": "desayuno",
-   "personas": 23,
+   "personas": 22,
    "restaurante": false,
    "plato": "Huevos fritos con arepa y queso",
-   "detalle": "Siempre: huevos, fruta del día, pan, arepas, jugo de naranja natural, café o té y agua. Para 23 personas."
+   "detalle": "Siempre: huevos, fruta del día, pan, arepas, jugo de naranja natural, café o té y agua."
   },
   {
    "id": "m12",
    "dia": "2026-12-30",
    "comida": "almuerzo",
-   "personas": 27,
+   "personas": 26,
    "restaurante": false,
    "plato": "Bandeja paisa con Ensalada",
    "detalle": "Plato fuerte de la semana, SOLO en almuerzo por lo pesado: fríjoles, arroz, carne molida, chorizo, chicharrón, huevo frito, tajadas de plátano maduro, arepa y aguacate. Guardar fríjoles para el calentado del 31. Ensalada de zanahoria rallada, pimenton en tiras y nueces"
@@ -162,16 +162,16 @@
    "id": "m13",
    "dia": "2026-12-30",
    "comida": "snack",
-   "personas": 27,
+   "personas": 26,
    "restaurante": false,
    "plato": "Pandebonos y Pandeyucas con café",
-   "detalle": "Pandebonos listos (se compran hechos, solo calentar) y café de la región. Para 27 personas (incluye a las señoras de servicio)."
+   "detalle": "Pandebonos listos (se compran hechos, solo calentar) y café de la región. (incluye a las señoras de servicio)."
   },
   {
    "id": "m14",
    "dia": "2026-12-30",
    "comida": "cena",
-   "personas": 25,
+   "personas": 24,
    "restaurante": false,
    "plato": "Sopa ligera de verduras con pollo desmechado, arepa con queso y fruta picada",
    "detalle": "Cena ligera después de la bandeja paisa del almuerzo: sopa de verduras (zanahoria, habichuela, arveja y demás verduras para sopas de la lista) con un poco de pollo desmechado de la bandeja, arepa con queso y fruta picada. Sin papa ni arroz extra."
@@ -180,7 +180,7 @@
    "id": "m15",
    "dia": "2026-12-31",
    "comida": "desayuno",
-   "personas": 27,
+   "personas": 26,
    "restaurante": false,
    "plato": "Calentado de fríjoles con huevo",
    "detalle": "Calentado con los fríjoles del 30, huevo frito o revuelto, arepa y queso. Siempre: huevos, fruta del día, pan, arepas, jugo de naranja natural, café o té y agua."
@@ -189,7 +189,7 @@
    "id": "m16",
    "dia": "2026-12-31",
    "comida": "almuerzo",
-   "personas": 27,
+   "personas": 26,
    "restaurante": false,
    "plato": "Tilapia a la plancha al curry con arroz, patacón. Ensalada verde con mango",
    "detalle": "Pescado sencillo a la plancha con limón. Ensalada verde con mango: lechuga, mango firme pelado, aguacate , cilantro fresco. Almuerzo ligero a propósito: en la noche es la cena de fin de año."
@@ -198,28 +198,28 @@
    "id": "m17",
    "dia": "2026-12-31",
    "comida": "snack",
-   "personas": 23,
+   "personas": 22,
    "restaurante": false,
    "plato": "Mini empanadas y jugo natural",
-   "detalle": "Snack temprano y ligero para llegar con hambre a la cena de fin de año. Las empanadas se compran listas congeladas. Para 23 personas (incluye a las señoras de servicio)."
+   "detalle": "Snack temprano y ligero para llegar con hambre a la cena de fin de año. Las empanadas se compran listas congeladas. (incluye a las señoras de servicio)."
   },
   {
    "id": "m18",
    "dia": "2026-12-31",
    "comida": "cena",
-   "personas": 21,
+   "personas": 20,
    "restaurante": false,
    "plato": "Cena de fin de año: lomo de cerdo al horno, natilla y buñuelos",
-   "detalle": "Cena especial de Año Nuevo: Lomo de cerdo al horno, ensalada de papa con receta de la Yaya, arroz árabe. Ensalada mix de verdes, manzana, pepino y nueces.  Postre: Torta negra navideña, natilla y buñuelos. A medianoche: brindis con vino espumoso o sidra y las 12 uvas por persona. Para 21 personas."
+   "detalle": "Cena especial de Año Nuevo: Lomo de cerdo al horno, ensalada de papa con receta de la Yaya, arroz árabe. Ensalada mix de verdes, manzana, pepino y nueces.  Postre: Torta negra navideña, natilla y buñuelos. A medianoche: brindis con vino espumoso o sidra y las 12 uvas por persona."
   },
   {
    "id": "m19",
    "dia": "2027-01-01",
    "comida": "desayuno",
-   "personas": 23,
+   "personas": 22,
    "restaurante": false,
    "plato": "Huevos pericos con arepa y queso",
-   "detalle": "Desayuno sin afán después de la trasnochada. Siempre: huevos, fruta del día, pan, arepas, jugo de naranja natural, café o té y agua. Para 23 personas."
+   "detalle": "Desayuno sin afán después de la trasnochada. Siempre: huevos, fruta del día, pan, arepas, jugo de naranja natural, café o té y agua."
   },
   {
    "id": "m20",
@@ -234,61 +234,61 @@
    "id": "m21",
    "dia": "2027-01-01",
    "comida": "snack",
-   "personas": 23,
+   "personas": 22,
    "restaurante": false,
    "plato": "Salpicón de frutas",
-   "detalle": "Frutas picadas. Para 23 personas (incluye a las señoras de servicio)."
+   "detalle": "Frutas picadas.(incluye a las señoras de servicio)."
   },
   {
    "id": "m22",
    "dia": "2027-01-01",
    "comida": "cena",
-   "personas": 21,
+   "personas": 20,
    "restaurante": false,
    "plato": "Perros calientes con papas fritas de paquete",
-   "detalle": "Cena informal y sin cocina complicada: perros calientes con salchicha, pan suave, salsa de tomate, salsa de piña, Guacamole, mostaza y mayonesa al gusto, acompañados de papas fritas de paquete. Para 21 personas."
+   "detalle": "Cena informal y sin cocina complicada: perros calientes con salchicha, pan suave, salsa de tomate, salsa de piña, Guacamole, mostaza y mayonesa al gusto, acompañados de papas fritas de paquete."
   },
   {
    "id": "m23",
    "dia": "2027-01-02",
    "comida": "desayuno",
-   "personas": 23,
+   "personas": 22,
    "restaurante": false,
    "plato": "Huevos revueltos con queso y jamón",
-   "detalle": "Siempre: huevos, fruta del día, pan, arepas, jugo de naranja natural, café o té y agua. Para 23 personas."
+   "detalle": "Siempre: huevos, fruta del día, pan, arepas, jugo de naranja natural, café o té y agua."
   },
   {
    "id": "m24",
    "dia": "2027-01-02",
    "comida": "almuerzo",
-   "personas": 23,
+   "personas": 22,
    "restaurante": false,
    "plato": "Parrillada completa al almuerzo",
-   "detalle": "Plato fuerte del día: carne asada, chorizo, morcilla, plátano maduro asado, papa salada, mazorca y guacamole, con arepas listas. Todo a la parrilla o plancha, sin complicación. Para 23 personas."
+   "detalle": "Plato fuerte del día: carne asada, chorizo, morcilla, plátano maduro asado, papa salada, mazorca y guacamole, con arepas listas. Todo a la parrilla o plancha, sin complicación."
   },
   {
    "id": "m25",
    "dia": "2027-01-02",
    "comida": "snack",
-   "personas": 23,
+   "personas": 22,
    "restaurante": false,
    "plato": "Arepitas con hogao y queso, con café",
-   "detalle": "Arepitas listas (se compran hechas, solo calentar) con hogao y queso rallado, con café. Para 23 personas (incluye a las señoras de servicio)."
+   "detalle": "Arepitas listas (se compran hechas, solo calentar) con hogao y queso rallado, con café. (incluye a las señoras de servicio)."
   },
   {
    "id": "m26",
    "dia": "2027-01-02",
    "comida": "cena",
-   "personas": 21,
+   "personas": 20,
    "restaurante": false,
    "plato": "Mazorcada con sobras de la parrillada",
-   "detalle": "Cena ligera porque el almuerzo fue parrillada: mazorcada con la carne de la parrillada picada en trozos, papa ripio, queso rallado, maíz tierno desgranado y salsa (mayonesa y salsa de tomate de la despensa). Solo calentar y mezclar, sin cocina pesada. Para 21 personas."
+   "detalle": "Cena ligera porque el almuerzo fue parrillada: mazorcada con la carne de la parrillada picada en trozos, papa ripio, queso rallado, maíz tierno desgranado y salsa (mayonesa y salsa de tomate de la despensa). Solo calentar y mezclar, sin cocina pesada."
   },
   {
    "id": "m27",
    "dia": "2027-01-03",
    "comida": "desayuno",
-   "personas": 23,
+   "personas": 22,
    "restaurante": false,
    "plato": "Huevos al gusto con arepa y queso",
    "detalle": "Último desayuno antes del check-out de las 11 a. m. Siempre: huevos, fruta del día, pan, arepas, jugo de naranja natural, café o té y agua. Para 23 personas."
@@ -716,7 +716,7 @@
   {
    "id": "exito-24",
    "super": "exito",
-   "categoria": "Granos y despensa",
+   "categoria": "Despensa",
    "producto": "Salsa de tomate (perros calientes del 1 de enero)",
    "cantidad": "1 kg (perros y mazorcada)",
    "comprado": false,
@@ -727,7 +727,7 @@
   {
    "id": "exito-25",
    "super": "exito",
-   "categoria": "Granos y despensa",
+   "categoria": "Despensa",
    "producto": "Mostaza (perros calientes del 1 de enero)",
    "cantidad": "1 frasco de 200 g",
    "comprado": false,
@@ -738,7 +738,7 @@
   {
    "id": "exito-26",
    "super": "exito",
-   "categoria": "Granos y despensa",
+   "categoria": "Despensa",
    "producto": "Mayonesa (perros calientes del 1 de enero)",
    "cantidad": "1 kg (perros y mazorcada)",
    "comprado": false,
