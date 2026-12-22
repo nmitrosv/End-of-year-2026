@@ -1364,12 +1364,12 @@
   },
   {
    "id": "otro-hielo",
-   "super": "otro",
+   "super": "ara_d1",
    "categoria": "Bebidas",
    "producto": "Hielo en bolsa (la finca no tiene máquina de hielo)",
    "cantidad": "unos 40 kg en toda la estadía, en 3 o 4 compras (más para la noche del 31)",
    "comprado": false,
-   "responsables": "",
+   "responsables": "Nikolas Mitrosbaras, Virginia Vargas, Mariela Vargas, Carlos Vargas, Silvia Borda, Costantino Mitrosbaras",
    "comprado_por": "",
    "actualizado": ""
   }
