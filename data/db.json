@@ -970,7 +970,7 @@
    "id": "exito-sin-alcohol",
    "super": "exito",
    "categoria": "Bebidas",
-   "producto": "Sidra sin alcohol o jugo de uva espumoso (brindis del niño)",
+   "producto": "Sidra sin alcohol o jugo de uva espumoso (brindis del niño y del tío que no toma)",
    "cantidad": "1 botella",
    "comprado": false,
    "responsables": "",
@@ -1147,11 +1147,11 @@
    "super": "exito",
    "categoria": "Despensa",
    "producto": "Pepinillos",
-   "cantidad": "1 tarro",
-   "comprado": false,
-   "responsables": "",
+   "cantidad": "2 tarros",
+   "comprado": true,
+   "responsables": "Olga Sin",
    "comprado_por": "",
-   "actualizado": ""
+   "actualizado": "2026-12-23T16:43:08.177Z"
   },
   {
    "id": "c-mxckqpfsd5n0",
@@ -1225,10 +1225,10 @@
    "categoria": "Carnes y pollo",
    "producto": "Carne de hamburguesa Listas (PriceSmart)",
    "cantidad": "24 unidades",
-   "comprado": false,
+   "comprado": true,
    "responsables": "",
    "comprado_por": "",
-   "actualizado": ""
+   "actualizado": "2026-12-23T16:24:06.712Z"
   },
   {
    "id": "c-mxcl42vvwxxr",
