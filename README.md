@@ -21,11 +21,11 @@ Toda la información vive en 7 tablas, con los mismos nombres de pestañas y col
 | --- | --- |
 | `Dias` | Los 8 días del viaje y su nota (llegada, salida, fin de año) |
 | `Menu` | Un plato por fila: día, comida, personas, si se come por fuera |
-| `Compras` | Un producto por fila: supermercado, cantidad total y lo que se compra en cada **tanda** (`tanda1` el 27 de diciembre, `tanda2` el 30), con su casilla de comprado, quién lo compró y cuándo (`comprado`, `comprado_por`, `actualizado` para la tanda 1; las mismas con `2` para la tanda 2) |
+| `Compras` | Un producto por fila: supermercado, cantidad total, **comprado** (casilla de la tanda 1), quién lo compró y cuándo |
 | `Supermercados` | Dirección, horario, recomendación y equipo responsable |
 | `Personas` | Los nombres para repartir las compras |
 | `Ingredientes` | Qué palabras de un plato piden qué producto (para sugerir ajustes a la lista) |
-| `Notas` | Las notas del viaje |
+| `Notas` | `general`: las notas del viaje. Las filas `tanda1:<id>` y `tanda2:<id>` dicen cuánto se compra de cada producto el 27 y el 30 de diciembre, y `hecho2:<id>` si la tanda 2 ya se compró. No borres esas filas |
 
 La página funciona en dos modos, según `js/config.js`:
 
@@ -65,19 +65,6 @@ El indicador junto a las pestañas muestra el estado: **En vivo**, **Guardando�
 > La URL `/exec` no es pública en ningún listado, pero quien tenga el enlace de la página
 > puede editar los datos, igual que en la versión anterior. No pongas información sensible.
 
-### Actualizar el Apps Script cuando cambia `Code.gs`
-
-La URL `/exec` no cambia; solo hay que pegar el código nuevo y publicar una versión nueva.
-
-1. Abre la Google Sheet > **Extensiones > Apps Script** (en el celular, abre la hoja en el
-   navegador en modo "versión para computador").
-2. Selecciona todo el código del editor, bórralo y pega el contenido actual de
-   [`apps-script/Code.gs`](apps-script/Code.gs). Guarda (ícono del disquete).
-3. **Implementar > Gestionar implementaciones** > lápiz (Editar) > en **Versión** elige
-   **Nueva versión** > **Implementar**.
-
-Las columnas nuevas se crean solas en la pestaña la primera vez que se guarda algo.
-
 ### Editar los datos a mano
 
 - **En modo en vivo:** edita directamente la Google Sheet. La página toma los cambios
@@ -92,7 +79,7 @@ Las columnas nuevas se crean solas en la pestaña la primera vez que se guarda a
   (Al publicar en Pages, el workflow lo regenera solo.)
 
 Respeta los encabezados de la fila 1 y la columna `id` de cada pestaña. Las columnas
-`comprado`, `comprado2` y `restaurante` son VERDADERO/FALSO; `responsables` es una lista separada por comas.
+`comprado` y `restaurante` son VERDADERO/FALSO; `responsables` es una lista separada por comas.
 
 ## Estructura
 

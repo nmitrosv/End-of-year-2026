@@ -122,9 +122,48 @@
   }
 
   /* ================= datos y sincronización ================= */
+  /* Las tandas se guardan en la pestaña Notas, que el Apps Script ya sabe leer y escribir:
+   *   tanda1:<id> y tanda2:<id>  -> cantidad que se compra en cada tanda
+   *   hecho2:<id>                -> "si | quién | cuándo" si la tanda 2 ya se compró
+   * (la casilla de la tanda 1 es la columna "comprado" de siempre). En la página se
+   * manejan como campos del producto; aquí se traducen al leer y al guardar. */
+  var FILA_TANDA = /^(tanda1|tanda2|hecho2):(.+)$/;
+  function leerFilaTanda(fila, producto) { /* true si la fila es de tandas */
+    var m = FILA_TANDA.exec(fila.id);
+    if (!m) return false;
+    var c = producto(m[2]), v = String(fila.valor || "");
+    if (!c) return true;
+    if (m[1] === "hecho2") {
+      var x = v.split("|").map(function (t) { return t.trim(); });
+      c.comprado2 = x[0] === "si"; c.comprado_por2 = x[1] || ""; c.actualizado2 = x[2] || "";
+    } else c[m[1]] = v;
+    return true;
+  }
+  /* Una operación de la página -> las operaciones que entiende la hoja */
+  function traducir(op) {
+    if (op.tabla !== "Compras") return [op];
+    var campos = ["tanda1", "tanda2"], id = op.tipo === "borrar" ? op.id : op.fila.id;
+    if (op.tipo === "borrar") {
+      return [op].concat(campos.concat("hecho2").map(function (k) { return { tipo: "borrar", tabla: "Notas", id: k + ":" + id }; }));
+    }
+    var fila = Object.assign({}, op.fila), extra = [];
+    campos.forEach(function (k) {
+      if (k in fila) extra.push({ tipo: "guardar", tabla: "Notas", fila: { id: k + ":" + id, valor: fila[k] || "" } });
+      delete fila[k];
+    });
+    if ("comprado2" in fila) {
+      extra.push({ tipo: "guardar", tabla: "Notas", fila: { id: "hecho2:" + id,
+        valor: fila.comprado2 ? ["si", fila.comprado_por2 || "", fila.actualizado2 || ""].join(" | ") : "" } });
+    }
+    delete fila.comprado2; delete fila.comprado_por2; delete fila.actualizado2;
+    return (Object.keys(fila).length > 1 ? [{ tipo: "guardar", tabla: "Compras", fila: fila }] : []).concat(extra);
+  }
+  cola = cola.reduce(function (acc, op) { return acc.concat(traducir(op)); }, []);
+
   function aplicarOp(op) {
     var t = db[op.tabla];
     if (!t) return;
+    if (op.tabla === "Notas" && op.tipo === "guardar" && leerFilaTanda(op.fila, function (id) { return porId("Compras", id); })) return;
     if (op.tipo === "guardar") {
       var f = porId(op.tabla, op.fila.id);
       if (f) Object.assign(f, op.fila); else t.push(Object.assign({}, op.fila));
@@ -145,7 +184,7 @@
   }
 
   function cambiar(ops, opciones) {
-    ops.forEach(function (op) { aplicarOp(op); encolar(op); });
+    ops.forEach(function (op) { aplicarOp(op); traducir(op).forEach(encolar); });
     guardarLS(K.cola, cola);
     if (VIVO) { guardarLS(K.datos, db); enviar(); }
     estado();
@@ -227,6 +266,9 @@
       c.comprado = c.comprado === true || c.comprado === "true";
       c.comprado2 = c.comprado2 === true || c.comprado2 === "true";
     });
+    var porIdCompra = {};
+    out.Compras.forEach(function (c) { porIdCompra[c.id] = c; });
+    out.Notas = out.Notas.filter(function (n) { return !leerFilaTanda(n, function (id) { return porIdCompra[id]; }); });
     return out;
   }
 

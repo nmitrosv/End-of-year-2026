@@ -163,29 +163,34 @@ def main():
             ops.append({"tipo": "guardar", "tabla": "Notas",
                         "fila": {"id": "general", "valor": "\n".join(quedan).rstrip()}})
 
-    if TANDAS or COMPLETO_T1:
-        if datos["Compras"] and "tanda1" not in datos["Compras"][0]:
-            sys.exit("La hoja todavía no tiene las columnas de las tandas. Primero actualiza el "
-                     "Apps Script con apps-script/Code.gs y publica una nueva versión (README).")
-        cubiertos = set(TANDAS) | set(COMPLETO_T1)
-        for cid in list(TANDAS) + COMPLETO_T1:
-            c = compras.get(cid)
-            if not c:
-                saltar.append((cid, "ya no existe en la hoja"))
+    # Las tandas viven en la pestaña Notas, una fila por producto y tanda
+    # (id "tanda1:<id>" o "tanda2:<id>"), porque el Apps Script instalado ya la lee y escribe.
+    notas = {n["id"]: n["valor"] for n in datos["Notas"]}
+    cubiertos = set(TANDAS) | set(COMPLETO_T1)
+    for cid in list(TANDAS) + COMPLETO_T1:
+        c = compras.get(cid)
+        if not c:
+            saltar.append((cid, "ya no existe en la hoja"))
+            continue
+        limpio = _tandas.TOTALES_LIMPIAR.get(cid, (None, None))[1]
+        if cid in TANDAS:
+            if norm(c["cantidad"]) not in (norm(_tandas.TOTALES_BASE[cid]), norm(limpio)):
+                saltar.append((c["producto"], f"OJO: el total cambió a {c['cantidad']}, hay que repartirlo de nuevo"))
                 continue
-            if str(c.get("tanda1") or "").strip() or str(c.get("tanda2") or "").strip():
-                saltar.append((c["producto"], "ya tiene sus tandas"))
-                continue
-            if cid in TANDAS:
-                t1, t2 = TANDAS[cid]
-            else:
-                cambio = CAMBIOS.get(cid)
-                t1, t2 = (cambio[1] if cambio else c["cantidad"]), ""
-            ops.append({"tipo": "guardar", "tabla": "Compras", "fila": {"id": cid, "tanda1": t1, "tanda2": t2}})
-            aplicar.append((c["producto"], "tandas", "27 dic: " + (t1 or "nada") + "  |  30 dic: " + (t2 or "nada")))
-        for c in datos["Compras"]:
-            if c["id"] not in cubiertos and not (c.get("tanda1") or c.get("tanda2")):
-                saltar.append((c["producto"], "producto nuevo sin tandas: la página lo muestra en la tanda 1"))
+            partes = TANDAS[cid]
+        else:
+            partes = (c["cantidad"], "")
+        if any(f"tanda{n}:{cid}" in notas for n in (1, 2)):
+            saltar.append((c["producto"], "ya tiene sus tandas"))
+            continue
+        for n, q in enumerate(partes, 1):
+            if q:
+                ops.append({"tipo": "guardar", "tabla": "Notas", "fila": {"id": f"tanda{n}:{cid}", "valor": q}})
+        aplicar.append((c["producto"], c["cantidad"],
+                        "27 dic: " + (partes[0] or "nada") + "  |  30 dic: " + (partes[1] or "nada")))
+    for c in datos["Compras"]:
+        if c["id"] not in cubiertos and not any(f"tanda{n}:{c['id']}" in notas for n in (1, 2)):
+            saltar.append((c["producto"], "OJO: producto nuevo sin tandas, la página lo muestra en la tanda 1"))
 
     ingr = {g["id"]: g for g in datos["Ingredientes"]}
     for gid, (n_viejo, cid) in INGREDIENTES_ALINEAR.items():
@@ -231,8 +236,20 @@ def main():
     if not ops:
         print("\nNo hay nada que aplicar.")
         return
-    r = pedir(url, {"ops": ops})
-    print(f"\nAPLICADO: {r['aplicadas']} filas guardadas en la Google Sheet (versión {r['version']}).")
+    # En lotes: cada uno bloquea la hoja pocos segundos y no frena a quien esté marcando compras.
+    total = 0
+    for i in range(0, len(ops), 20):
+        r = pedir(url, {"ops": ops[i:i + 20]})
+        total += r["aplicadas"]
+    print(f"\nAPLICADO: {total} filas guardadas en la Google Sheet (versión {r['version']}).")
+    # Comprobar leyendo de nuevo la hoja.
+    leido = pedir(url)["datos"]
+    filas = {t: {f["id"]: f for f in leido[t]} for t in ("Compras", "Notas", "Ingredientes")}
+    malas = [op["fila"]["id"] for op in ops
+             if any(str(filas[op["tabla"]].get(op["fila"]["id"], {}).get(k)) != str(v) for k, v in op["fila"].items())]
+    if malas:
+        sys.exit("ERROR: estas filas no quedaron como se esperaba: " + ", ".join(malas))
+    print(f"VERIFICADO: las {len(ops)} filas se leyeron de vuelta y coinciden.")
 
 
 if __name__ == "__main__":

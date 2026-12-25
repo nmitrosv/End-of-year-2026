@@ -37,7 +37,7 @@ se cargó en la Google Sheet. La página muestra las dos tandas dentro de cada s
 | Maíz tierno desgranado (mazorcada del 2 de enero y para huevos al desayuno) | 2,5 kg | 700 g (huevos con maíz del 29) | 1,8 kg (mazorcada del 2) |
 | Naranjas para jugo (7 desayunos x 23) | 30 kg | 12 kg (3 desayunos) | 18 kg (4 desayunos) |
 | Fruta para desayuno y snacks (papaya, Kiwi, Manzanas, Mandarina, granadilla, piña, mango, sandía, banano) | 40 kg surtida | 17 kg surtida (3 desayunos, fruta con queso del 28, fruta de la cena del 30) | 23 kg surtida (4 desayunos, salpicón del 1, jugo del 31, mango y manzana de las ensaladas) |
-| Aguacates | 32 papelillo | 17 (5 maduros para el 28, el resto pintones para el 29 y el 30) | 15 (3 maduros para el 31, el resto pintones para el 1 y el 2) |
+| Aguacates | 20 papelillo | 11 (3 maduros para el 28, el resto pintones para el 29 y el 30) | 9 (2 maduros para el 31, el resto pintones para el 1 y el 2) |
 | Tomate chonto (hogao, pericos, ensaladas) | 8 kg | 4 kg | 4 kg |
 | Cebolla larga y cebolla cabezona | 4 kg de cabezona y 2 kg de larga | 2 kg de cabezona y 1 kg de larga | 2 kg de cabezona y 1 kg de larga |
 | Zanahoria, habichuela, arveja y verduras para sopas | 6 kg surtidas | 4,5 kg (verduras al vapor del 27, ensalada de la bandeja, sopa del 30) | 1,5 kg (arroz con pollo del 1) |
