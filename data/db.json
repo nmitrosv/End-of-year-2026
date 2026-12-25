@@ -374,10 +374,10 @@
   },
   {
    "id": "mercar-08",
-   "super": "mercar",
-   "categoria": "Frutas y verduras",
-   "producto": "Naranjas para jugo (7 desayunos x 23)",
-   "cantidad": "30 kg",
+   "super": "ara_d1",
+   "categoria": "Bebidas",
+   "producto": "Jugo de naranja fresco Tree Fruts, de D1 (7 desayunos)",
+   "cantidad": "15 botellas de 1 L",
    "comprado": false,
    "responsables": "",
    "comprado_por": "",
@@ -1774,10 +1774,10 @@
   {
    "id": "g38",
    "palabras": "jugo de naranja, naranja",
-   "producto": "Naranjas para jugo (7 desayunos x 23)",
-   "cantidad": "30 kg",
-   "super": "mercar",
-   "categoria": "Frutas y verduras"
+   "producto": "Jugo de naranja fresco Tree Fruts, de D1 (7 desayunos)",
+   "cantidad": "15 botellas de 1 L",
+   "super": "ara_d1",
+   "categoria": "Bebidas"
   },
   {
    "id": "g39",
@@ -1851,11 +1851,11 @@
   },
   {
    "id": "tanda1:mercar-08",
-   "valor": "12 kg (3 desayunos)"
+   "valor": "6 botellas de 1 L (desayunos del 28, 29 y 30)"
   },
   {
    "id": "tanda2:mercar-08",
-   "valor": "18 kg (4 desayunos)"
+   "valor": "9 botellas de 1 L (desayunos del 31 al 3)"
   },
   {
    "id": "tanda1:mercar-09",
