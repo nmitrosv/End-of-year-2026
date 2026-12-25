@@ -767,10 +767,28 @@
       if (alEnviar(new FormData(dform), e.submitter) !== false) dlg.close();
     };
     if (!dlg.open) dlg.showModal();
+    ajustarCampos();
     var primero = dform.querySelector("[autofocus]");
-    if (primero) primero.focus();
+    if (!primero) { /* al editar, el foco va al título: así no salta el teclado del celular */
+      primero = $("dialogo-titulo");
+      primero.tabIndex = -1;
+    }
+    primero.focus();
+    dform.scrollTop = 0;
   }
   dlg.addEventListener("click", function (e) { if (e.target === dlg) dlg.close(); });
+  /* Campos de una sola línea lógica que crecen para mostrar todo el texto, sin cortarlo */
+  function campoTexto(nombre, valor, max, ejemplo, extra) {
+    return "<textarea class='auto linea' rows='1' name='" + nombre + "' maxlength='" + max + "' placeholder='" + esc(ejemplo) + "'" + (extra || "") + ">" + esc(valor) + "</textarea>";
+  }
+  function unaLinea(v) { return String(v || "").replace(/\s+/g, " ").trim(); }
+  function ajustarCampo(t) { t.style.height = "auto"; t.style.height = (t.scrollHeight + t.offsetHeight - t.clientHeight) + "px"; }
+  function ajustarCampos() { if (dlg.open) dform.querySelectorAll("textarea.auto").forEach(ajustarCampo); }
+  dform.addEventListener("input", function (e) { if (e.target.matches("textarea.auto")) ajustarCampo(e.target); });
+  dform.addEventListener("keydown", function (e) { /* Enter guarda, como en cualquier campo de una línea */
+    if (e.key === "Enter" && !e.isComposing && e.target.matches("textarea.linea")) { e.preventDefault(); dform.requestSubmit(); }
+  });
+  window.addEventListener("resize", ajustarCampos);
   function errorCampo(nombre, msg) {
     var campo = dform.querySelector("[name='" + nombre + "']");
     var p = dform.querySelector("#err-" + nombre);
@@ -808,19 +826,19 @@
     abrirDialogo(
       "<h2 id='dialogo-titulo'>" + (nuevo ? "Nuevo plato · " + esc(dia(p.dia).corto) : "Editar plato") + "</h2>" +
       (nuevo ? "" : "<p class='hint'>" + esc(dia(p.dia).etiqueta) + " · " + esc(comida(p.comida).nombre) + "</p>") +
-      "<div style='margin-top:.75rem'>" +
+      "<div class='form'>" +
       (nuevo ? "<label class='field'><span>Tiempo de comida</span><select name='comida'>" + COMIDAS.map(function (c) {
         return "<option value='" + c.id + "'" + (c.id === p.comida ? " selected" : "") + ">" + c.nombre + "</option>";
       }).join("") + "</select></label>" : "") +
-      "<label class='field'><span>Plato</span><input name='plato' autofocus maxlength='160' value='" + esc(p.plato) + "' placeholder='Ej.: Caldo de costilla' /></label>" +
+      "<label class='field'><span>Plato</span>" + campoTexto("plato", p.plato, 160, "Ej.: Caldo de costilla", nuevo ? " autofocus" : "") + "</label>" +
       "<p class='field-error' id='err-plato' hidden></p>" +
-      "<label class='field'><span>Detalles</span><textarea name='detalle' rows='4'>" + esc(p.detalle) + "</textarea></label>" +
-      "<div class='row2' style='margin-top:.75rem'><label class='field'><span>Personas</span><input name='personas' type='number' inputmode='numeric' min='1' max='60' value='" + esc(p.personas) + "' /></label>" +
+      "<label class='field'><span>Detalles</span><textarea class='auto' name='detalle' rows='3'>" + esc(p.detalle) + "</textarea></label>" +
+      "<div class='row2 fija'><label class='field'><span>Personas</span><input name='personas' type='number' inputmode='numeric' min='1' max='60' value='" + esc(p.personas) + "' /></label>" +
       "<label class='switch'><input type='checkbox' class='check' name='restaurante'" + (p.restaurante ? " checked" : "") + " />Se come por fuera</label></div>" +
       mover + "</div>" +
       botonesDialogo(nuevo ? "Agregar plato" : "Guardar", nuevo ? "" : "<button type='button' class='btn danger push' id='borrar-plato'>Eliminar</button>"),
       function (fd) {
-        var titulo = String(fd.get("plato") || "").trim();
+        var titulo = unaLinea(fd.get("plato"));
         if (!titulo) return errorCampo("plato", "El plato necesita un nombre.");
         var fila = {
           id: p.id, dia: p.dia, comida: nuevo ? fd.get("comida") : p.comida,
@@ -854,25 +872,25 @@
     var equipo = lista(superDe(c.super).responsables);
     abrirDialogo(
       "<h2 id='dialogo-titulo'>" + (nuevo ? "Nuevo producto" : "Editar producto") + "</h2>" +
-      "<div style='margin-top:.75rem'><label class='field'><span>Producto</span><input name='producto' autofocus maxlength='200' value='" + esc(c.producto) + "' placeholder='Ej.: Queso costeño' /></label>" +
+      "<div class='form'><label class='field'><span>Producto</span>" + campoTexto("producto", c.producto, 200, "Ej.: Queso costeño", nuevo ? " autofocus" : "") + "</label>" +
       "<p class='field-error' id='err-producto' hidden></p>" +
-      "<div class='row2' style='margin-top:.75rem'><label class='field'><span>Cantidad total del viaje</span><input name='cantidad' maxlength='80' value='" + esc(c.cantidad) + "' placeholder='Ej.: 2 kg' /></label>" +
-      "<label class='field'><span>Categoría</span><select name='categoria'>" + opcionesCategoria(c.categoria) + "</select></label></div>" +
-      "<div class='field' style='margin-top:.75rem'><span>¿Cuánto se compra en cada tanda?</span>" +
-      "<p class='hint'>Deja vacía la tanda en la que no se compra. Si dejas las dos vacías, todo va en la tanda 1.</p>" +
-      "<div class='row2'>" + TANDAS.map(function (td) {
-        return "<label class='field'><span>" + td.nombre + " · " + td.corto + "</span><input name='tanda" + td.n + "' maxlength='120' value='" + esc(c["tanda" + td.n]) + "' placeholder='Ej.: 1 kg' /></label>";
-      }).join("") + "</div></div>" +
-      "<label class='field'><span>Dónde se compra</span><select name='super'>" + opcionesSuper(c.super) + "</select></label>" +
-      "<div class='field' style='margin-top:.75rem'><span>¿A quién le toca?</span><p class='hint'>Si no marcas a nadie, queda a cargo del equipo del supermercado" + (equipo.length ? " (" + esc(equipo.join(", ")) + ")" : "") + ".</p>" +
+      "<div class='row2'><label class='field'><span>Categoría</span><select name='categoria'>" + opcionesCategoria(c.categoria) + "</select></label>" +
+      "<label class='field'><span>Dónde se compra</span><select name='super'>" + opcionesSuper(c.super) + "</select></label></div>" +
+      "<div class='field' role='group' aria-labelledby='lbl-cant'><span id='lbl-cant'>Cantidades</span><div class='cantidades'>" +
+      "<label><span>Total<small>Todo el viaje</small></span>" + campoTexto("cantidad", c.cantidad, 120, "Ej.: 2 kg") + "</label>" +
+      TANDAS.map(function (td) {
+        return "<label><span>" + td.nombre + "<small>" + td.fecha + "</small></span>" + campoTexto("tanda" + td.n, c["tanda" + td.n], 120, "Nada en esta tanda") + "</label>";
+      }).join("") + "</div>" +
+      "<p class='hint'>Deja vacía la tanda en la que no se compra. Si dejas las dos vacías, todo va en la tanda 1.</p></div>" +
+      "<div class='field' role='group' aria-labelledby='lbl-toca'><span id='lbl-toca'>¿A quién le toca?</span><p class='hint'>Si no marcas a nadie, queda a cargo del equipo del supermercado" + (equipo.length ? " (" + esc(equipo.join(", ")) + ")" : "") + ".</p>" +
       checklistPersonas(lista(c.responsables)) + "</div></div>" +
       botonesDialogo(nuevo ? "Agregar producto" : "Guardar", nuevo ? "" : "<button type='button' class='btn danger push' id='borrar-item'>Eliminar</button>"),
       function (fd) {
-        var nombre = String(fd.get("producto") || "").trim();
+        var nombre = unaLinea(fd.get("producto"));
         if (!nombre) return errorCampo("producto", "El producto necesita un nombre.");
-        var fila = { id: c.id, producto: nombre, cantidad: String(fd.get("cantidad") || "").trim(), categoria: fd.get("categoria"),
+        var fila = { id: c.id, producto: nombre, cantidad: unaLinea(fd.get("cantidad")), categoria: fd.get("categoria"),
           super: fd.get("super"), responsables: fd.getAll("resp").join(", "),
-          tanda1: String(fd.get("tanda1") || "").trim(), tanda2: String(fd.get("tanda2") || "").trim() };
+          tanda1: unaLinea(fd.get("tanda1")), tanda2: unaLinea(fd.get("tanda2")) };
         if (!fila.tanda1 && !fila.tanda2) fila.tanda1 = fila.cantidad;
         if (nuevo) { fila.comprado = false; fila.comprado_por = ""; fila.actualizado = ""; fila.comprado2 = false; fila.comprado_por2 = ""; fila.actualizado2 = ""; }
         /* Si una tanda queda sin cantidad, su casilla deja de contar */
@@ -905,8 +923,8 @@
   function dialogoPersona() {
     abrirDialogo(
       "<h2 id='dialogo-titulo'>Agregar persona</h2>" +
-      "<label class='field' style='margin-top:.75rem'><span>Nombre</span><input name='nombre' autofocus maxlength='60' placeholder='Ej.: Carlos Vargas' /></label>" +
-      "<p class='field-error' id='err-nombre' hidden></p>" + botonesDialogo("Agregar"),
+      "<div class='form'><label class='field'><span>Nombre</span><input name='nombre' autofocus maxlength='60' placeholder='Ej.: Carlos Vargas' /></label>" +
+      "<p class='field-error' id='err-nombre' hidden></p></div>" + botonesDialogo("Agregar"),
       function (fd) {
         var nombre = String(fd.get("nombre") || "").trim().replace(/,/g, " ");
         if (!nombre) return errorCampo("nombre", "Escribe un nombre.");

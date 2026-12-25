@@ -204,13 +204,31 @@ main{padding-top:1.25rem;padding-bottom:5rem}
 
 /* Formularios */
 .field{display:block}
-.field + .field,.field + .row2,.row2 + .field{margin-top:.75rem}
-.field > span{display:block;font-size:.85rem;font-weight:600;margin-bottom:.25rem}
+.form{display:grid;grid-template-columns:minmax(0,1fr);gap:1.1rem;margin-top:1rem}
+.field > span{display:block;font-size:.85rem;font-weight:600;line-height:1.35;margin-bottom:.35rem}
+.field > .hint{margin:0 0 .5rem}
+.field > .cantidades + .hint{margin:.5rem 0 0}
 input[type=text],input[type=number],input:not([type]),textarea,select{width:100%;min-height:2.5rem;border-radius:.6rem;border:1px solid var(--border);background:var(--bg);color:var(--text);padding:.5rem .75rem;font:inherit;font-size:1rem}
 textarea{resize:vertical;line-height:1.5}
-.row2{display:flex;gap:.75rem;flex-wrap:wrap}
-.row2 > *{flex:1;min-width:8rem}
-.field-error{font-size:.85rem;font-weight:600;color:var(--terra);margin-top:.3rem}
+textarea.auto{display:block;resize:none;overflow:hidden;line-height:1.4}
+/* En el diálogo todos los campos miden lo mismo; la flecha es propia porque la de iOS cambia la altura */
+dialog input:not([type=checkbox]),dialog select,dialog textarea{display:block;box-sizing:border-box;min-height:2.9rem;margin:0;padding:.65rem .8rem;line-height:1.4}
+dialog select{-webkit-appearance:none;appearance:none;height:2.9rem;padding-top:0;padding-bottom:0;padding-right:2.1rem;text-overflow:ellipsis;
+  background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 12 8' fill='none' stroke='%239a8260' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M1 1.5l5 5 5-5'/%3E%3C/svg%3E");
+  background-size:.75rem .5rem;background-position:right .9rem center;background-repeat:no-repeat}
+.row2{display:grid;grid-template-columns:minmax(0,1fr);gap:1.1rem .75rem;align-items:end}
+.row2.fija{grid-template-columns:repeat(2,minmax(0,1fr))}
+@media (min-width:34rem){ .row2{grid-template-columns:repeat(2,minmax(0,1fr))} }
+.row2 .switch{min-height:2.9rem}
+/* Cantidades: etiqueta a la izquierda, campo a la derecha, todo en la misma columna */
+.cantidades{border:1px solid var(--border);border-radius:.6rem;overflow:hidden}
+.cantidades label{display:grid;grid-template-columns:6.5rem minmax(0,1fr);align-items:stretch}
+.cantidades label + label{border-top:1px solid var(--border)}
+.cantidades label > span{display:flex;flex-direction:column;justify-content:center;padding:.45rem .5rem .45rem .8rem;font-size:.9rem;font-weight:600;line-height:1.3}
+.cantidades small{font-size:.78rem;font-weight:400;color:var(--dim)}
+.cantidades textarea{min-height:3.25rem;padding-top:.9rem;padding-bottom:.9rem;border:0;border-left:1px solid var(--border);border-radius:0}
+.cantidades textarea:focus-visible{outline-offset:-2px}
+.field-error{font-size:.85rem;font-weight:600;color:var(--terra);margin:-.75rem 0 0}
 .switch{display:flex;align-items:center;gap:.6rem;min-height:2.75rem;cursor:pointer;font-weight:600;font-size:.9rem}
 .hint{font-size:.85rem;color:var(--dim);line-height:1.5}
 .checklist{list-style:none;margin:.25rem 0 0;padding:0;max-height:15rem;overflow-y:auto;border:1px solid var(--border);border-radius:.6rem}
@@ -218,11 +236,12 @@ textarea{resize:vertical;line-height:1.5}
 .checklist label{display:flex;align-items:center;gap:.7rem;min-height:2.75rem;padding:.35rem .6rem;cursor:pointer}
 
 /* Diálogo */
-dialog{width:min(36rem,100%);max-height:90vh;margin:auto auto 0;border:0;border-radius:1.1rem 1.1rem 0 0;padding:0;background:var(--surface);color:var(--text);box-shadow:0 20px 50px rgba(0,0,0,.35)}
+dialog{width:min(36rem,100%);max-width:100%;max-height:90vh;margin:auto auto 0;border:0;border-radius:1.1rem 1.1rem 0 0;padding:0;background:var(--surface);color:var(--text);box-shadow:0 20px 50px rgba(0,0,0,.35)}
 @media (min-width:640px){ dialog{margin:auto;border-radius:1.1rem} }
 dialog::backdrop{background:rgba(0,0,0,.5)}
 dialog form{padding:1.1rem 1.1rem max(1.1rem,env(safe-area-inset-bottom));max-height:90vh;overflow-y:auto}
 dialog h2{font-size:1.35rem;margin:0 0 .25rem}
+dialog h2:focus{outline:none}
 dialog .actions{display:flex;flex-wrap:wrap;gap:.5rem;margin-top:1.25rem}
 dialog .actions .push{margin-left:auto}
 .sug-list{list-style:none;margin:.25rem 0 0;padding:0}
@@ -271,3 +290,10 @@ dialog .actions .push{margin-left:auto}
 .item .total{display:block;font-size:.78rem;color:var(--dim);margin-top:.1rem}
 .item.bought .total{text-decoration:none}
 .store-card,.tanda,.item,.day-card,.dish{scroll-margin-top:var(--nav-alto,10rem)}
+
+/* Celulares muy angostos: que la barra superior no se salga */
+@media (max-width:21.5rem){
+  .tabs{min-width:0}
+  .tabs button{font-size:.8rem;padding-left:.3rem;padding-right:.3rem}
+  .status{font-size:.75rem;padding-left:.5rem;padding-right:.5rem}
+}
