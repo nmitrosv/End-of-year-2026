@@ -16,7 +16,6 @@ id: (cantidad tanda 1, cantidad tanda 2). Cadena vacía = no se compra en esa ta
 # ahora eso lo dicen las tandas. El número total no cambia.
 # id: (cantidad_actual, cantidad_sin_la_nota)
 TOTALES_LIMPIAR = {
-    "mercar-08": ("30 kg (mitad el 27, mitad el 30)", "30 kg"),
     "mercar-09": ("40 kg surtida (mitad el 27, mitad el 30)", "40 kg surtida"),
     "mercar-10": ("20 papelillo (comprar un día antes de cada uso)", "20 papelillo"),
     "mercar-11": ("8 kg (en dos compras)", "8 kg"),
@@ -36,7 +35,7 @@ TANDAS = {
     "mercar-05": ("4 kg (sancocho del 28)", ""),
     "mercar-06": ("8 (sancocho del 28)", "14 (parrillada del 2)"),
     "mercar-07": ("700 g (huevos con maíz del 29)", "1,8 kg (mazorcada del 2)"),
-    "mercar-08": ("12 kg (3 desayunos)", "18 kg (4 desayunos)"),
+    "mercar-08": ("6 botellas de 1 L (desayunos del 28, 29 y 30)", "9 botellas de 1 L (desayunos del 31 al 3)"),  # antes eran naranjas
     "mercar-09": ("17 kg surtida (3 desayunos, fruta con queso del 28, fruta de la cena del 30)",
                   "23 kg surtida (4 desayunos, salpicón del 1, jugo del 31, mango y manzana de las ensaladas)"),
     "mercar-10": ("11 (3 maduros para el 28, el resto pintones para el 29 y el 30)",
@@ -117,7 +116,7 @@ TOTALES_BASE = {
     "mercar-05": "4 kg",
     "mercar-06": "22 unidades",
     "mercar-07": "2,5 kg",
-    "mercar-08": "30 kg (mitad el 27, mitad el 30)",
+    "mercar-08": "15 botellas de 1 L",
     "mercar-09": "40 kg surtida (mitad el 27, mitad el 30)",
     "mercar-10": "20 papelillo (comprar un día antes de cada uso)",
     "mercar-11": "8 kg (en dos compras)",

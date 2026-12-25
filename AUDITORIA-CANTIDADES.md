@@ -81,7 +81,8 @@ Solo se cambiaron cantidades: no se agregó, quitó ni renombró ningún product
 
 ## 3. Se quedan igual (están bien)
 
-Naranjas (30 kg: un vaso de 150 ml para el 60 % de los desayunos), maíz tierno desgranado,
+Naranjas (30 kg: un vaso de 150 ml para el 60 % de los desayunos; el 25 de diciembre se
+cambiaron por 15 botellas de 1 L de jugo listo, con la misma base), maíz tierno desgranado,
 cebollas, zanahoria y verduras para sopa (6 kg), ajo, mantequilla, pan tajado, café, té,
 chocolate, panela, aceite, aliños, mezcla de natilla, vino espumoso (4 botellas: 24 copas para
 19 adultos) y la sidra sin alcohol del niño, salchichas y pan de perros (25), mostaza, salsa de

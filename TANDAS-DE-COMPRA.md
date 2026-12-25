@@ -16,6 +16,8 @@ cada producto conserva su cantidad total y se reparte entre las dos compras.
   de carnes, pero cerca de 12 kg se cocinan el 27 y el 28 (pechuga, pollo del sancocho y
   costilla); conviene congelar desde el primer día lo del 29 y el 30.
 - Aguacates y plátano maduro se compran con distinto punto de madurez según el día de uso.
+- El jugo de naranja va siempre en nevera, y en cada compra hay que mirar que la fecha de
+  vencimiento cubra los días de la tanda (reemplazó a los 30 kg de naranjas el 25 de diciembre).
 - El hielo se derrite: cada tanda lo reparte en dos compras.
 - Según las notas, la cena y el snack del 27 se compran en Manizales (Niko y Lore). Esos
   productos (pechuga en filete, brócoli, coliflor, las empanadas del 27 y parte del plátano
@@ -35,7 +37,6 @@ se cargó en la Google Sheet. La página muestra las dos tandas dentro de cada s
 | Yuca (sancocho y sudado) | 4 kg | 4 kg (sancocho del 28) | · |
 | Mazorca tierna (sancocho y asado) | 22 unidades | 8 (sancocho del 28) | 14 (parrillada del 2) |
 | Maíz tierno desgranado (mazorcada del 2 de enero y para huevos al desayuno) | 2,5 kg | 700 g (huevos con maíz del 29) | 1,8 kg (mazorcada del 2) |
-| Naranjas para jugo (7 desayunos x 23) | 30 kg | 12 kg (3 desayunos) | 18 kg (4 desayunos) |
 | Fruta para desayuno y snacks (papaya, Kiwi, Manzanas, Mandarina, granadilla, piña, mango, sandía, banano) | 40 kg surtida | 17 kg surtida (3 desayunos, fruta con queso del 28, fruta de la cena del 30) | 23 kg surtida (4 desayunos, salpicón del 1, jugo del 31, mango y manzana de las ensaladas) |
 | Aguacates | 20 papelillo | 11 (3 maduros para el 28, el resto pintones para el 29 y el 30) | 9 (2 maduros para el 31, el resto pintones para el 1 y el 2) |
 | Tomate chonto (hogao, pericos, ensaladas) | 8 kg | 4 kg | 4 kg |
@@ -122,6 +123,7 @@ se cargó en la Google Sheet. La página muestra las dos tandas dentro de cada s
 
 | Producto | Total del viaje | Tanda 1 · 27 dic | Tanda 2 · 30 dic |
 | --- | --- | --- | --- |
+| Jugo de naranja fresco Tree Fruts, de D1 (7 desayunos) | 15 botellas de 1 L | 6 botellas de 1 L (desayunos del 28, 29 y 30) | 9 botellas de 1 L (desayunos del 31 al 3) |
 | Empanadas listas congeladas (descongelar y freír u hornear) | unas 45 empanadas (27) y unas 66 mini (31): contar unidades por paquete | unas 45 empanadas (snack del 27): contar unidades por paquete | unas 66 mini (snack del 31): contar unidades por paquete |
 | Deditos de queso y pandebonos listos congelados (solo calentar) | unos 66 deditos (29) y unos 52 pandebonos o pandeyucas (30): contar unidades por paquete | unos 66 deditos (29) y unos 52 pandebonos o pandeyucas (30): contar unidades por paquete | · |
 | Papas fritas de paquete (perros calientes del 1 de enero) | 4 paquetes grandes | 4 paquetes grandes | · |

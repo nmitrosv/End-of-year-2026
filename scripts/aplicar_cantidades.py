@@ -78,6 +78,14 @@ NUEVOS = []
 # que todavía no tienen ninguna; el total quita la nota "mitad el 27, mitad el 30".
 sys.path.insert(0, __import__("os").path.dirname(__file__))
 import tandas as _tandas  # noqa: E402
+# Un producto que se cambia por otro conserva su fila (id), así no quedan restos del anterior.
+# id: (producto anterior, fila nueva, id del ingrediente que lo sugiere)
+REEMPLAZOS = {
+    # 25 dic: jugo listo en vez de naranjas. 154 desayunos servidos x 60 % x 150 ml = 14 L.
+    "mercar-08": ("Naranjas para jugo (7 desayunos x 23)",
+                  {"producto": "Jugo de naranja fresco Tree Fruts, de D1 (7 desayunos)", "cantidad": "15 botellas de 1 L",
+                   "super": "ara_d1", "categoria": "Bebidas"}, "g38"),
+}
 CAMBIOS = {k: (viejo, nuevo, None, None) for k, (viejo, nuevo) in _tandas.TOTALES_LIMPIAR.items()}
 TANDAS = dict(_tandas.TANDAS)
 COMPLETO_T1 = list(_tandas.COMPLETO_T1)
@@ -108,6 +116,25 @@ def main():
     compras = {c["id"]: c for c in datos["Compras"]}
     ops, cambios_nombre = [], {}
     aplicar, saltar = [], []
+
+    notas = {n["id"]: n["valor"] for n in datos["Notas"]}
+    for cid, (n_viejo, nueva, gid) in REEMPLAZOS.items():
+        c = compras.get(cid)
+        if not c or norm(c["producto"]) != norm(n_viejo):
+            saltar.append((nueva["producto"], "ya se reemplazó o alguien cambió el producto a mano"))
+            continue
+        if c.get("comprado") is True or str(notas.get(f"hecho2:{cid}", "")).startswith("si"):
+            saltar.append((c["producto"], "OJO: ya está comprado, no se reemplaza"))
+            continue
+        aplicar.append((c["producto"], f"{c['cantidad']} en {c['super']}",
+                        f"{nueva['producto']}: {nueva['cantidad']} en {nueva['super']}"))
+        ops.append({"tipo": "guardar", "tabla": "Compras", "fila": {"id": cid, **nueva}})
+        for n, q in enumerate(TANDAS[cid], 1):
+            ops.append({"tipo": "guardar", "tabla": "Notas", "fila": {"id": f"tanda{n}:{cid}", "valor": q}})
+            aplicar.append((f"   tanda {n}", notas.get(f"tanda{n}:{cid}", ""), q))
+        if any(g["id"] == gid and norm(g["producto"]) == norm(n_viejo) for g in datos["Ingredientes"]):
+            ops.append({"tipo": "guardar", "tabla": "Ingredientes", "fila": {"id": gid, **nueva}})
+        c.update(nueva)
 
     for cid, (q_viejo, q_nuevo, n_viejo, n_nuevo) in CAMBIOS.items():
         c = compras.get(cid)
