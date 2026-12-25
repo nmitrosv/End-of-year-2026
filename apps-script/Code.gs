@@ -11,18 +11,24 @@
  *
  * Cada escritura cambia solo las celdas de la fila tocada (por id), con bloqueo,
  * así que dos personas marcando productos a la vez no se pisan.
+ *
+ * Compras en dos tandas: tanda1 y tanda2 son las cantidades de cada compra;
+ * comprado / comprado_por / actualizado son de la tanda 1 y
+ * comprado2 / comprado_por2 / actualizado2 de la tanda 2.
+ * Las columnas que falten se crean solas al guardar la primera fila.
  */
 
 var PESTANAS = {
   Dias: ["id", "etiqueta", "corto", "nota"],
   Menu: ["id", "dia", "comida", "personas", "restaurante", "plato", "detalle"],
-  Compras: ["id", "super", "categoria", "producto", "cantidad", "comprado", "responsables", "comprado_por", "actualizado"],
+  Compras: ["id", "super", "categoria", "producto", "cantidad", "comprado", "responsables", "comprado_por", "actualizado",
+    "tanda1", "tanda2", "comprado2", "comprado_por2", "actualizado2"],
   Supermercados: ["id", "nombre", "corto", "rol", "direccion", "distancia", "horario", "recomendacion", "mapa", "responsables"],
   Personas: ["id", "nombre"],
   Ingredientes: ["id", "palabras", "producto", "cantidad", "super", "categoria"],
   Notas: ["id", "valor"]
 };
-var BOOLEANAS = { restaurante: true, comprado: true };
+var BOOLEANAS = { restaurante: true, comprado: true, comprado2: true };
 var NUMERICAS = { personas: true };
 
 /* Datos iniciales: el JSON que se genera desde el Excel del repositorio. */

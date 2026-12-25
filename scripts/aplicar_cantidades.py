@@ -1,5 +1,5 @@
-"""Aplica a la Google Sheet las cantidades propuestas en AUDITORIA-CANTIDADES.md
-(segunda revisión, 21 de diciembre de 2026).
+"""Aplica a la Google Sheet los cambios de la lista: cantidades de AUDITORIA-CANTIDADES.md
+(segunda revisión, 21 de diciembre de 2026) y las dos tandas de compra (scripts/tandas.py).
 
 Uso:
   python scripts/aplicar_cantidades.py URL_DEL_APPS_SCRIPT simular
@@ -68,31 +68,19 @@ CAMBIOS_REVISION_2 = {  # ya aplicados el 21 de diciembre (versión 315 de la ho
     "c-mxckuplq6i8d": ("22 rollos", "30 rollos (además de la dotación inicial de la finca)", None, None),
 }
 
-# Ajustes pedidos después de la revisión, ya aplicados: costilla de res
-# (exito-costilla, versión 316), líquido para vegetales (ara_d1-vegetales, versión 317),
-# notas generales (versiones 318 y 319) y hielo (otro-hielo, versión 320).
-CAMBIOS = {}
+# Ajustes ya aplicados después de la revisión: costilla de res (versión 316), líquido para
+# vegetales (317), notas generales (318 y 319), hielo (320) e ingredientes alineados (321).
+INGREDIENTES_ALINEAR = {}
+LINEAS_NOTA_CAMBIAR = {}
 NUEVOS = []
 
-# La tabla Ingredientes alimenta los "ajustes sugeridos" de la página. Estos productos se
-# renombraron en la lista de compras pero no en Ingredientes, así que la página sugería
-# agregarlos aunque ya estaban. Se copia el nombre y la cantidad del producto de la lista.
-# id_ingrediente: (nombre_viejo_en_ingredientes, id_en_compras)
-INGREDIENTES_ALINEAR = {
-    "g05": ("Tortillas de maíz para tacos (cena del 29 de diciembre)", "exito-28"),
-    "g11": ("Maíz tierno desgranado (mazorcada del 2 de enero)", "mercar-07"),
-    "g18": ("Chorizos para la parrillada (2 de enero)", "exito-36"),
-    "g22": ("Pollo entero / presas (sancocho y sopa de lentejas)", "exito-30"),
-    "g23": ("Pechuga de pollo (plancha, arroz con pollo y tacos desmechados)", "c-mxckyod3o1qe"),
-    "g25": ("Maicena / fécula para natilla y buñuelos (mezcla lista vale)", "exito-16"),
-    "g30": ("Queso campesino / queso para arepas y snacks", "exito-02"),
-    "g34": ("Mazorca tierna (sancocho)", "mercar-06"),
-    "g37": ("Fruta para desayuno y snacks (papaya, piña, mango, sandía, banano)", "mercar-09"),
-}
-
-# Líneas de las notas generales que se cambian (texto nuevo) o se borran (None).
-# Se comparan sin importar mayúsculas ni espacios; el resto de la nota queda igual.
-LINEAS_NOTA_CAMBIAR = {}
+# Compras en dos tandas (scripts/tandas.py). Solo se llenan las tandas de los productos
+# que todavía no tienen ninguna; el total quita la nota "mitad el 27, mitad el 30".
+sys.path.insert(0, __import__("os").path.dirname(__file__))
+import tandas as _tandas  # noqa: E402
+CAMBIOS = {k: (viejo, nuevo, None, None) for k, (viejo, nuevo) in _tandas.TOTALES_LIMPIAR.items()}
+TANDAS = dict(_tandas.TANDAS)
+COMPLETO_T1 = list(_tandas.COMPLETO_T1)
 
 
 def norm(s):
@@ -174,6 +162,30 @@ def main():
         if quedan != lineas:
             ops.append({"tipo": "guardar", "tabla": "Notas",
                         "fila": {"id": "general", "valor": "\n".join(quedan).rstrip()}})
+
+    if TANDAS or COMPLETO_T1:
+        if datos["Compras"] and "tanda1" not in datos["Compras"][0]:
+            sys.exit("La hoja todavía no tiene las columnas de las tandas. Primero actualiza el "
+                     "Apps Script con apps-script/Code.gs y publica una nueva versión (README).")
+        cubiertos = set(TANDAS) | set(COMPLETO_T1)
+        for cid in list(TANDAS) + COMPLETO_T1:
+            c = compras.get(cid)
+            if not c:
+                saltar.append((cid, "ya no existe en la hoja"))
+                continue
+            if str(c.get("tanda1") or "").strip() or str(c.get("tanda2") or "").strip():
+                saltar.append((c["producto"], "ya tiene sus tandas"))
+                continue
+            if cid in TANDAS:
+                t1, t2 = TANDAS[cid]
+            else:
+                cambio = CAMBIOS.get(cid)
+                t1, t2 = (cambio[1] if cambio else c["cantidad"]), ""
+            ops.append({"tipo": "guardar", "tabla": "Compras", "fila": {"id": cid, "tanda1": t1, "tanda2": t2}})
+            aplicar.append((c["producto"], "tandas", "27 dic: " + (t1 or "nada") + "  |  30 dic: " + (t2 or "nada")))
+        for c in datos["Compras"]:
+            if c["id"] not in cubiertos and not (c.get("tanda1") or c.get("tanda2")):
+                saltar.append((c["producto"], "producto nuevo sin tandas: la página lo muestra en la tanda 1"))
 
     ingr = {g["id"]: g for g in datos["Ingredientes"]}
     for gid, (n_viejo, cid) in INGREDIENTES_ALINEAR.items():
