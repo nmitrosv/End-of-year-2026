@@ -24,7 +24,12 @@
   var CATEGORIAS = ["Frutas y verduras", "Carnes y pollo", "Lácteos y huevos", "Granos y despensa",
     "Panadería", "Bebidas", "Snacks y tardes", "Aseo y cocina", "Despensa"];
   var K = { datos: "quindio3:datos", version: "quindio3:version", cola: "quindio3:cola",
-    yo: "quindio3:yo", ignoradas: "quindio3:ignoradas", plegados: "quindio3:plegados" };
+    yo: "quindio3:yo", ignoradas: "quindio3:ignoradas", plegados: "quindio3:plegados", tandas: "quindio3:tandas" };
+  /* Las compras se hacen en dos tandas; cada producto dice cuánto se compra en cada una. */
+  var TANDAS = [
+    { n: 1, nombre: "Tanda 1", fecha: "Dom 27 dic", corto: "27 dic", menus: "Para los menús del 27 al 30 de diciembre", desde: "2026-12-27" },
+    { n: 2, nombre: "Tanda 2", fecha: "Mié 30 dic", corto: "30 dic", menus: "Para los menús del 31 de diciembre al 3 de enero", desde: "2026-12-30" }
+  ];
 
   var db = null;
   var version = 0;
@@ -32,7 +37,8 @@
   var yo = leerLS(K.yo, "");
   var ignoradas = leerLS(K.ignoradas, {});
   var plegados = leerLS(K.plegados, {}); /* supermercados contraídos en este dispositivo */
-  var ui = { tab: "menu", filtro: "todo", dia: null, abiertos: {}, expandido: {}, primeraVez: true };
+  var tandasAbiertas = leerLS(K.tandas, {}); /* "super:n" -> 1 abierta, 0 cerrada (si falta, según la fecha) */
+  var ui = { tab: "menu", filtro: "todo", tanda: "todas", dia: null, abiertos: {}, expandido: {}, primeraVez: true };
   var red = { enviando: false, error: false, reintento: 0, ultima: 0, timer: null };
 
   /* ================= utilidades ================= */
@@ -72,6 +78,39 @@
     return { nombres: lista(superDe(item.super).responsables), heredado: true };
   }
   function esMio(item) { return !!yo && responsablesDe(item).nombres.indexOf(yo) !== -1; }
+  /* Partes de un producto: una por tanda en la que se compra. Sin tandas: todo en la 1. */
+  function partes(c) {
+    var t1 = String(c.tanda1 || "").trim(), t2 = String(c.tanda2 || "").trim(), out = [];
+    if (t1 || !t2) out.push({ n: 1, qty: t1 || c.cantidad, hecho: !!c.comprado, por: c.comprado_por, cuando: c.actualizado });
+    if (t2) out.push({ n: 2, qty: t2, hecho: !!c.comprado2, por: c.comprado_por2, cuando: c.actualizado2 });
+    return out;
+  }
+  function parteDe(c, n) { var ps = partes(c); for (var i = 0; i < ps.length; i++) if (ps[i].n === n) return ps[i]; return null; }
+  /* "4,5 kg (verduras al vapor...)" -> "4,5 kg": para mencionar la otra tanda sin repetir el detalle */
+  function sinNota(q) { return String(q || "").replace(/\s*\(.*$/, "").replace(/:.*$/, "").trim() || String(q || ""); }
+  function itemHecho(c) { return partes(c).every(function (x) { return x.hecho; }); }
+  /* Mientras la hoja no tenga las tandas cargadas, la lista se ve como antes (sin tandas) */
+  function hayTandas() { return db.Compras.some(function (c) { return String(c.tanda1 || "").trim() || String(c.tanda2 || "").trim(); }); }
+  function tandaVisible(n) { return ui.tanda === "todas" || ui.tanda === String(n); }
+  function tandaAbierta(sid, n) {
+    var k = sid + ":" + n;
+    if (k in tandasAbiertas) return !!tandasAbiertas[k];
+    return n === 1 ? HOY < TANDAS[1].desde : HOY >= TANDAS[1].desde;
+  }
+  /* Compras (producto + tanda) de una lista de productos, con los filtros de tanda y de estado */
+  function entradas(items, conFiltroEstado) {
+    var out = [];
+    items.forEach(function (c) {
+      partes(c).forEach(function (x) {
+        if (!tandaVisible(x.n)) return;
+        if (conFiltroEstado && ui.filtro === "pendiente" && x.hecho) return;
+        if (conFiltroEstado && ui.filtro === "mio" && !esMio(c)) return;
+        out.push({ c: c, p: x });
+      });
+    });
+    return out;
+  }
+  function cuenta(es) { var h = 0; es.forEach(function (e) { if (e.p.hecho) h++; }); return { hechos: h, total: es.length, pct: es.length ? Math.round(h / es.length * 100) : 0 }; }
   function esEspecial(p) { return p.comida === "cena" && /-12-31$/.test(p.dia); }
 
   /* Coincidencia del buscador: cada palabra, sin tildes ni plural, debe aparecer. */
@@ -184,7 +223,10 @@
       out[t] = Array.isArray(d && d[t]) ? d[t] : [];
     });
     out.Menu.forEach(function (p) { p.personas = Number(p.personas) || comida(p.comida).personas; p.restaurante = p.restaurante === true || p.restaurante === "true"; });
-    out.Compras.forEach(function (c) { c.comprado = c.comprado === true || c.comprado === "true"; });
+    out.Compras.forEach(function (c) {
+      c.comprado = c.comprado === true || c.comprado === "true";
+      c.comprado2 = c.comprado2 === true || c.comprado2 === "true";
+    });
     return out;
   }
 
@@ -259,10 +301,17 @@
     }
     restaurarDetalles();
     estado();
+    ajustarNav();
   }
+  /* Al saltar a un producto o un día, que no quede tapado por la barra fija de arriba */
+  function ajustarNav() {
+    var nav = document.querySelector(".stickynav");
+    if (nav) document.documentElement.style.setProperty("--nav-alto", (nav.offsetHeight + 12) + "px");
+  }
+  window.addEventListener("resize", ajustarNav);
 
   function totales() {
-    var total = db.Compras.length, hechos = db.Compras.filter(function (c) { return c.comprado; }).length;
+    var total = db.Compras.length, hechos = db.Compras.filter(itemHecho).length;
     return { total: total, hechos: hechos, pct: total ? Math.round(hechos / total * 100) : 0 };
   }
 
@@ -312,11 +361,10 @@
       row.hidden = false;
       row.setAttribute("aria-label", "Ir a un supermercado");
       row.innerHTML = db.Supermercados.map(function (s) {
-        var items = db.Compras.filter(function (c) { return c.super === s.id; });
-        if (!items.length) return "";
-        var hechos = items.filter(function (c) { return c.comprado; }).length;
-        return "<button type='button' data-accion='ir-super' data-id='" + esc(s.id) + "' class='" + (hechos === items.length ? "done" : "") + "'>" +
-          esc(s.corto || s.nombre) + " · " + hechos + "/" + items.length + "</button>";
+        var k = cuenta(entradas(db.Compras.filter(function (c) { return c.super === s.id; }), false));
+        if (!k.total) return "";
+        return "<button type='button' data-accion='ir-super' data-id='" + esc(s.id) + "' class='" + (k.hechos === k.total ? "done" : "") + "'>" +
+          esc(s.corto || s.nombre) + " · " + k.hechos + "/" + k.total + "</button>";
       }).join("");
     } else {
       row.hidden = true;
@@ -335,7 +383,10 @@
   function irA(id, resaltar) {
     var el = $(id);
     if (!el) return;
-    el.scrollIntoView({ behavior: "smooth", block: "start" });
+    /* Calculado a mano: deja el destino justo debajo de la barra fija de arriba */
+    var nav = document.querySelector(".stickynav");
+    var y = el.getBoundingClientRect().top + window.scrollY - (nav ? nav.offsetHeight : 0) - 12;
+    window.scrollTo({ top: Math.max(0, y), behavior: "smooth" });
     if (resaltar) {
       el.classList.remove("flash");
       void el.offsetWidth;
@@ -438,7 +489,9 @@
 
   /* ================= vista: compras ================= */
   function renderCompras() {
-    var t = totales();
+    var conTandas = hayTandas();
+    if (!conTandas) ui.tanda = "todas";
+    var t = cuenta(entradas(db.Compras, false));
     var html = "";
     if (!VIVO) html += bannerLocal();
 
@@ -448,16 +501,28 @@
       db.Personas.map(function (p) { return "<option" + (p.nombre === yo ? " selected" : "") + ">" + esc(p.nombre) + "</option>"; }).join("") +
       "</select></section>";
 
+    var etiquetaTanda = ui.tanda === "todas" ? "" : " · " + TANDAS[Number(ui.tanda) - 1].nombre;
     html += "<section class='card progress-card' aria-label='Avance de compras'>" +
-      "<div class='progress-head'><h2>Avance de compras</h2><p class='pct'>" + t.hechos + " de " + t.total + " · " + t.pct + "%</p></div>" +
+      "<div class='progress-head'><h2>Avance de compras" + esc(etiquetaTanda) + "</h2><p class='pct'>" + t.hechos + " de " + t.total + " · " + t.pct + "%</p></div>" +
       "<div class='progress' role='progressbar' aria-valuenow='" + t.pct + "' aria-valuemin='0' aria-valuemax='100' aria-label='Avance de compras'><div style='width:" + t.pct + "%'></div></div>" +
-      "<div class='segmented' role='group' aria-label='Filtrar productos' style='margin-top:.8rem'>" +
+      (!conTandas ? "" : "<div class='tanda-resumen'>" + TANDAS.map(function (td) {
+        var k = cuenta(db.Compras.reduce(function (acc, c) { var x = parteDe(c, td.n); if (x) acc.push({ c: c, p: x }); return acc; }, []));
+        return "<p><strong>" + td.nombre + "</strong> · " + td.fecha + ": " + k.hechos + " de " + k.total + (k.total && k.hechos === k.total ? " ✓" : "") + "</p>";
+      }).join("") + "</div>" +
+      "<p class='seg-label' id='lbl-tanda'>Tanda</p>" +
+      "<div class='segmented' role='group' aria-labelledby='lbl-tanda'>" +
+      [["todas", "Las dos"], ["1", "Tanda 1 · 27 dic"], ["2", "Tanda 2 · 30 dic"]].map(function (f) {
+        return "<button type='button' data-accion='filtro-tanda' data-id='" + f[0] + "' aria-pressed='" + (ui.tanda === f[0]) + "'>" + f[1] + "</button>";
+      }).join("") + "</div>") +
+      "<p class='seg-label' id='lbl-estado'>Mostrar</p>" +
+      "<div class='segmented' role='group' aria-labelledby='lbl-estado'>" +
       ["todo", "pendiente", "mio"].map(function (f) {
         var txt = { todo: "Todo", pendiente: "Pendientes", mio: "Lo mío" }[f];
         return "<button type='button' data-accion='filtro' data-id='" + f + "' aria-pressed='" + (ui.filtro === f) + "'>" + txt + "</button>";
       }).join("") + "</div>" +
       (ui.filtro === "mio" && !yo ? "<p class='progress-note'>Elige tu nombre arriba para ver solo lo que te toca.</p>" : "") +
-      "<p class='progress-note'>Cantidades para todo el viaje. Marca cada producto al comprarlo: " + (VIVO ? "todos lo ven al instante." : "queda guardado en este navegador.") + "</p></section>";
+      "<p class='progress-note'>" + (conTandas ? "Cada supermercado tiene dos tandas: la del 27 de diciembre (menús del 27 al 30) y la del 30 (menús del 31 al 3 de enero). " +
+      "Lo seco y el aseo van completos en la primera. Marca cada compra al hacerla: " : "Cantidades para todo el viaje. Marca cada producto al comprarlo: ") + (VIVO ? "todos lo ven al instante." : "queda guardado en este navegador.") + "</p></section>";
 
     html += "<details class='card people-card' data-abierto='personas'><summary><div><h2>Personas</h2><p class='dim'>" +
       plural(db.Personas.length, "persona", "personas") + " para repartir las compras</p></div><span class='chev' aria-hidden='true'>▾</span></summary>" +
@@ -474,29 +539,27 @@
     db.Supermercados.forEach(function (s) {
       var items = db.Compras.filter(function (c) { return c.super === s.id; });
       if (!items.length && s.id === "otro") return;
-      var visibles = items.filter(function (c) {
-        if (ui.filtro === "pendiente") return !c.comprado;
-        if (ui.filtro === "mio") return esMio(c);
-        return true;
-      });
-      if (ui.filtro !== "todo" && !visibles.length) return;
+      var visibles = entradas(items, true);
+      if ((ui.filtro !== "todo" || ui.tanda !== "todas") && !visibles.length) return;
       algo = true;
       html += seccionSuper(s, items, visibles);
     });
     if (!algo) {
-      html += "<p class='card pad dim'>" + (ui.filtro === "pendiente" ? "¡Todo comprado! No queda nada pendiente." : "No tienes productos asignados todavía.") + "</p>";
+      html += "<p class='card pad dim'>" + (ui.filtro === "pendiente" ? "¡Todo comprado! No queda nada pendiente" + (ui.tanda === "todas" ? "." : " en esta tanda.")
+        : ui.filtro === "mio" ? "No tienes productos asignados todavía." : "No hay compras en esta tanda.") + "</p>";
     }
     $("vista-compras").innerHTML = html;
   }
 
   function seccionSuper(s, items, visibles) {
-    var hechos = items.filter(function (c) { return c.comprado; }).length;
+    var k = cuenta(entradas(items, false));
+    var hechos = k.hechos;
     var equipo = lista(s.responsables);
     var plegado = !!plegados[s.id];
-    var pct = items.length ? Math.round(hechos / items.length * 100) : 0;
+    var pct = k.pct;
     var html = "<section class='card store-card" + (plegado ? " plegado" : "") + "' id='super-" + esc(s.id) + "' aria-labelledby='hs-" + esc(s.id) + "'>" +
       "<div class='store-head'><div class='store-top'><h2 id='hs-" + esc(s.id) + "'>" + esc(s.nombre) + "</h2>" +
-      "<span class='count" + (items.length && hechos === items.length ? " ok" : "") + "'>" + hechos + "/" + items.length + "</span>" +
+      "<span class='count" + (k.total && hechos === k.total ? " ok" : "") + "' aria-label='" + hechos + " de " + k.total + " compras hechas'>" + hechos + "/" + k.total + "</span>" +
       "<button type='button' class='fold-btn' data-accion='plegar' data-id='" + esc(s.id) + "' data-foco='pl-" + esc(s.id) + "' aria-expanded='" + !plegado + "' aria-controls='cab-" + esc(s.id) + " cuerpo-" + esc(s.id) + "'>" +
       "<span>" + (plegado ? "Ver lista" : "Ocultar") + "</span><span class='chev' aria-hidden='true'>▾</span><span class='sr'> " + esc(s.nombre) + "</span></button></div>" +
       (s.rol ? "<p class='store-role'>" + esc(s.rol) + "</p>" : "") +
@@ -513,30 +576,66 @@
       (s.mapa ? "<p style='margin-top:.5rem'><a class='btn accent small' target='_blank' rel='noopener' href='https://www.google.com/maps/search/?api=1&query=" + encodeURIComponent(s.mapa) + "'>Cómo llegar</a></p>" : "") +
       "</details></div></div><div id='cuerpo-" + esc(s.id) + "'" + (plegado ? " hidden" : "") + "><div class='store-body'>";
 
-    var cats = [];
-    visibles.forEach(function (c) { if (cats.indexOf(c.categoria) === -1) cats.push(c.categoria); });
-    cats.forEach(function (cat) {
-      html += "<h3 class='cat-title'>" + esc(cat || "Sin categoría") + "</h3><ul class='items'>";
-      visibles.filter(function (c) { return c.categoria === cat; }).forEach(function (c) { html += filaItem(c); });
-      html += "</ul>";
+    if (!items.length) html += "<p class='store-empty'>Todavía no hay productos aquí.</p>";
+    else if (!hayTandas()) html += listaPorCategoria(visibles, "No hay productos para mostrar aquí.");
+    else TANDAS.forEach(function (td) {
+      if (!tandaVisible(td.n)) return;
+      html += seccionTanda(s, td, items, visibles.filter(function (e) { return e.p.n === td.n; }));
     });
-    if (!visibles.length) html += "<p class='store-empty'>Todavía no hay productos aquí.</p>";
     html += "</div><div class='add-zone'><button type='button' class='link-btn' data-accion='agregar-item' data-id='" + esc(s.id) + "'>+ Agregar un producto</button></div></div></section>";
     return html;
   }
 
-  function filaItem(c) {
+  /* Una tanda dentro de un supermercado: encabezado plegable con su avance y sus productos */
+  function seccionTanda(s, td, items, visibles) {
+    var todas = items.reduce(function (acc, c) { var x = parteDe(c, td.n); if (x) acc.push({ c: c, p: x }); return acc; }, []);
+    var sid = esc(s.id) + "-" + td.n;
+    if (!todas.length) {
+      return "<div class='tanda vacia'><p><span class='tanda-num' aria-hidden='true'>" + td.n + "</span><span><strong>" + td.nombre + " · " + td.fecha +
+        "</strong><span class='tanda-sub'>Nada que comprar aquí en esta tanda.</span></span></p></div>";
+    }
+    var k = cuenta(todas);
+    var abierta = tandaAbierta(s.id, td.n);
+    var html = "<section class='tanda" + (abierta ? " abierta" : "") + (k.hechos === k.total ? " completa" : "") + "' id='tanda-" + sid + "'>" +
+      "<h3 class='tanda-h'><button type='button' class='tanda-btn' data-accion='plegar-tanda' data-id='" + esc(s.id) + "' data-n='" + td.n + "' data-foco='pt-" + sid + "'" +
+      " aria-expanded='" + abierta + "' aria-controls='tb-" + sid + "'>" +
+      "<span class='tanda-num' aria-hidden='true'>" + td.n + "</span>" +
+      "<span class='tanda-txt'><span class='tanda-titulo'>" + td.nombre + " · " + td.fecha + "</span><span class='tanda-sub'>" + td.menus + "</span></span>" +
+      "<span class='tanda-count'><span class='sr'>, </span>" + k.hechos + "/" + k.total + (k.hechos === k.total ? " ✓" : "") + "<span class='sr'> compradas</span></span>" +
+      "<span class='chev' aria-hidden='true'>▾</span></button></h3>" +
+      "<div class='mini-progress' aria-hidden='true'><div style='width:" + k.pct + "%'></div></div>" +
+      "<div class='tanda-body' id='tb-" + sid + "'" + (abierta ? "" : " hidden") + ">";
+    html += listaPorCategoria(visibles, ui.filtro === "pendiente" ? "Todo comprado en esta tanda." : "No tienes productos asignados en esta tanda.");
+    return html + "</div></section>";
+  }
+
+  function listaPorCategoria(visibles, vacio) {
+    if (!visibles.length) return "<p class='store-empty'>" + vacio + "</p>";
+    var html = "", cats = [];
+    visibles.forEach(function (e) { if (cats.indexOf(e.c.categoria) === -1) cats.push(e.c.categoria); });
+    cats.forEach(function (cat) {
+      html += "<h4 class='cat-title'>" + esc(cat || "Sin categoría") + "</h4><ul class='items'>";
+      visibles.filter(function (e) { return e.c.categoria === cat; }).forEach(function (e) { html += filaItem(e.c, e.p); });
+      html += "</ul>";
+    });
+    return html;
+  }
+
+  function filaItem(c, x) {
     var r = responsablesDe(c);
     var quien = r.nombres.length ? (r.nombres.length > 3 ? r.nombres.slice(0, 2).join(", ") + " +" + (r.nombres.length - 2) : r.nombres.join(", ")) : "";
-    return "<li class='item" + (c.comprado ? " bought" : "") + "' id='item-" + esc(c.id) + "'>" +
-      "<label><input type='checkbox' class='check' data-item='" + esc(c.id) + "' data-foco='ck-" + esc(c.id) + "'" + (c.comprado ? " checked" : "") + " />" +
+    var dom = "item-" + esc(c.id) + "-t" + x.n;
+    var otra = parteDe(c, x.n === 1 ? 2 : 1);
+    return "<li class='item" + (x.hecho ? " bought" : "") + "' id='" + dom + "'>" +
+      "<label><input type='checkbox' class='check' data-item='" + esc(c.id) + "' data-tanda='" + x.n + "' data-foco='ck-" + dom + "'" + (x.hecho ? " checked" : "") + " />" +
       "<span style='min-width:0'><span class='name'>" + esc(c.producto) + "</span>" +
-      (c.cantidad ? "<span class='qty'>" + esc(c.cantidad) + "</span>" : "") +
-      (c.comprado && (c.comprado_por || c.actualizado)
-        ? "<span class='bought-by'>✓ Comprado" + (c.comprado_por ? " por " + esc(c.comprado_por) : "") + (c.actualizado ? " · " + esc(hora(c.actualizado)) : "") + "</span>"
+      (x.qty ? "<span class='qty'>" + esc(x.qty) + "</span>" : "") +
+      (otra ? "<span class='total'>Total del viaje: " + esc(c.cantidad) + " (" + esc(sinNota(otra.qty)) + " en la tanda " + otra.n + ")</span>" : "") +
+      (x.hecho && (x.por || x.cuando)
+        ? "<span class='bought-by'>✓ Comprado" + (x.por ? " por " + esc(x.por) : "") + (x.cuando ? " · " + esc(hora(x.cuando)) : "") + "</span>"
         : (quien ? "<span class='who'>" + (r.heredado ? "Equipo: " : "Le toca a: ") + esc(quien) + "</span>" : "")) +
       "</span></label>" +
-      "<button type='button' class='icon-btn' data-accion='editar-item' data-id='" + esc(c.id) + "' data-foco='ei-" + esc(c.id) + "' aria-label='Editar " + esc(c.producto) + "'>Editar</button></li>";
+      "<button type='button' class='icon-btn' data-accion='editar-item' data-id='" + esc(c.id) + "' data-foco='ei-" + dom + "' aria-label='Editar " + esc(c.producto) + "'>Editar</button></li>";
   }
 
   /* ================= vista: notas y datos ================= */
@@ -607,7 +706,7 @@
       .map(function (k) { return necesarios[k]; });
     var quitar = db.Compras.filter(function (c) {
       var k = norm(c.producto);
-      return gestionados[k] && !necesarios[k] && !c.comprado && !ignoradas["-" + c.id];
+      return gestionados[k] && !necesarios[k] && !c.comprado && !c.comprado2 && !ignoradas["-" + c.id];
     });
     return { agregar: agregar, quitar: quitar };
   }
@@ -715,8 +814,13 @@
       "<h2 id='dialogo-titulo'>" + (nuevo ? "Nuevo producto" : "Editar producto") + "</h2>" +
       "<div style='margin-top:.75rem'><label class='field'><span>Producto</span><input name='producto' autofocus maxlength='200' value='" + esc(c.producto) + "' placeholder='Ej.: Queso costeño' /></label>" +
       "<p class='field-error' id='err-producto' hidden></p>" +
-      "<div class='row2' style='margin-top:.75rem'><label class='field'><span>Cantidad</span><input name='cantidad' maxlength='80' value='" + esc(c.cantidad) + "' placeholder='Ej.: 2 kg' /></label>" +
+      "<div class='row2' style='margin-top:.75rem'><label class='field'><span>Cantidad total del viaje</span><input name='cantidad' maxlength='80' value='" + esc(c.cantidad) + "' placeholder='Ej.: 2 kg' /></label>" +
       "<label class='field'><span>Categoría</span><select name='categoria'>" + opcionesCategoria(c.categoria) + "</select></label></div>" +
+      "<div class='field' style='margin-top:.75rem'><span>¿Cuánto se compra en cada tanda?</span>" +
+      "<p class='hint'>Deja vacía la tanda en la que no se compra. Si dejas las dos vacías, todo va en la tanda 1.</p>" +
+      "<div class='row2'>" + TANDAS.map(function (td) {
+        return "<label class='field'><span>" + td.nombre + " · " + td.corto + "</span><input name='tanda" + td.n + "' maxlength='120' value='" + esc(c["tanda" + td.n]) + "' placeholder='Ej.: 1 kg' /></label>";
+      }).join("") + "</div></div>" +
       "<label class='field'><span>Dónde se compra</span><select name='super'>" + opcionesSuper(c.super) + "</select></label>" +
       "<div class='field' style='margin-top:.75rem'><span>¿A quién le toca?</span><p class='hint'>Si no marcas a nadie, queda a cargo del equipo del supermercado" + (equipo.length ? " (" + esc(equipo.join(", ")) + ")" : "") + ".</p>" +
       checklistPersonas(lista(c.responsables)) + "</div></div>" +
@@ -725,12 +829,16 @@
         var nombre = String(fd.get("producto") || "").trim();
         if (!nombre) return errorCampo("producto", "El producto necesita un nombre.");
         var fila = { id: c.id, producto: nombre, cantidad: String(fd.get("cantidad") || "").trim(), categoria: fd.get("categoria"),
-          super: fd.get("super"), responsables: fd.getAll("resp").join(", ") };
-        if (nuevo) { fila.comprado = false; fila.comprado_por = ""; fila.actualizado = ""; }
+          super: fd.get("super"), responsables: fd.getAll("resp").join(", "),
+          tanda1: String(fd.get("tanda1") || "").trim(), tanda2: String(fd.get("tanda2") || "").trim() };
+        if (!fila.tanda1 && !fila.tanda2) fila.tanda1 = fila.cantidad;
+        if (nuevo) { fila.comprado = false; fila.comprado_por = ""; fila.actualizado = ""; fila.comprado2 = false; fila.comprado_por2 = ""; fila.actualizado2 = ""; }
+        /* Si una tanda queda sin cantidad, su casilla deja de contar */
+        if (!fila.tanda2 && c.comprado2) { fila.comprado2 = false; fila.comprado_por2 = ""; fila.actualizado2 = ""; }
         var cambioSuper = !nuevo && fila.super !== c.super;
         cambiar([{ tipo: "guardar", tabla: "Compras", fila: fila }]);
         toast(nuevo ? "Producto agregado" : cambioSuper ? "Producto movido a " + superDe(fila.super).corto : "Producto guardado");
-        setTimeout(function () { irA("item-" + c.id, true); }, 80);
+        setTimeout(function () { irAItem(c.id); }, 80);
       });
     var b = $("borrar-item");
     if (b) b.onclick = function () {
@@ -826,8 +934,10 @@
         esc(dia(p.dia).corto) + " · " + esc(comida(p.comida).nombre) + (p.restaurante ? " · por fuera" : "") + "</span></button>";
     }).join("");
     if (items.length) html += "<p class='group'>En la lista de compras</p>" + items.map(function (c) {
+      var ps = partes(c);
+      var estado = itemHecho(c) ? " · ya comprado" : ps.length > 1 ? " · tandas 1 y 2" + (ps[0].hecho ? " (la 1 ya comprada)" : "") : " · tanda " + ps[0].n;
       return "<button type='button' data-accion='ir-item' data-id='" + esc(c.id) + "'><span class='t'>" + esc(c.producto) + (c.cantidad ? " · " + esc(c.cantidad) : "") +
-        "</span><span class='s'>" + esc(superDe(c.super).nombre) + (c.comprado ? " · ya comprado" : "") + "</span></button>";
+        "</span><span class='s'>" + esc(superDe(c.super).nombre) + estado + "</span></button>";
     }).join("");
     resultados.innerHTML = html;
     resultados.hidden = false;
@@ -846,6 +956,19 @@
     if (e.key === "Escape") { cerrarBusqueda(); buscar.focus(); }
   });
   document.addEventListener("click", function (e) { if (!e.target.closest(".searchwrap")) cerrarBusqueda(); });
+
+  /* Lleva a un producto de la lista: abre su supermercado y su tanda pendiente (o la primera) */
+  function irAItem(id) {
+    var it = porId("Compras", id);
+    if (!it) return;
+    var ps = partes(it), x = ps.filter(function (p) { return !p.hecho; })[0] || ps[0];
+    if (!tandaVisible(x.n)) ui.tanda = "todas";
+    if (plegados[it.super]) { delete plegados[it.super]; guardarLS(K.plegados, plegados); }
+    if (!tandaAbierta(it.super, x.n)) { tandasAbiertas[it.super + ":" + x.n] = 1; guardarLS(K.tandas, tandasAbiertas); }
+    ui.tab = "compras";
+    render();
+    irA("item-" + id + "-t" + x.n, true);
+  }
 
   /* ================= acciones (delegación de eventos) ================= */
   function irTab(tab) {
@@ -880,9 +1003,19 @@
     },
     "ir-item": function (b) {
       buscar.value = ""; cerrarBusqueda();
-      var it = porId("Compras", b.dataset.id);
-      if (it && plegados[it.super]) { delete plegados[it.super]; guardarLS(K.plegados, plegados); }
-      ui.tab = "compras"; ui.filtro = "todo"; render(); irA("item-" + b.dataset.id, true);
+      ui.tab = "compras"; ui.filtro = "todo";
+      irAItem(b.dataset.id);
+    },
+    "plegar-tanda": function (b) {
+      var k = b.dataset.id + ":" + b.dataset.n;
+      tandasAbiertas[k] = tandaAbierta(b.dataset.id, Number(b.dataset.n)) ? 0 : 1;
+      guardarLS(K.tandas, tandasAbiertas); render();
+    },
+    "filtro-tanda": function (b) {
+      ui.tanda = b.dataset.id;
+      /* Al elegir una tanda, se abre en todos los supermercados */
+      if (ui.tanda !== "todas") db.Supermercados.forEach(function (s) { tandasAbiertas[s.id + ":" + ui.tanda] = 1; });
+      guardarLS(K.tandas, tandasAbiertas); render();
     },
     "expandir": function (b) { ui.expandido[b.dataset.id] = !ui.expandido[b.dataset.id]; renderMenu(); },
     "editar-plato": function (b) { dialogoPlato(porId("Menu", b.dataset.id)); },
@@ -939,10 +1072,12 @@
     if (t.matches(".check[data-item]")) {
       var c = porId("Compras", t.getAttribute("data-item"));
       if (!c) return;
-      var antes = { id: c.id, comprado: c.comprado, comprado_por: c.comprado_por, actualizado: c.actualizado };
-      var v = t.checked;
-      cambiar([{ tipo: "guardar", tabla: "Compras", fila: { id: c.id, comprado: v, comprado_por: v ? yo : "", actualizado: v ? new Date().toISOString() : "" } }]);
-      if (v) toast("✓ " + c.producto, function () { cambiar([{ tipo: "guardar", tabla: "Compras", fila: antes }]); });
+      var n = Number(t.getAttribute("data-tanda")) || 1, suf = n === 2 ? "2" : "";
+      var antes = { id: c.id }, fila = { id: c.id }, v = t.checked;
+      ["comprado", "comprado_por", "actualizado"].forEach(function (f) { antes[f + suf] = c[f + suf]; });
+      fila["comprado" + suf] = v; fila["comprado_por" + suf] = v ? yo : ""; fila["actualizado" + suf] = v ? new Date().toISOString() : "";
+      cambiar([{ tipo: "guardar", tabla: "Compras", fila: fila }]);
+      if (v) toast("✓ " + c.producto + " · tanda " + n, function () { cambiar([{ tipo: "guardar", tabla: "Compras", fila: antes }]); });
     } else if (t.id === "yo") {
       yo = t.value; guardarLS(K.yo, yo); renderCompras();
     }
