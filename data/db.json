@@ -304,12 +304,7 @@
    "comprado": false,
    "responsables": "",
    "comprado_por": "",
-   "actualizado": "",
-   "tanda1": "",
-   "tanda2": "",
-   "comprado2": false,
-   "comprado_por2": "",
-   "actualizado2": ""
+   "actualizado": ""
   },
   {
    "id": "mercar-02",
@@ -320,12 +315,7 @@
    "comprado": false,
    "responsables": "",
    "comprado_por": "",
-   "actualizado": "",
-   "tanda1": "",
-   "tanda2": "",
-   "comprado2": false,
-   "comprado_por2": "",
-   "actualizado2": ""
+   "actualizado": ""
   },
   {
    "id": "mercar-03",
@@ -336,12 +326,7 @@
    "comprado": false,
    "responsables": "",
    "comprado_por": "",
-   "actualizado": "",
-   "tanda1": "",
-   "tanda2": "",
-   "comprado2": false,
-   "comprado_por2": "",
-   "actualizado2": ""
+   "actualizado": ""
   },
   {
    "id": "mercar-04",
@@ -352,12 +337,7 @@
    "comprado": false,
    "responsables": "",
    "comprado_por": "",
-   "actualizado": "",
-   "tanda1": "",
-   "tanda2": "",
-   "comprado2": false,
-   "comprado_por2": "",
-   "actualizado2": ""
+   "actualizado": ""
   },
   {
    "id": "mercar-05",
@@ -368,12 +348,7 @@
    "comprado": false,
    "responsables": "",
    "comprado_por": "",
-   "actualizado": "",
-   "tanda1": "",
-   "tanda2": "",
-   "comprado2": false,
-   "comprado_por2": "",
-   "actualizado2": ""
+   "actualizado": ""
   },
   {
    "id": "mercar-06",
@@ -384,12 +359,7 @@
    "comprado": false,
    "responsables": "",
    "comprado_por": "",
-   "actualizado": "",
-   "tanda1": "",
-   "tanda2": "",
-   "comprado2": false,
-   "comprado_por2": "",
-   "actualizado2": ""
+   "actualizado": ""
   },
   {
    "id": "mercar-07",
@@ -400,76 +370,51 @@
    "comprado": false,
    "responsables": "",
    "comprado_por": "",
-   "actualizado": "",
-   "tanda1": "",
-   "tanda2": "",
-   "comprado2": false,
-   "comprado_por2": "",
-   "actualizado2": ""
+   "actualizado": ""
   },
   {
    "id": "mercar-08",
    "super": "mercar",
    "categoria": "Frutas y verduras",
    "producto": "Naranjas para jugo (7 desayunos x 23)",
-   "cantidad": "30 kg (mitad el 27, mitad el 30)",
+   "cantidad": "30 kg",
    "comprado": false,
    "responsables": "",
    "comprado_por": "",
-   "actualizado": "",
-   "tanda1": "",
-   "tanda2": "",
-   "comprado2": false,
-   "comprado_por2": "",
-   "actualizado2": ""
+   "actualizado": ""
   },
   {
    "id": "mercar-09",
    "super": "mercar",
    "categoria": "Frutas y verduras",
    "producto": "Fruta para desayuno y snacks (papaya, Kiwi, Manzanas, Mandarina, granadilla, piña, mango, sandía, banano)",
-   "cantidad": "40 kg surtida (mitad el 27, mitad el 30)",
+   "cantidad": "40 kg surtida",
    "comprado": false,
    "responsables": "",
    "comprado_por": "",
-   "actualizado": "",
-   "tanda1": "",
-   "tanda2": "",
-   "comprado2": false,
-   "comprado_por2": "",
-   "actualizado2": ""
+   "actualizado": ""
   },
   {
    "id": "mercar-10",
    "super": "mercar",
    "categoria": "Frutas y verduras",
    "producto": "Aguacates",
-   "cantidad": "20 papelillo (comprar un día antes de cada uso)",
+   "cantidad": "20 papelillo",
    "comprado": false,
    "responsables": "",
    "comprado_por": "",
-   "actualizado": "",
-   "tanda1": "",
-   "tanda2": "",
-   "comprado2": false,
-   "comprado_por2": "",
-   "actualizado2": ""
+   "actualizado": ""
   },
   {
    "id": "mercar-11",
    "super": "mercar",
    "categoria": "Frutas y verduras",
    "producto": "Tomate chonto (hogao, pericos, ensaladas)",
-   "cantidad": "8 kg (en dos compras)",
+   "cantidad": "8 kg",
    "comprado": false,
    "responsables": "",
    "comprado_por": "",
-   "actualizado": "",
-   "tanda1": "",
-   "tanda2": "",
-   "comprado2": false,
-   "comprado_por2": "",
-   "actualizado2": ""
+   "actualizado": ""
   },
   {
    "id": "mercar-12",
@@ -480,12 +425,7 @@
    "comprado": false,
    "responsables": "",
    "comprado_por": "",
-   "actualizado": "",
-   "tanda1": "",
-   "tanda2": "",
-   "comprado2": false,
-   "comprado_por2": "",
-   "actualizado2": ""
+   "actualizado": ""
   },
   {
    "id": "mercar-13",
@@ -496,12 +436,7 @@
    "comprado": false,
    "responsables": "",
    "comprado_por": "",
-   "actualizado": "",
-   "tanda1": "",
-   "tanda2": "",
-   "comprado2": false,
-   "comprado_por2": "",
-   "actualizado2": ""
+   "actualizado": ""
   },
   {
    "id": "mercar-14",
@@ -512,12 +447,7 @@
    "comprado": false,
    "responsables": "",
    "comprado_por": "",
-   "actualizado": "",
-   "tanda1": "",
-   "tanda2": "",
-   "comprado2": false,
-   "comprado_por2": "",
-   "actualizado2": ""
+   "actualizado": ""
   },
   {
    "id": "mercar-15",
@@ -528,12 +458,7 @@
    "comprado": false,
    "responsables": "",
    "comprado_por": "",
-   "actualizado": "",
-   "tanda1": "",
-   "tanda2": "",
-   "comprado2": false,
-   "comprado_por2": "",
-   "actualizado2": ""
+   "actualizado": ""
   },
   {
    "id": "mercar-16",
@@ -544,12 +469,7 @@
    "comprado": false,
    "responsables": "",
    "comprado_por": "",
-   "actualizado": "",
-   "tanda1": "",
-   "tanda2": "",
-   "comprado2": false,
-   "comprado_por2": "",
-   "actualizado2": ""
+   "actualizado": ""
   },
   {
    "id": "mercar-17",
@@ -560,12 +480,7 @@
    "comprado": false,
    "responsables": "",
    "comprado_por": "",
-   "actualizado": "",
-   "tanda1": "",
-   "tanda2": "",
-   "comprado2": false,
-   "comprado_por2": "",
-   "actualizado2": ""
+   "actualizado": ""
   },
   {
    "id": "exito-01",
@@ -576,28 +491,18 @@
    "comprado": false,
    "responsables": "",
    "comprado_por": "",
-   "actualizado": "",
-   "tanda1": "",
-   "tanda2": "",
-   "comprado2": false,
-   "comprado_por2": "",
-   "actualizado2": ""
+   "actualizado": ""
   },
   {
    "id": "exito-02",
    "super": "exito",
    "categoria": "Lácteos y huevos",
    "producto": "Queso campesino / Queso Mozarella rayado / queso para arepas y snacks",
-   "cantidad": "9 kg (mitad el 27, mitad el 30)",
+   "cantidad": "9 kg",
    "comprado": false,
    "responsables": "",
    "comprado_por": "",
-   "actualizado": "",
-   "tanda1": "",
-   "tanda2": "",
-   "comprado2": false,
-   "comprado_por2": "",
-   "actualizado2": ""
+   "actualizado": ""
   },
   {
    "id": "exito-03",
@@ -608,12 +513,7 @@
    "comprado": false,
    "responsables": "",
    "comprado_por": "",
-   "actualizado": "",
-   "tanda1": "",
-   "tanda2": "",
-   "comprado2": false,
-   "comprado_por2": "",
-   "actualizado2": ""
+   "actualizado": ""
   },
   {
    "id": "exito-04",
@@ -624,12 +524,7 @@
    "comprado": false,
    "responsables": "",
    "comprado_por": "",
-   "actualizado": "",
-   "tanda1": "",
-   "tanda2": "",
-   "comprado2": false,
-   "comprado_por2": "",
-   "actualizado2": ""
+   "actualizado": ""
   },
   {
    "id": "exito-05",
@@ -640,12 +535,7 @@
    "comprado": false,
    "responsables": "",
    "comprado_por": "",
-   "actualizado": "",
-   "tanda1": "",
-   "tanda2": "",
-   "comprado2": false,
-   "comprado_por2": "",
-   "actualizado2": ""
+   "actualizado": ""
   },
   {
    "id": "exito-06",
@@ -656,12 +546,7 @@
    "comprado": false,
    "responsables": "",
    "comprado_por": "",
-   "actualizado": "",
-   "tanda1": "",
-   "tanda2": "",
-   "comprado2": false,
-   "comprado_por2": "",
-   "actualizado2": ""
+   "actualizado": ""
   },
   {
    "id": "exito-09",
@@ -672,12 +557,7 @@
    "comprado": false,
    "responsables": "",
    "comprado_por": "",
-   "actualizado": "",
-   "tanda1": "",
-   "tanda2": "",
-   "comprado2": false,
-   "comprado_por2": "",
-   "actualizado2": ""
+   "actualizado": ""
   },
   {
    "id": "exito-10",
@@ -688,12 +568,7 @@
    "comprado": false,
    "responsables": "",
    "comprado_por": "",
-   "actualizado": "",
-   "tanda1": "",
-   "tanda2": "",
-   "comprado2": false,
-   "comprado_por2": "",
-   "actualizado2": ""
+   "actualizado": ""
   },
   {
    "id": "exito-11",
@@ -704,12 +579,7 @@
    "comprado": false,
    "responsables": "",
    "comprado_por": "",
-   "actualizado": "",
-   "tanda1": "",
-   "tanda2": "",
-   "comprado2": false,
-   "comprado_por2": "",
-   "actualizado2": ""
+   "actualizado": ""
   },
   {
    "id": "exito-12",
@@ -720,12 +590,7 @@
    "comprado": false,
    "responsables": "",
    "comprado_por": "",
-   "actualizado": "",
-   "tanda1": "",
-   "tanda2": "",
-   "comprado2": false,
-   "comprado_por2": "",
-   "actualizado2": ""
+   "actualizado": ""
   },
   {
    "id": "exito-13",
@@ -736,12 +601,7 @@
    "comprado": false,
    "responsables": "",
    "comprado_por": "",
-   "actualizado": "",
-   "tanda1": "",
-   "tanda2": "",
-   "comprado2": false,
-   "comprado_por2": "",
-   "actualizado2": ""
+   "actualizado": ""
   },
   {
    "id": "exito-14",
@@ -752,12 +612,7 @@
    "comprado": false,
    "responsables": "",
    "comprado_por": "",
-   "actualizado": "",
-   "tanda1": "",
-   "tanda2": "",
-   "comprado2": false,
-   "comprado_por2": "",
-   "actualizado2": ""
+   "actualizado": ""
   },
   {
    "id": "exito-15",
@@ -768,12 +623,7 @@
    "comprado": false,
    "responsables": "",
    "comprado_por": "",
-   "actualizado": "",
-   "tanda1": "",
-   "tanda2": "",
-   "comprado2": false,
-   "comprado_por2": "",
-   "actualizado2": ""
+   "actualizado": ""
   },
   {
    "id": "exito-16",
@@ -784,12 +634,7 @@
    "comprado": false,
    "responsables": "",
    "comprado_por": "",
-   "actualizado": "",
-   "tanda1": "",
-   "tanda2": "",
-   "comprado2": false,
-   "comprado_por2": "",
-   "actualizado2": ""
+   "actualizado": ""
   },
   {
    "id": "exito-17",
@@ -800,12 +645,7 @@
    "comprado": false,
    "responsables": "",
    "comprado_por": "",
-   "actualizado": "",
-   "tanda1": "",
-   "tanda2": "",
-   "comprado2": false,
-   "comprado_por2": "",
-   "actualizado2": ""
+   "actualizado": ""
   },
   {
    "id": "exito-18",
@@ -816,12 +656,7 @@
    "comprado": false,
    "responsables": "",
    "comprado_por": "",
-   "actualizado": "",
-   "tanda1": "",
-   "tanda2": "",
-   "comprado2": false,
-   "comprado_por2": "",
-   "actualizado2": ""
+   "actualizado": ""
   },
   {
    "id": "exito-19",
@@ -832,12 +667,7 @@
    "comprado": false,
    "responsables": "",
    "comprado_por": "",
-   "actualizado": "",
-   "tanda1": "",
-   "tanda2": "",
-   "comprado2": false,
-   "comprado_por2": "",
-   "actualizado2": ""
+   "actualizado": ""
   },
   {
    "id": "exito-20",
@@ -848,28 +678,18 @@
    "comprado": false,
    "responsables": "",
    "comprado_por": "",
-   "actualizado": "",
-   "tanda1": "",
-   "tanda2": "",
-   "comprado2": false,
-   "comprado_por2": "",
-   "actualizado2": ""
+   "actualizado": ""
   },
   {
    "id": "exito-21",
    "super": "exito",
    "categoria": "Panadería",
    "producto": "Arepas listas empacadas (solo calentar)",
-   "cantidad": "35 paquetes de 5 (unas 175 arepas): mitad el 27, mitad el 30",
+   "cantidad": "35 paquetes de 5 (unas 175 arepas)",
    "comprado": false,
    "responsables": "",
    "comprado_por": "",
-   "actualizado": "",
-   "tanda1": "",
-   "tanda2": "",
-   "comprado2": false,
-   "comprado_por2": "",
-   "actualizado2": ""
+   "actualizado": ""
   },
   {
    "id": "exito-22",
@@ -880,12 +700,7 @@
    "comprado": false,
    "responsables": "",
    "comprado_por": "",
-   "actualizado": "",
-   "tanda1": "",
-   "tanda2": "",
-   "comprado2": false,
-   "comprado_por2": "",
-   "actualizado2": ""
+   "actualizado": ""
   },
   {
    "id": "exito-23",
@@ -896,12 +711,7 @@
    "comprado": false,
    "responsables": "",
    "comprado_por": "",
-   "actualizado": "",
-   "tanda1": "",
-   "tanda2": "",
-   "comprado2": false,
-   "comprado_por2": "",
-   "actualizado2": ""
+   "actualizado": ""
   },
   {
    "id": "exito-24",
@@ -912,12 +722,7 @@
    "comprado": false,
    "responsables": "",
    "comprado_por": "",
-   "actualizado": "",
-   "tanda1": "",
-   "tanda2": "",
-   "comprado2": false,
-   "comprado_por2": "",
-   "actualizado2": ""
+   "actualizado": ""
   },
   {
    "id": "exito-25",
@@ -928,12 +733,7 @@
    "comprado": false,
    "responsables": "",
    "comprado_por": "",
-   "actualizado": "",
-   "tanda1": "",
-   "tanda2": "",
-   "comprado2": false,
-   "comprado_por2": "",
-   "actualizado2": ""
+   "actualizado": ""
   },
   {
    "id": "exito-26",
@@ -944,12 +744,7 @@
    "comprado": false,
    "responsables": "",
    "comprado_por": "",
-   "actualizado": "",
-   "tanda1": "",
-   "tanda2": "",
-   "comprado2": false,
-   "comprado_por2": "",
-   "actualizado2": ""
+   "actualizado": ""
   },
   {
    "id": "exito-27",
@@ -960,12 +755,7 @@
    "comprado": false,
    "responsables": "",
    "comprado_por": "",
-   "actualizado": "",
-   "tanda1": "",
-   "tanda2": "",
-   "comprado2": false,
-   "comprado_por2": "",
-   "actualizado2": ""
+   "actualizado": ""
   },
   {
    "id": "exito-28",
@@ -976,12 +766,7 @@
    "comprado": false,
    "responsables": "",
    "comprado_por": "",
-   "actualizado": "",
-   "tanda1": "",
-   "tanda2": "",
-   "comprado2": false,
-   "comprado_por2": "",
-   "actualizado2": ""
+   "actualizado": ""
   },
   {
    "id": "exito-29",
@@ -992,12 +777,7 @@
    "comprado": false,
    "responsables": "",
    "comprado_por": "",
-   "actualizado": "",
-   "tanda1": "",
-   "tanda2": "",
-   "comprado2": false,
-   "comprado_por2": "",
-   "actualizado2": ""
+   "actualizado": ""
   },
   {
    "id": "exito-30",
@@ -1008,12 +788,7 @@
    "comprado": false,
    "responsables": "",
    "comprado_por": "",
-   "actualizado": "",
-   "tanda1": "",
-   "tanda2": "",
-   "comprado2": false,
-   "comprado_por2": "",
-   "actualizado2": ""
+   "actualizado": ""
   },
   {
    "id": "exito-31",
@@ -1024,12 +799,7 @@
    "comprado": false,
    "responsables": "",
    "comprado_por": "",
-   "actualizado": "",
-   "tanda1": "",
-   "tanda2": "",
-   "comprado2": false,
-   "comprado_por2": "",
-   "actualizado2": ""
+   "actualizado": ""
   },
   {
    "id": "exito-32",
@@ -1040,12 +810,7 @@
    "comprado": false,
    "responsables": "",
    "comprado_por": "",
-   "actualizado": "",
-   "tanda1": "",
-   "tanda2": "",
-   "comprado2": false,
-   "comprado_por2": "",
-   "actualizado2": ""
+   "actualizado": ""
   },
   {
    "id": "exito-33",
@@ -1056,12 +821,7 @@
    "comprado": false,
    "responsables": "",
    "comprado_por": "",
-   "actualizado": "",
-   "tanda1": "",
-   "tanda2": "",
-   "comprado2": false,
-   "comprado_por2": "",
-   "actualizado2": ""
+   "actualizado": ""
   },
   {
    "id": "exito-34",
@@ -1072,12 +832,7 @@
    "comprado": false,
    "responsables": "",
    "comprado_por": "",
-   "actualizado": "",
-   "tanda1": "",
-   "tanda2": "",
-   "comprado2": false,
-   "comprado_por2": "",
-   "actualizado2": ""
+   "actualizado": ""
   },
   {
    "id": "exito-35",
@@ -1088,12 +843,7 @@
    "comprado": false,
    "responsables": "",
    "comprado_por": "",
-   "actualizado": "",
-   "tanda1": "",
-   "tanda2": "",
-   "comprado2": false,
-   "comprado_por2": "",
-   "actualizado2": ""
+   "actualizado": ""
   },
   {
    "id": "exito-36",
@@ -1104,12 +854,7 @@
    "comprado": false,
    "responsables": "",
    "comprado_por": "",
-   "actualizado": "",
-   "tanda1": "",
-   "tanda2": "",
-   "comprado2": false,
-   "comprado_por2": "",
-   "actualizado2": ""
+   "actualizado": ""
   },
   {
    "id": "exito-37",
@@ -1120,12 +865,7 @@
    "comprado": false,
    "responsables": "",
    "comprado_por": "",
-   "actualizado": "",
-   "tanda1": "",
-   "tanda2": "",
-   "comprado2": false,
-   "comprado_por2": "",
-   "actualizado2": ""
+   "actualizado": ""
   },
   {
    "id": "ara_d1-01",
@@ -1136,12 +876,7 @@
    "comprado": false,
    "responsables": "",
    "comprado_por": "",
-   "actualizado": "",
-   "tanda1": "",
-   "tanda2": "",
-   "comprado2": false,
-   "comprado_por2": "",
-   "actualizado2": ""
+   "actualizado": ""
   },
   {
    "id": "ara_d1-02",
@@ -1152,12 +887,7 @@
    "comprado": false,
    "responsables": "",
    "comprado_por": "",
-   "actualizado": "",
-   "tanda1": "",
-   "tanda2": "",
-   "comprado2": false,
-   "comprado_por2": "",
-   "actualizado2": ""
+   "actualizado": ""
   },
   {
    "id": "ara_d1-03",
@@ -1168,12 +898,7 @@
    "comprado": false,
    "responsables": "",
    "comprado_por": "",
-   "actualizado": "",
-   "tanda1": "",
-   "tanda2": "",
-   "comprado2": false,
-   "comprado_por2": "",
-   "actualizado2": ""
+   "actualizado": ""
   },
   {
    "id": "ara_d1-04",
@@ -1184,12 +909,7 @@
    "comprado": false,
    "responsables": "",
    "comprado_por": "",
-   "actualizado": "",
-   "tanda1": "",
-   "tanda2": "",
-   "comprado2": false,
-   "comprado_por2": "",
-   "actualizado2": ""
+   "actualizado": ""
   },
   {
    "id": "ara_d1-05",
@@ -1200,12 +920,7 @@
    "comprado": false,
    "responsables": "",
    "comprado_por": "",
-   "actualizado": "",
-   "tanda1": "",
-   "tanda2": "",
-   "comprado2": false,
-   "comprado_por2": "",
-   "actualizado2": ""
+   "actualizado": ""
   },
   {
    "id": "ara_d1-06",
@@ -1216,12 +931,7 @@
    "comprado": false,
    "responsables": "",
    "comprado_por": "",
-   "actualizado": "",
-   "tanda1": "",
-   "tanda2": "",
-   "comprado2": false,
-   "comprado_por2": "",
-   "actualizado2": ""
+   "actualizado": ""
   },
   {
    "id": "ara_d1-07",
@@ -1232,12 +942,7 @@
    "comprado": false,
    "responsables": "",
    "comprado_por": "",
-   "actualizado": "",
-   "tanda1": "",
-   "tanda2": "",
-   "comprado2": false,
-   "comprado_por2": "",
-   "actualizado2": ""
+   "actualizado": ""
   },
   {
    "id": "ara_d1-08",
@@ -1248,12 +953,7 @@
    "comprado": false,
    "responsables": "",
    "comprado_por": "",
-   "actualizado": "",
-   "tanda1": "",
-   "tanda2": "",
-   "comprado2": false,
-   "comprado_por2": "",
-   "actualizado2": ""
+   "actualizado": ""
   },
   {
    "id": "ara_d1-09",
@@ -1264,12 +964,7 @@
    "comprado": false,
    "responsables": "",
    "comprado_por": "",
-   "actualizado": "",
-   "tanda1": "",
-   "tanda2": "",
-   "comprado2": false,
-   "comprado_por2": "",
-   "actualizado2": ""
+   "actualizado": ""
   },
   {
    "id": "exito-sin-alcohol",
@@ -1280,12 +975,7 @@
    "comprado": false,
    "responsables": "",
    "comprado_por": "",
-   "actualizado": "",
-   "tanda1": "",
-   "tanda2": "",
-   "comprado2": false,
-   "comprado_por2": "",
-   "actualizado2": ""
+   "actualizado": ""
   },
   {
    "id": "c-mxcdag10sdoe",
@@ -1296,12 +986,7 @@
    "comprado": false,
    "responsables": "",
    "comprado_por": "",
-   "actualizado": "",
-   "tanda1": "",
-   "tanda2": "",
-   "comprado2": false,
-   "comprado_por2": "",
-   "actualizado2": ""
+   "actualizado": ""
   },
   {
    "id": "c-mxcdevmmmga8",
@@ -1312,12 +997,7 @@
    "comprado": false,
    "responsables": "",
    "comprado_por": "",
-   "actualizado": "",
-   "tanda1": "",
-   "tanda2": "",
-   "comprado2": false,
-   "comprado_por2": "",
-   "actualizado2": ""
+   "actualizado": ""
   },
   {
    "id": "c-mxcgzklekh5w",
@@ -1328,12 +1008,7 @@
    "comprado": false,
    "responsables": "",
    "comprado_por": "",
-   "actualizado": "",
-   "tanda1": "",
-   "tanda2": "",
-   "comprado2": false,
-   "comprado_por2": "",
-   "actualizado2": ""
+   "actualizado": ""
   },
   {
    "id": "c-mxch1uwyof9r",
@@ -1344,12 +1019,7 @@
    "comprado": false,
    "responsables": "",
    "comprado_por": "",
-   "actualizado": "",
-   "tanda1": "",
-   "tanda2": "",
-   "comprado2": false,
-   "comprado_por2": "",
-   "actualizado2": ""
+   "actualizado": ""
   },
   {
    "id": "c-mxch48lzqe5d",
@@ -1360,12 +1030,7 @@
    "comprado": false,
    "responsables": "",
    "comprado_por": "",
-   "actualizado": "",
-   "tanda1": "",
-   "tanda2": "",
-   "comprado2": false,
-   "comprado_por2": "",
-   "actualizado2": ""
+   "actualizado": ""
   },
   {
    "id": "c-mxcj2vpb5cmk",
@@ -1376,12 +1041,7 @@
    "comprado": false,
    "responsables": "",
    "comprado_por": "",
-   "actualizado": "",
-   "tanda1": "",
-   "tanda2": "",
-   "comprado2": false,
-   "comprado_por2": "",
-   "actualizado2": ""
+   "actualizado": ""
   },
   {
    "id": "c-mxcjvwy1zapt",
@@ -1392,12 +1052,7 @@
    "comprado": false,
    "responsables": "",
    "comprado_por": "",
-   "actualizado": "",
-   "tanda1": "",
-   "tanda2": "",
-   "comprado2": false,
-   "comprado_por2": "",
-   "actualizado2": ""
+   "actualizado": ""
   },
   {
    "id": "c-mxcjwzgek2oz",
@@ -1408,12 +1063,7 @@
    "comprado": false,
    "responsables": "",
    "comprado_por": "",
-   "actualizado": "",
-   "tanda1": "",
-   "tanda2": "",
-   "comprado2": false,
-   "comprado_por2": "",
-   "actualizado2": ""
+   "actualizado": ""
   },
   {
    "id": "c-mxck3jvg11pn",
@@ -1424,12 +1074,7 @@
    "comprado": false,
    "responsables": "",
    "comprado_por": "",
-   "actualizado": "",
-   "tanda1": "",
-   "tanda2": "",
-   "comprado2": false,
-   "comprado_por2": "",
-   "actualizado2": ""
+   "actualizado": ""
   },
   {
    "id": "c-mxck4hp5i88h",
@@ -1440,12 +1085,7 @@
    "comprado": false,
    "responsables": "",
    "comprado_por": "",
-   "actualizado": "",
-   "tanda1": "",
-   "tanda2": "",
-   "comprado2": false,
-   "comprado_por2": "",
-   "actualizado2": ""
+   "actualizado": ""
   },
   {
    "id": "c-mxckkpowugly",
@@ -1456,12 +1096,7 @@
    "comprado": false,
    "responsables": "",
    "comprado_por": "",
-   "actualizado": "",
-   "tanda1": "",
-   "tanda2": "",
-   "comprado2": false,
-   "comprado_por2": "",
-   "actualizado2": ""
+   "actualizado": ""
   },
   {
    "id": "c-mxckmp3z3kys",
@@ -1472,12 +1107,7 @@
    "comprado": false,
    "responsables": "",
    "comprado_por": "",
-   "actualizado": "",
-   "tanda1": "",
-   "tanda2": "",
-   "comprado2": false,
-   "comprado_por2": "",
-   "actualizado2": ""
+   "actualizado": ""
   },
   {
    "id": "c-mxckmymj9331",
@@ -1488,12 +1118,7 @@
    "comprado": false,
    "responsables": "",
    "comprado_por": "",
-   "actualizado": "",
-   "tanda1": "",
-   "tanda2": "",
-   "comprado2": false,
-   "comprado_por2": "",
-   "actualizado2": ""
+   "actualizado": ""
   },
   {
    "id": "c-mxckoewmv44x",
@@ -1504,12 +1129,7 @@
    "comprado": false,
    "responsables": "",
    "comprado_por": "",
-   "actualizado": "",
-   "tanda1": "",
-   "tanda2": "",
-   "comprado2": false,
-   "comprado_por2": "",
-   "actualizado2": ""
+   "actualizado": ""
   },
   {
    "id": "c-mxckpaytdj5a",
@@ -1520,12 +1140,7 @@
    "comprado": false,
    "responsables": "",
    "comprado_por": "",
-   "actualizado": "",
-   "tanda1": "",
-   "tanda2": "",
-   "comprado2": false,
-   "comprado_por2": "",
-   "actualizado2": ""
+   "actualizado": ""
   },
   {
    "id": "c-mxckpvu6046b",
@@ -1536,12 +1151,7 @@
    "comprado": true,
    "responsables": "Olga Sin",
    "comprado_por": "",
-   "actualizado": "2026-12-23T16:43:08.177Z",
-   "tanda1": "",
-   "tanda2": "",
-   "comprado2": false,
-   "comprado_por2": "",
-   "actualizado2": ""
+   "actualizado": "2026-12-23T16:43:08.177Z"
   },
   {
    "id": "c-mxckqpfsd5n0",
@@ -1552,12 +1162,7 @@
    "comprado": false,
    "responsables": "",
    "comprado_por": "",
-   "actualizado": "",
-   "tanda1": "",
-   "tanda2": "",
-   "comprado2": false,
-   "comprado_por2": "",
-   "actualizado2": ""
+   "actualizado": ""
   },
   {
    "id": "c-mxckqyta8tg0",
@@ -1568,12 +1173,7 @@
    "comprado": false,
    "responsables": "",
    "comprado_por": "",
-   "actualizado": "",
-   "tanda1": "",
-   "tanda2": "",
-   "comprado2": false,
-   "comprado_por2": "",
-   "actualizado2": ""
+   "actualizado": ""
   },
   {
    "id": "c-mxckrkin55xa",
@@ -1584,12 +1184,7 @@
    "comprado": false,
    "responsables": "",
    "comprado_por": "",
-   "actualizado": "",
-   "tanda1": "",
-   "tanda2": "",
-   "comprado2": false,
-   "comprado_por2": "",
-   "actualizado2": ""
+   "actualizado": ""
   },
   {
    "id": "c-mxcks12ourv0",
@@ -1600,12 +1195,7 @@
    "comprado": false,
    "responsables": "",
    "comprado_por": "",
-   "actualizado": "",
-   "tanda1": "",
-   "tanda2": "",
-   "comprado2": false,
-   "comprado_por2": "",
-   "actualizado2": ""
+   "actualizado": ""
   },
   {
    "id": "c-mxckuplq6i8d",
@@ -1616,12 +1206,7 @@
    "comprado": false,
    "responsables": "",
    "comprado_por": "",
-   "actualizado": "",
-   "tanda1": "",
-   "tanda2": "",
-   "comprado2": false,
-   "comprado_por2": "",
-   "actualizado2": ""
+   "actualizado": ""
   },
   {
    "id": "c-mxckyod3o1qe",
@@ -1632,12 +1217,7 @@
    "comprado": false,
    "responsables": "",
    "comprado_por": "",
-   "actualizado": "",
-   "tanda1": "",
-   "tanda2": "",
-   "comprado2": false,
-   "comprado_por2": "",
-   "actualizado2": ""
+   "actualizado": ""
   },
   {
    "id": "c-mxcl2dmxhm1c",
@@ -1648,12 +1228,7 @@
    "comprado": true,
    "responsables": "",
    "comprado_por": "",
-   "actualizado": "2026-12-23T16:24:06.712Z",
-   "tanda1": "",
-   "tanda2": "",
-   "comprado2": false,
-   "comprado_por2": "",
-   "actualizado2": ""
+   "actualizado": "2026-12-23T16:24:06.712Z"
   },
   {
    "id": "c-mxcl42vvwxxr",
@@ -1664,12 +1239,7 @@
    "comprado": false,
    "responsables": "",
    "comprado_por": "",
-   "actualizado": "",
-   "tanda1": "",
-   "tanda2": "",
-   "comprado2": false,
-   "comprado_por2": "",
-   "actualizado2": ""
+   "actualizado": ""
   },
   {
    "id": "c-mxcl8ayuh7uw",
@@ -1680,12 +1250,7 @@
    "comprado": false,
    "responsables": "",
    "comprado_por": "",
-   "actualizado": "",
-   "tanda1": "",
-   "tanda2": "",
-   "comprado2": false,
-   "comprado_por2": "",
-   "actualizado2": ""
+   "actualizado": ""
   },
   {
    "id": "c-mxclb77v7eaf",
@@ -1696,12 +1261,7 @@
    "comprado": false,
    "responsables": "",
    "comprado_por": "",
-   "actualizado": "",
-   "tanda1": "",
-   "tanda2": "",
-   "comprado2": false,
-   "comprado_por2": "",
-   "actualizado2": ""
+   "actualizado": ""
   },
   {
    "id": "c-mxclcqqgbhov",
@@ -1712,12 +1272,7 @@
    "comprado": false,
    "responsables": "",
    "comprado_por": "",
-   "actualizado": "",
-   "tanda1": "",
-   "tanda2": "",
-   "comprado2": false,
-   "comprado_por2": "",
-   "actualizado2": ""
+   "actualizado": ""
   },
   {
    "id": "c-mxcld3wlko2c",
@@ -1728,12 +1283,7 @@
    "comprado": false,
    "responsables": "",
    "comprado_por": "",
-   "actualizado": "",
-   "tanda1": "",
-   "tanda2": "",
-   "comprado2": false,
-   "comprado_por2": "",
-   "actualizado2": ""
+   "actualizado": ""
   },
   {
    "id": "c-mxclds5l8nmv",
@@ -1744,12 +1294,7 @@
    "comprado": false,
    "responsables": "",
    "comprado_por": "",
-   "actualizado": "",
-   "tanda1": "",
-   "tanda2": "",
-   "comprado2": false,
-   "comprado_por2": "",
-   "actualizado2": ""
+   "actualizado": ""
   },
   {
    "id": "c-mxclf39v03sl",
@@ -1760,12 +1305,7 @@
    "comprado": false,
    "responsables": "",
    "comprado_por": "",
-   "actualizado": "",
-   "tanda1": "",
-   "tanda2": "",
-   "comprado2": false,
-   "comprado_por2": "",
-   "actualizado2": ""
+   "actualizado": ""
   },
   {
    "id": "c-mxclj1id0q8m",
@@ -1776,12 +1316,7 @@
    "comprado": false,
    "responsables": "",
    "comprado_por": "",
-   "actualizado": "",
-   "tanda1": "",
-   "tanda2": "",
-   "comprado2": false,
-   "comprado_por2": "",
-   "actualizado2": ""
+   "actualizado": ""
   },
   {
    "id": "c-mxclmxgyieo1",
@@ -1792,12 +1327,7 @@
    "comprado": false,
    "responsables": "",
    "comprado_por": "",
-   "actualizado": "",
-   "tanda1": "",
-   "tanda2": "",
-   "comprado2": false,
-   "comprado_por2": "",
-   "actualizado2": ""
+   "actualizado": ""
   },
   {
    "id": "c-mxclx857is8u",
@@ -1808,12 +1338,7 @@
    "comprado": false,
    "responsables": "",
    "comprado_por": "",
-   "actualizado": "",
-   "tanda1": "",
-   "tanda2": "",
-   "comprado2": false,
-   "comprado_por2": "",
-   "actualizado2": ""
+   "actualizado": ""
   },
   {
    "id": "exito-costilla",
@@ -1824,12 +1349,7 @@
    "comprado": false,
    "responsables": "",
    "comprado_por": "",
-   "actualizado": "",
-   "tanda1": "",
-   "tanda2": "",
-   "comprado2": false,
-   "comprado_por2": "",
-   "actualizado2": ""
+   "actualizado": ""
   },
   {
    "id": "ara_d1-vegetales",
@@ -1840,28 +1360,18 @@
    "comprado": false,
    "responsables": "",
    "comprado_por": "",
-   "actualizado": "",
-   "tanda1": "",
-   "tanda2": "",
-   "comprado2": false,
-   "comprado_por2": "",
-   "actualizado2": ""
+   "actualizado": ""
   },
   {
    "id": "otro-hielo",
    "super": "ara_d1",
    "categoria": "Bebidas",
    "producto": "Hielo en bolsa (la finca no tiene máquina de hielo)",
-   "cantidad": "unos 40 kg en toda la estadía, en 3 o 4 compras (más para la noche del 31)",
+   "cantidad": "unos 40 kg en toda la estadía",
    "comprado": false,
    "responsables": "Nikolas Mitrosbaras, Virginia Vargas, Mariela Vargas, Carlos Vargas, Silvia Borda, Costantino Mitrosbaras",
    "comprado_por": "",
-   "actualizado": "",
-   "tanda1": "",
-   "tanda2": "",
-   "comprado2": false,
-   "comprado_por2": "",
-   "actualizado2": ""
+   "actualizado": ""
   }
  ],
  "Supermercados": [
@@ -2193,7 +1703,7 @@
    "id": "g29",
    "palabras": "arepa",
    "producto": "Arepas listas empacadas (solo calentar)",
-   "cantidad": "35 paquetes de 5 (unas 175 arepas): mitad el 27, mitad el 30",
+   "cantidad": "35 paquetes de 5 (unas 175 arepas)",
    "super": "exito",
    "categoria": "Panadería"
   },
@@ -2201,7 +1711,7 @@
    "id": "g30",
    "palabras": "queso",
    "producto": "Queso campesino / Queso Mozarella rayado / queso para arepas y snacks",
-   "cantidad": "9 kg (mitad el 27, mitad el 30)",
+   "cantidad": "9 kg",
    "super": "exito",
    "categoria": "Lácteos y huevos"
   },
@@ -2257,7 +1767,7 @@
    "id": "g37",
    "palabras": "salpicón, salpicon, fruta",
    "producto": "Fruta para desayuno y snacks (papaya, Kiwi, Manzanas, Mandarina, granadilla, piña, mango, sandía, banano)",
-   "cantidad": "40 kg surtida (mitad el 27, mitad el 30)",
+   "cantidad": "40 kg surtida",
    "super": "mercar",
    "categoria": "Frutas y verduras"
   },
@@ -2265,7 +1775,7 @@
    "id": "g38",
    "palabras": "jugo de naranja, naranja",
    "producto": "Naranjas para jugo (7 desayunos x 23)",
-   "cantidad": "30 kg (mitad el 27, mitad el 30)",
+   "cantidad": "30 kg",
    "super": "mercar",
    "categoria": "Frutas y verduras"
   },
@@ -2290,6 +1800,494 @@
   {
    "id": "general",
    "valor": "Carros confirmados: Vargas Sin, Mitrosbaras Valencia, Mitrosbaras Riquelme, Guerrero Vargas, Perdomo Vargas. \nAir fryer: sí hay una en la finca.\nRegalo robado para jugar en la finca.\nPersonal de servicio: de 8:00 a. m. a 5:00 p. m., con una hora de descanso para almorzar. El almuerzo del personal lo damos nosotros (los huéspedes).\nNeveras: hay dos de gran capacidad, un nevecón de dos puertas y una nevera grande de una puerta.\nAguacates se compra un día antes de cuando se vayan a usar.\nComprar chorizos santarrosanos (Niko y Lore)\nEl personal de servicio sí trabaja el 1 de enero.\nDe un plátano maduro grande, comen 4 personas.\nPara las carnes se calcula 200 gramos por persona.\nPapel higiénico: Terralago da la dotación inicial en todos los baños. Cuando se acabe, lo reponemos nosotros.\nHielo: hay recipientes para guardar hielo, pero no hay máquina de hielo.\nMaletas: se pueden dejar antes de las 3:00 p. m. sin problema.\nCena y snacks del 27 de diciembre se compran en Manizales (Niko y Lore).\nSábanas y toallas: la finca da ropa de cama, toallas de baño y una toalla de piscina por huésped."
+  },
+  {
+   "id": "tanda1:mercar-01",
+   "valor": "4 kg (unos 13: patacones del 27 y sancocho)"
+  },
+  {
+   "id": "tanda2:mercar-01",
+   "valor": "4 kg (unos 12: patacones del 31)"
+  },
+  {
+   "id": "tanda1:mercar-02",
+   "valor": "3 kg (unos 7, pintones: bandeja del 30)"
+  },
+  {
+   "id": "tanda2:mercar-02",
+   "valor": "2,5 kg (unos 7: parrillada del 2)"
+  },
+  {
+   "id": "tanda1:mercar-03",
+   "valor": "3,5 kg (sancocho del 28)"
+  },
+  {
+   "id": "tanda2:mercar-03",
+   "valor": "3,5 kg (ensalada de papa del 31)"
+  },
+  {
+   "id": "tanda2:mercar-04",
+   "valor": "4 kg (parrillada del 2)"
+  },
+  {
+   "id": "tanda1:mercar-05",
+   "valor": "4 kg (sancocho del 28)"
+  },
+  {
+   "id": "tanda1:mercar-06",
+   "valor": "8 (sancocho del 28)"
+  },
+  {
+   "id": "tanda2:mercar-06",
+   "valor": "14 (parrillada del 2)"
+  },
+  {
+   "id": "tanda1:mercar-07",
+   "valor": "700 g (huevos con maíz del 29)"
+  },
+  {
+   "id": "tanda2:mercar-07",
+   "valor": "1,8 kg (mazorcada del 2)"
+  },
+  {
+   "id": "tanda1:mercar-08",
+   "valor": "12 kg (3 desayunos)"
+  },
+  {
+   "id": "tanda2:mercar-08",
+   "valor": "18 kg (4 desayunos)"
+  },
+  {
+   "id": "tanda1:mercar-09",
+   "valor": "17 kg surtida (3 desayunos, fruta con queso del 28, fruta de la cena del 30)"
+  },
+  {
+   "id": "tanda2:mercar-09",
+   "valor": "23 kg surtida (4 desayunos, salpicón del 1, jugo del 31, mango y manzana de las ensaladas)"
+  },
+  {
+   "id": "tanda1:mercar-10",
+   "valor": "11 (3 maduros para el 28, el resto pintones para el 29 y el 30)"
+  },
+  {
+   "id": "tanda2:mercar-10",
+   "valor": "9 (2 maduros para el 31, el resto pintones para el 1 y el 2)"
+  },
+  {
+   "id": "tanda1:mercar-11",
+   "valor": "4 kg"
+  },
+  {
+   "id": "tanda2:mercar-11",
+   "valor": "4 kg"
+  },
+  {
+   "id": "tanda1:mercar-12",
+   "valor": "2 kg de cabezona y 1 kg de larga"
+  },
+  {
+   "id": "tanda2:mercar-12",
+   "valor": "2 kg de cabezona y 1 kg de larga"
+  },
+  {
+   "id": "tanda1:mercar-13",
+   "valor": "4,5 kg (verduras al vapor del 27, ensalada de la bandeja, sopa del 30)"
+  },
+  {
+   "id": "tanda2:mercar-13",
+   "valor": "1,5 kg (arroz con pollo del 1)"
+  },
+  {
+   "id": "tanda1:mercar-14",
+   "valor": "500 g + 2 atados (hamburguesas, hierbas para sancocho y tacos)"
+  },
+  {
+   "id": "tanda2:mercar-14",
+   "valor": "4,5 kg + 2 atados (ensaladas del 31 y del 1)"
+  },
+  {
+   "id": "tanda1:mercar-15",
+   "valor": "2 kg"
+  },
+  {
+   "id": "tanda2:mercar-15",
+   "valor": "2 kg"
+  },
+  {
+   "id": "tanda2:mercar-16",
+   "valor": "2,5 kg (≈ 240 uvas, 12 por persona)"
+  },
+  {
+   "id": "tanda1:mercar-17",
+   "valor": "400 g (unas 8 cabezas)"
+  },
+  {
+   "id": "tanda1:c-mxcgzklekh5w",
+   "valor": "2 tarros"
+  },
+  {
+   "id": "tanda1:c-mxch1uwyof9r",
+   "valor": "1,5 kg (cena del 27)"
+  },
+  {
+   "id": "tanda1:c-mxch48lzqe5d",
+   "valor": "1 kg (cena del 27)"
+  },
+  {
+   "id": "tanda1:c-mxcjvwy1zapt",
+   "valor": "2 atados (sancocho y sopa)"
+  },
+  {
+   "id": "tanda1:c-mxcjwzgek2oz",
+   "valor": "4 (ensalada de la bandeja y sopa)"
+  },
+  {
+   "id": "tanda2:c-mxcjwzgek2oz",
+   "valor": "2 (arroz con pollo)"
+  },
+  {
+   "id": "tanda1:c-mxck3jvg11pn",
+   "valor": "1 raíz"
+  },
+  {
+   "id": "tanda1:c-mxclds5l8nmv",
+   "valor": "2 bandejas"
+  },
+  {
+   "id": "tanda1:exito-01",
+   "valor": "6 cubetas de 30 (lo que sobre pasa a la segunda mitad)"
+  },
+  {
+   "id": "tanda2:exito-01",
+   "valor": "5 cubetas de 30"
+  },
+  {
+   "id": "tanda1:exito-02",
+   "valor": "4,5 kg"
+  },
+  {
+   "id": "tanda2:exito-02",
+   "valor": "4,5 kg"
+  },
+  {
+   "id": "tanda1:exito-03",
+   "valor": "9 litros"
+  },
+  {
+   "id": "tanda2:exito-03",
+   "valor": "11 litros (incluye la natilla del 31)"
+  },
+  {
+   "id": "tanda1:exito-04",
+   "valor": "500 g"
+  },
+  {
+   "id": "tanda2:exito-04",
+   "valor": "500 g"
+  },
+  {
+   "id": "tanda1:exito-09",
+   "valor": "3 paquetes"
+  },
+  {
+   "id": "tanda2:exito-09",
+   "valor": "5 paquetes"
+  },
+  {
+   "id": "tanda1:exito-21",
+   "valor": "16 paquetes de 5 (unas 80 arepas)"
+  },
+  {
+   "id": "tanda2:exito-21",
+   "valor": "19 paquetes de 5 (unas 95 arepas)"
+  },
+  {
+   "id": "tanda2:exito-23",
+   "valor": "4 paquetes (25 panes)"
+  },
+  {
+   "id": "tanda2:exito-27",
+   "valor": "1 kg (desayuno del 2)"
+  },
+  {
+   "id": "tanda1:exito-28",
+   "valor": "5 paquetes de 12 (tacos del 29)"
+  },
+  {
+   "id": "tanda1:exito-29",
+   "valor": "2 frascos de 400 g (tacos del 29)"
+  },
+  {
+   "id": "tanda1:c-mxcl42vvwxxr",
+   "valor": "24 unidades (hamburguesas del 28)"
+  },
+  {
+   "id": "tanda2:exito-22",
+   "valor": "25 unidades (perros del 1)"
+  },
+  {
+   "id": "tanda1:exito-30",
+   "valor": "10 kg (sancocho del 28 y sopa del 30)"
+  },
+  {
+   "id": "tanda1:exito-31",
+   "valor": "3,5 kg (cena del 27)"
+  },
+  {
+   "id": "tanda1:exito-32",
+   "valor": "3,5 kg (bandeja del 30)"
+  },
+  {
+   "id": "tanda1:exito-33",
+   "valor": "4 kg (bandeja del 30)"
+  },
+  {
+   "id": "tanda2:exito-34",
+   "valor": "5,5 kg (unos 26 filetes de 200 g)"
+  },
+  {
+   "id": "tanda2:exito-35",
+   "valor": "6 kg (parrillada y mazorcada del 2)"
+  },
+  {
+   "id": "tanda1:exito-36",
+   "valor": "26 unidades (bandeja del 30)"
+  },
+  {
+   "id": "tanda2:exito-36",
+   "valor": "22 unidades (parrillada del 2)"
+  },
+  {
+   "id": "tanda2:exito-37",
+   "valor": "1,5 kg (parrillada del 2)"
+  },
+  {
+   "id": "tanda1:exito-costilla",
+   "valor": "2 kg (sancocho del 28)"
+  },
+  {
+   "id": "tanda1:c-mxckyod3o1qe",
+   "valor": "3,5 kg (tacos del 29)"
+  },
+  {
+   "id": "tanda2:c-mxckyod3o1qe",
+   "valor": "3,5 kg (arroz con pollo del 1)"
+  },
+  {
+   "id": "tanda1:c-mxcl2dmxhm1c",
+   "valor": "24 unidades (hamburguesas del 28)"
+  },
+  {
+   "id": "tanda2:c-mxclb77v7eaf",
+   "valor": "4,5 kg (cena del 31)"
+  },
+  {
+   "id": "tanda1:c-mxcdag10sdoe",
+   "valor": "2 paquetes"
+  },
+  {
+   "id": "tanda1:ara_d1-01",
+   "valor": "unas 45 empanadas (snack del 27): contar unidades por paquete"
+  },
+  {
+   "id": "tanda2:ara_d1-01",
+   "valor": "unas 66 mini (snack del 31): contar unidades por paquete"
+  },
+  {
+   "id": "tanda1:ara_d1-02",
+   "valor": "unos 66 deditos (29) y unos 52 pandebonos o pandeyucas (30): contar unidades por paquete"
+  },
+  {
+   "id": "tanda1:c-mxcl8ayuh7uw",
+   "valor": "3 kg (hamburguesas del 28)"
+  },
+  {
+   "id": "tanda2:c-mxckoewmv44x",
+   "valor": "40 unidades (cena del 31)"
+  },
+  {
+   "id": "tanda1:otro-hielo",
+   "valor": "unos 18 kg, en 2 compras (27 y 29)"
+  },
+  {
+   "id": "tanda2:otro-hielo",
+   "valor": "unos 22 kg, en 2 compras (30 y 31, más para la noche del 31)"
+  },
+  {
+   "id": "tanda1:exito-05",
+   "valor": "13 kg"
+  },
+  {
+   "id": "tanda1:exito-06",
+   "valor": "3,5 kg"
+  },
+  {
+   "id": "tanda1:exito-10",
+   "valor": "4 paquetes de 500 g"
+  },
+  {
+   "id": "tanda1:exito-11",
+   "valor": "2 cajas"
+  },
+  {
+   "id": "tanda1:exito-12",
+   "valor": "2 paquetes"
+  },
+  {
+   "id": "tanda1:exito-13",
+   "valor": "1,5 kg"
+  },
+  {
+   "id": "tanda1:exito-14",
+   "valor": "6 litros"
+  },
+  {
+   "id": "tanda1:exito-15",
+   "valor": "1 paquete de cada uno"
+  },
+  {
+   "id": "tanda1:exito-16",
+   "valor": "3 cajas de mezcla para natilla"
+  },
+  {
+   "id": "tanda1:exito-17",
+   "valor": "4 botellas"
+  },
+  {
+   "id": "tanda1:exito-18",
+   "valor": "4 botellones de 20 L"
+  },
+  {
+   "id": "tanda1:exito-19",
+   "valor": "12 botellas de 1,5 L surtidas"
+  },
+  {
+   "id": "tanda1:exito-20",
+   "valor": "12 botellas de 1,5 L"
+  },
+  {
+   "id": "tanda1:exito-24",
+   "valor": "1,5 kg (hamburguesas, perros y mazorcada)"
+  },
+  {
+   "id": "tanda1:exito-25",
+   "valor": "1 frasco de 200 g"
+  },
+  {
+   "id": "tanda1:exito-26",
+   "valor": "1,5 kg (hamburguesas, perros, mazorcada y ensalada de papa)"
+  },
+  {
+   "id": "tanda1:exito-sin-alcohol",
+   "valor": "1 botella"
+  },
+  {
+   "id": "tanda1:ara_d1-03",
+   "valor": "4 paquetes grandes"
+  },
+  {
+   "id": "tanda1:ara_d1-04",
+   "valor": "2 paquetes grandes"
+  },
+  {
+   "id": "tanda1:ara_d1-05",
+   "valor": "2 cajas"
+  },
+  {
+   "id": "tanda1:ara_d1-06",
+   "valor": "6 paquetes"
+  },
+  {
+   "id": "tanda1:ara_d1-07",
+   "valor": "2 paquetes de cada uno"
+  },
+  {
+   "id": "tanda1:ara_d1-08",
+   "valor": "2 unidades de cada uno"
+  },
+  {
+   "id": "tanda1:ara_d1-09",
+   "valor": "1 paquete de cada uno"
+  },
+  {
+   "id": "tanda1:ara_d1-vegetales",
+   "valor": "1 frasco grande"
+  },
+  {
+   "id": "tanda1:c-mxcdevmmmga8",
+   "valor": "2 cajas"
+  },
+  {
+   "id": "tanda1:c-mxcj2vpb5cmk",
+   "valor": "1 tarro"
+  },
+  {
+   "id": "tanda1:c-mxck4hp5i88h",
+   "valor": "3 latas"
+  },
+  {
+   "id": "tanda1:c-mxckkpowugly",
+   "valor": "1 tarro"
+  },
+  {
+   "id": "tanda1:c-mxckmp3z3kys",
+   "valor": "1 botella"
+  },
+  {
+   "id": "tanda1:c-mxckmymj9331",
+   "valor": "1 tarro"
+  },
+  {
+   "id": "tanda1:c-mxckpaytdj5a",
+   "valor": "1 frasco"
+  },
+  {
+   "id": "tanda1:c-mxckpvu6046b",
+   "valor": "2 tarros"
+  },
+  {
+   "id": "tanda1:c-mxckqpfsd5n0",
+   "valor": "2 tarros"
+  },
+  {
+   "id": "tanda1:c-mxckqyta8tg0",
+   "valor": "50 unidades"
+  },
+  {
+   "id": "tanda1:c-mxckrkin55xa",
+   "valor": "1 bolsita"
+  },
+  {
+   "id": "tanda1:c-mxcks12ourv0",
+   "valor": "4 litros"
+  },
+  {
+   "id": "tanda1:c-mxckuplq6i8d",
+   "valor": "30 rollos (además de la dotación inicial de la finca)"
+  },
+  {
+   "id": "tanda1:c-mxclcqqgbhov",
+   "valor": "2 tarros"
+  },
+  {
+   "id": "tanda1:c-mxcld3wlko2c",
+   "valor": "2 tarros"
+  },
+  {
+   "id": "tanda1:c-mxclf39v03sl",
+   "valor": "1 torta grande"
+  },
+  {
+   "id": "tanda1:c-mxclj1id0q8m",
+   "valor": "1 bolsa"
+  },
+  {
+   "id": "tanda1:c-mxclmxgyieo1",
+   "valor": "1 six pack"
+  },
+  {
+   "id": "tanda1:c-mxclx857is8u",
+   "valor": "1 caja"
   }
  ]
 }
