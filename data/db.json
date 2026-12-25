@@ -1144,7 +1144,7 @@
   },
   {
    "id": "c-mxckpvu6046b",
-   "super": "exito",
+   "super": "otro",
    "categoria": "Despensa",
    "producto": "Pepinillos",
    "cantidad": "2 tarros",
@@ -2288,6 +2288,10 @@
   {
    "id": "tanda1:c-mxclx857is8u",
    "valor": "1 caja"
+  },
+  {
+   "id": "tanda2:c-mxckpvu6046b",
+   "valor": ""
   }
  ]
 }
