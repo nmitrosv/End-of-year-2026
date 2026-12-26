@@ -565,10 +565,10 @@
    "categoria": "Bebidas",
    "producto": "Café molido del Quindío",
    "cantidad": "4 paquetes de 500 g",
-   "comprado": false,
+   "comprado": true,
    "responsables": "",
    "comprado_por": "",
-   "actualizado": ""
+   "actualizado": "2026-12-26T04:09:40.220Z"
   },
   {
    "id": "exito-11",
