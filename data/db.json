@@ -851,10 +851,10 @@
    "categoria": "Carnes y pollo",
    "producto": "Chorizos para la parrillada y bandeja paisa (Ver si se compra en Santa Rosa)",
    "cantidad": "48 unidades (26 bandeja y 22 parrillada)",
-   "comprado": false,
+   "comprado": true,
    "responsables": "",
-   "comprado_por": "",
-   "actualizado": ""
+   "comprado_por": "Nikolas Mitrosbaras",
+   "actualizado": "2026-12-27T18:55:04.414Z"
   },
   {
    "id": "exito-37",
