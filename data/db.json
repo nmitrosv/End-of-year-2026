@@ -301,10 +301,10 @@
    "categoria": "Frutas y verduras",
    "producto": "Plátano verde (para patacones)",
    "cantidad": "8 kg (unos 25 plátanos)",
-   "comprado": false,
+   "comprado": true,
    "responsables": "",
-   "comprado_por": "",
-   "actualizado": ""
+   "comprado_por": "Nikolas Mitrosbaras",
+   "actualizado": "2026-12-26T21:59:41.448Z"
   },
   {
    "id": "mercar-02",
@@ -345,10 +345,10 @@
    "categoria": "Frutas y verduras",
    "producto": "Yuca (sancocho y sudado)",
    "cantidad": "4 kg",
-   "comprado": false,
+   "comprado": true,
    "responsables": "",
-   "comprado_por": "",
-   "actualizado": ""
+   "comprado_por": "Nikolas Mitrosbaras",
+   "actualizado": "2026-12-26T21:58:25.382Z"
   },
   {
    "id": "mercar-06",
@@ -565,10 +565,10 @@
    "categoria": "Bebidas",
    "producto": "Café molido del Quindío",
    "cantidad": "4 paquetes de 500 g",
-   "comprado": true,
+   "comprado": false,
    "responsables": "",
    "comprado_por": "",
-   "actualizado": "2026-12-26T04:09:40.220Z"
+   "actualizado": ""
   },
   {
    "id": "exito-11",
@@ -796,10 +796,10 @@
    "categoria": "Carnes y pollo",
    "producto": "Filete de Pechuga de pollo (plancha)",
    "cantidad": "3,5 kg",
-   "comprado": false,
+   "comprado": true,
    "responsables": "",
-   "comprado_por": "",
-   "actualizado": ""
+   "comprado_por": "Nikolas Mitrosbaras",
+   "actualizado": "2026-12-26T21:49:47.426Z"
   },
   {
    "id": "exito-32",
@@ -873,10 +873,10 @@
    "categoria": "Snacks y tardes",
    "producto": "Empanadas listas congeladas (descongelar y freír u hornear)",
    "cantidad": "unas 45 empanadas (27) y unas 66 mini (31): contar unidades por paquete",
-   "comprado": false,
+   "comprado": true,
    "responsables": "",
-   "comprado_por": "",
-   "actualizado": ""
+   "comprado_por": "Nikolas Mitrosbaras",
+   "actualizado": "2026-12-26T21:51:13.101Z"
   },
   {
    "id": "ara_d1-02",
@@ -2139,7 +2139,7 @@
   },
   {
    "id": "tanda1:exito-14",
-   "valor": "6 litros"
+   "valor": "2,6 litros ya y 3.4 litros"
   },
   {
    "id": "tanda1:exito-15",
@@ -2291,6 +2291,10 @@
   },
   {
    "id": "tanda2:c-mxckpvu6046b",
+   "valor": ""
+  },
+  {
+   "id": "tanda2:exito-14",
    "valor": ""
   }
  ]
