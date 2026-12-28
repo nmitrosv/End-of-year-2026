@@ -312,10 +312,10 @@
    "categoria": "Frutas y verduras",
    "producto": "Plátano maduro (tajadas y bandeja paisa)",
    "cantidad": "5,5 kg (unos 14 plátanos grandes)",
-   "comprado": false,
-   "responsables": "",
-   "comprado_por": "",
-   "actualizado": ""
+   "comprado": true,
+   "responsables": "Silvia Borda",
+   "comprado_por": "Olga Sin",
+   "actualizado": "2026-12-27T22:07:18.279Z"
   },
   {
    "id": "mercar-03",
@@ -323,10 +323,10 @@
    "categoria": "Frutas y verduras",
    "producto": "Papa pastusa (sopas, sudados, ensalada de papa)",
    "cantidad": "7 kg",
-   "comprado": false,
+   "comprado": true,
    "responsables": "",
-   "comprado_por": "",
-   "actualizado": ""
+   "comprado_por": "Olga Sin",
+   "actualizado": "2026-12-27T22:11:23.568Z"
   },
   {
    "id": "mercar-04",
@@ -356,10 +356,10 @@
    "categoria": "Frutas y verduras",
    "producto": "Mazorca tierna (sancocho y asado)",
    "cantidad": "22 unidades",
-   "comprado": false,
-   "responsables": "",
-   "comprado_por": "",
-   "actualizado": ""
+   "comprado": true,
+   "responsables": "Silvia Borda",
+   "comprado_por": "Olga Sin",
+   "actualizado": "2026-12-27T22:13:45.759Z"
   },
   {
    "id": "mercar-07",
@@ -389,10 +389,10 @@
    "categoria": "Frutas y verduras",
    "producto": "Fruta para desayuno y snacks (papaya, Kiwi, Manzanas, Mandarina, granadilla, piña, mango, sandía, banano)",
    "cantidad": "40 kg surtida",
-   "comprado": false,
+   "comprado": true,
    "responsables": "",
-   "comprado_por": "",
-   "actualizado": ""
+   "comprado_por": "Olga Sin",
+   "actualizado": "2026-12-27T22:40:10.742Z"
   },
   {
    "id": "mercar-10",
@@ -400,10 +400,10 @@
    "categoria": "Frutas y verduras",
    "producto": "Aguacates",
    "cantidad": "20 papelillo",
-   "comprado": false,
+   "comprado": true,
    "responsables": "",
-   "comprado_por": "",
-   "actualizado": ""
+   "comprado_por": "Costantino Mitrosbaras",
+   "actualizado": "2026-12-27T20:34:54.796Z"
   },
   {
    "id": "mercar-11",
@@ -411,10 +411,10 @@
    "categoria": "Frutas y verduras",
    "producto": "Tomate chonto (hogao, pericos, ensaladas)",
    "cantidad": "8 kg",
-   "comprado": false,
+   "comprado": true,
    "responsables": "",
-   "comprado_por": "",
-   "actualizado": ""
+   "comprado_por": "Olga Sin",
+   "actualizado": "2026-12-27T22:21:02.129Z"
   },
   {
    "id": "mercar-12",
@@ -422,10 +422,10 @@
    "categoria": "Frutas y verduras",
    "producto": "Cebolla larga y cebolla cabezona",
    "cantidad": "4 kg de cabezona y 2 kg de larga",
-   "comprado": false,
+   "comprado": true,
    "responsables": "",
-   "comprado_por": "",
-   "actualizado": ""
+   "comprado_por": "Olga Sin",
+   "actualizado": "2026-12-27T22:21:00.894Z"
   },
   {
    "id": "mercar-13",
@@ -433,10 +433,10 @@
    "categoria": "Frutas y verduras",
    "producto": "Zanahoria, habichuela, arveja y verduras para sopas",
    "cantidad": "6 kg surtidas",
-   "comprado": false,
+   "comprado": true,
    "responsables": "",
-   "comprado_por": "",
-   "actualizado": ""
+   "comprado_por": "Olga Sin",
+   "actualizado": "2026-12-27T22:24:37.773Z"
   },
   {
    "id": "mercar-14",
@@ -444,10 +444,10 @@
    "categoria": "Frutas y verduras",
    "producto": "Lechuga, rúgula, pepino y hierbas (cilantro, perejil, romero, tomillo)",
    "cantidad": "5 kg + 4 atados",
-   "comprado": false,
+   "comprado": true,
    "responsables": "",
-   "comprado_por": "",
-   "actualizado": ""
+   "comprado_por": "Olga Sin",
+   "actualizado": "2026-12-27T22:26:47.828Z"
   },
   {
    "id": "mercar-15",
@@ -455,10 +455,10 @@
    "categoria": "Frutas y verduras",
    "producto": "Limones",
    "cantidad": "4 kg",
-   "comprado": false,
+   "comprado": true,
    "responsables": "",
-   "comprado_por": "",
-   "actualizado": ""
+   "comprado_por": "Olga Sin",
+   "actualizado": "2026-12-27T22:29:25.347Z"
   },
   {
    "id": "mercar-16",
@@ -477,10 +477,10 @@
    "categoria": "Frutas y verduras",
    "producto": "Ajo",
    "cantidad": "400 g (unas 8 cabezas)",
-   "comprado": false,
+   "comprado": true,
    "responsables": "",
-   "comprado_por": "",
-   "actualizado": ""
+   "comprado_por": "Olga Sin",
+   "actualizado": "2026-12-27T22:40:05.506Z"
   },
   {
    "id": "exito-01",
@@ -488,10 +488,10 @@
    "categoria": "Lácteos y huevos",
    "producto": "Huevos (7 desayunos x 23 pers. x 2 + extras de bandeja y calentado)",
    "cantidad": "11 cubetas de 30",
-   "comprado": false,
+   "comprado": true,
    "responsables": "",
    "comprado_por": "",
-   "actualizado": ""
+   "actualizado": "2026-12-27T21:56:22.478Z"
   },
   {
    "id": "exito-02",
@@ -499,10 +499,10 @@
    "categoria": "Lácteos y huevos",
    "producto": "Queso campesino / Queso Mozarella rayado / queso para arepas y snacks",
    "cantidad": "9 kg",
-   "comprado": false,
+   "comprado": true,
    "responsables": "",
    "comprado_por": "",
-   "actualizado": ""
+   "actualizado": "2026-12-27T21:25:52.752Z"
   },
   {
    "id": "exito-03",
@@ -510,10 +510,10 @@
    "categoria": "Lácteos y huevos",
    "producto": "Leche deslactosada (natilla, chocolate, café)",
    "cantidad": "20 litros",
-   "comprado": false,
+   "comprado": true,
    "responsables": "",
    "comprado_por": "",
-   "actualizado": ""
+   "actualizado": "2026-12-27T21:41:31.247Z"
   },
   {
    "id": "exito-04",
@@ -521,10 +521,10 @@
    "categoria": "Lácteos y huevos",
    "producto": "Mantequilla",
    "cantidad": "1 kg",
-   "comprado": false,
+   "comprado": true,
    "responsables": "",
    "comprado_por": "",
-   "actualizado": ""
+   "actualizado": "2026-12-27T21:31:04.897Z"
   },
   {
    "id": "exito-05",
@@ -532,10 +532,10 @@
    "categoria": "Granos y despensa",
    "producto": "Arroz blanco",
    "cantidad": "13 kg",
-   "comprado": false,
+   "comprado": true,
    "responsables": "",
    "comprado_por": "",
-   "actualizado": ""
+   "actualizado": "2026-12-27T21:05:01.053Z"
   },
   {
    "id": "exito-06",
@@ -554,10 +554,10 @@
    "categoria": "Panadería",
    "producto": "Pan tajado y pan para desayunos",
    "cantidad": "8 paquetes",
-   "comprado": false,
+   "comprado": true,
    "responsables": "",
    "comprado_por": "",
-   "actualizado": ""
+   "actualizado": "2026-12-27T21:36:16.642Z"
   },
   {
    "id": "exito-10",
@@ -565,10 +565,10 @@
    "categoria": "Bebidas",
    "producto": "Café molido del Quindío",
    "cantidad": "4 paquetes de 500 g",
-   "comprado": false,
+   "comprado": true,
    "responsables": "",
-   "comprado_por": "",
-   "actualizado": ""
+   "comprado_por": "Nikolas Mitrosbaras",
+   "actualizado": "2026-12-27T21:38:35.673Z"
   },
   {
    "id": "exito-11",
@@ -576,10 +576,10 @@
    "categoria": "Bebidas",
    "producto": "Té (bolsitas, sabores surtidos)",
    "cantidad": "2 cajas",
-   "comprado": false,
+   "comprado": true,
    "responsables": "",
    "comprado_por": "",
-   "actualizado": ""
+   "actualizado": "2026-12-27T21:56:28.086Z"
   },
   {
    "id": "exito-12",
@@ -587,10 +587,10 @@
    "categoria": "Bebidas",
    "producto": "Chocolate de mesa",
    "cantidad": "2 paquetes",
-   "comprado": false,
+   "comprado": true,
    "responsables": "",
-   "comprado_por": "",
-   "actualizado": ""
+   "comprado_por": "Nikolas Mitrosbaras",
+   "actualizado": "2026-12-27T21:41:38.799Z"
   },
   {
    "id": "exito-13",
@@ -598,10 +598,10 @@
    "categoria": "Granos y despensa",
    "producto": "Panela",
    "cantidad": "1,5 kg",
-   "comprado": false,
+   "comprado": true,
    "responsables": "",
    "comprado_por": "",
-   "actualizado": ""
+   "actualizado": "2026-12-27T21:37:34.356Z"
   },
   {
    "id": "exito-14",
@@ -609,10 +609,10 @@
    "categoria": "Granos y despensa",
    "producto": "Aceite vegetal para cocinar y freír",
    "cantidad": "6 litros",
-   "comprado": false,
+   "comprado": true,
    "responsables": "",
    "comprado_por": "",
-   "actualizado": ""
+   "actualizado": "2026-12-27T21:09:43.864Z"
   },
   {
    "id": "exito-15",
@@ -620,10 +620,10 @@
    "categoria": "Granos y despensa",
    "producto": "Sal, azúcar, comino, color y aliños",
    "cantidad": "1 paquete de cada uno",
-   "comprado": false,
+   "comprado": true,
    "responsables": "",
    "comprado_por": "",
-   "actualizado": ""
+   "actualizado": "2026-12-27T21:13:13.095Z"
   },
   {
    "id": "exito-16",
@@ -631,10 +631,10 @@
    "categoria": "Granos y despensa",
    "producto": "Mezcla lista para natilla",
    "cantidad": "3 cajas de mezcla para natilla",
-   "comprado": false,
+   "comprado": true,
    "responsables": "",
-   "comprado_por": "",
-   "actualizado": ""
+   "comprado_por": "Nikolas Mitrosbaras",
+   "actualizado": "2026-12-27T23:07:54.983Z"
   },
   {
    "id": "exito-17",
@@ -642,10 +642,10 @@
    "categoria": "Bebidas",
    "producto": "Vino espumoso o sidra para el brindis del 31",
    "cantidad": "4 botellas",
-   "comprado": false,
+   "comprado": true,
    "responsables": "",
    "comprado_por": "",
-   "actualizado": ""
+   "actualizado": "2026-12-27T22:21:07.147Z"
   },
   {
    "id": "exito-18",
@@ -653,10 +653,10 @@
    "categoria": "Bebidas",
    "producto": "Agua embotellada (botellones)",
    "cantidad": "4 botellones de 20 L",
-   "comprado": false,
+   "comprado": true,
    "responsables": "",
-   "comprado_por": "",
-   "actualizado": ""
+   "comprado_por": "Carlos Vargas",
+   "actualizado": "2026-12-27T22:52:48.494Z"
   },
   {
    "id": "exito-19",
@@ -686,10 +686,10 @@
    "categoria": "Panadería",
    "producto": "Arepas listas empacadas (solo calentar)",
    "cantidad": "35 paquetes de 5 (unas 175 arepas)",
-   "comprado": false,
+   "comprado": true,
    "responsables": "",
    "comprado_por": "",
-   "actualizado": ""
+   "actualizado": "2026-12-27T21:17:58.147Z"
   },
   {
    "id": "exito-22",
@@ -719,10 +719,10 @@
    "categoria": "Despensa",
    "producto": "Salsa de tomate (perros calientes del 1 de enero)",
    "cantidad": "1,5 kg (hamburguesas, perros y mazorcada)",
-   "comprado": false,
+   "comprado": true,
    "responsables": "",
-   "comprado_por": "",
-   "actualizado": ""
+   "comprado_por": "Carlos Vargas",
+   "actualizado": "2026-12-27T21:26:41.136Z"
   },
   {
    "id": "exito-25",
@@ -730,10 +730,10 @@
    "categoria": "Despensa",
    "producto": "Mostaza (perros calientes del 1 de enero)",
    "cantidad": "1 frasco de 200 g",
-   "comprado": false,
+   "comprado": true,
    "responsables": "",
-   "comprado_por": "",
-   "actualizado": ""
+   "comprado_por": "Carlos Vargas",
+   "actualizado": "2026-12-27T21:26:42.055Z"
   },
   {
    "id": "exito-26",
@@ -741,10 +741,10 @@
    "categoria": "Despensa",
    "producto": "Mayonesa (perros calientes del 1 de enero)",
    "cantidad": "1,5 kg (hamburguesas, perros, mazorcada y ensalada de papa)",
-   "comprado": false,
+   "comprado": true,
    "responsables": "",
-   "comprado_por": "",
-   "actualizado": ""
+   "comprado_por": "Carlos Vargas",
+   "actualizado": "2026-12-27T21:26:49.719Z"
   },
   {
    "id": "exito-27",
@@ -763,10 +763,10 @@
    "categoria": "Panadería",
    "producto": "Tortillas de maíz y de harina para tacos (cena del 29 de diciembre)",
    "cantidad": "5 paquetes de 12 unidades",
-   "comprado": false,
+   "comprado": true,
    "responsables": "",
    "comprado_por": "",
-   "actualizado": ""
+   "actualizado": "2026-12-27T21:45:52.824Z"
   },
   {
    "id": "exito-29",
@@ -774,10 +774,10 @@
    "categoria": "Lácteos y huevos",
    "producto": "Crema agria / sour cream (tacos del 29 de diciembre)",
    "cantidad": "2 frascos de 400 g",
-   "comprado": false,
+   "comprado": true,
    "responsables": "",
    "comprado_por": "",
-   "actualizado": ""
+   "actualizado": "2026-12-27T21:37:18.115Z"
   },
   {
    "id": "exito-30",
@@ -785,10 +785,10 @@
    "categoria": "Carnes y pollo",
    "producto": "Pollo pierna pernil (sancocho y sopa)",
    "cantidad": "10 kg",
-   "comprado": false,
+   "comprado": true,
    "responsables": "",
-   "comprado_por": "",
-   "actualizado": ""
+   "comprado_por": "Carlos Vargas",
+   "actualizado": "2026-12-27T21:05:12.961Z"
   },
   {
    "id": "exito-31",
@@ -807,21 +807,21 @@
    "categoria": "Carnes y pollo",
    "producto": "Carne molida (bandeja paisa)",
    "cantidad": "3,5 kg",
-   "comprado": false,
+   "comprado": true,
    "responsables": "",
-   "comprado_por": "",
-   "actualizado": ""
+   "comprado_por": "Carlos Vargas",
+   "actualizado": "2026-12-27T21:10:23.310Z"
   },
   {
    "id": "exito-33",
    "super": "exito",
    "categoria": "Carnes y pollo",
    "producto": "Chicharrón / tocino carnudo (bandeja paisa)",
-   "cantidad": "4 kg",
-   "comprado": false,
+   "cantidad": "2.5 kg",
+   "comprado": true,
    "responsables": "",
-   "comprado_por": "",
-   "actualizado": ""
+   "comprado_por": "Carlos Vargas",
+   "actualizado": "2026-12-27T21:13:23.619Z"
   },
   {
    "id": "exito-34",
@@ -884,10 +884,10 @@
    "categoria": "Snacks y tardes",
    "producto": "Deditos de queso y pandebonos listos congelados (solo calentar)",
    "cantidad": "unos 66 deditos (29) y unos 52 pandebonos o pandeyucas (30): contar unidades por paquete",
-   "comprado": false,
+   "comprado": true,
    "responsables": "",
-   "comprado_por": "",
-   "actualizado": ""
+   "comprado_por": "Carlos Vargas",
+   "actualizado": "2026-12-27T21:33:11.013Z"
   },
   {
    "id": "ara_d1-03",
@@ -895,10 +895,10 @@
    "categoria": "Snacks y tardes",
    "producto": "Papas fritas de paquete (perros calientes del 1 de enero)",
    "cantidad": "4 paquetes grandes",
-   "comprado": false,
+   "comprado": true,
    "responsables": "",
-   "comprado_por": "",
-   "actualizado": ""
+   "comprado_por": "Carlos Vargas",
+   "actualizado": "2026-12-27T21:42:49.260Z"
   },
   {
    "id": "ara_d1-04",
@@ -906,10 +906,10 @@
    "categoria": "Snacks y tardes",
    "producto": "Papa ripio de paquete (mazorcada del 2 de enero)",
    "cantidad": "2 paquetes grandes",
-   "comprado": false,
+   "comprado": true,
    "responsables": "",
-   "comprado_por": "",
-   "actualizado": ""
+   "comprado_por": "Carlos Vargas",
+   "actualizado": "2026-12-27T21:43:45.079Z"
   },
   {
    "id": "ara_d1-05",
@@ -917,10 +917,10 @@
    "categoria": "Snacks y tardes",
    "producto": "Bocadillo veleño",
    "cantidad": "2 cajas",
-   "comprado": false,
+   "comprado": true,
    "responsables": "",
-   "comprado_por": "",
-   "actualizado": ""
+   "comprado_por": "Carlos Vargas",
+   "actualizado": "2026-12-27T21:46:08.988Z"
   },
   {
    "id": "ara_d1-06",
@@ -928,10 +928,10 @@
    "categoria": "Snacks y tardes",
    "producto": "Galletas y pasabocas surtidos",
    "cantidad": "6 paquetes",
-   "comprado": false,
+   "comprado": true,
    "responsables": "",
-   "comprado_por": "",
-   "actualizado": ""
+   "comprado_por": "Carlos Vargas",
+   "actualizado": "2026-12-27T22:11:44.265Z"
   },
   {
    "id": "ara_d1-07",
@@ -939,10 +939,10 @@
    "categoria": "Aseo y cocina",
    "producto": "Servilletas, papel scotch, papel aluminio y bolsas para basura",
    "cantidad": "2 paquetes de cada uno",
-   "comprado": false,
+   "comprado": true,
    "responsables": "",
    "comprado_por": "",
-   "actualizado": ""
+   "actualizado": "2026-12-27T22:11:17.282Z"
   },
   {
    "id": "ara_d1-08",
@@ -950,10 +950,10 @@
    "categoria": "Aseo y cocina",
    "producto": "Jabón lavaplatos y esponjas",
    "cantidad": "2 unidades de cada uno",
-   "comprado": false,
+   "comprado": true,
    "responsables": "",
    "comprado_por": "",
-   "actualizado": ""
+   "actualizado": "2026-12-27T22:12:44.773Z"
   },
   {
    "id": "ara_d1-09",
@@ -961,10 +961,10 @@
    "categoria": "Aseo y cocina",
    "producto": "Detergente y jabón de manos (baños y cocina)",
    "cantidad": "1 paquete de cada uno",
-   "comprado": false,
+   "comprado": true,
    "responsables": "",
-   "comprado_por": "",
-   "actualizado": ""
+   "comprado_por": "Nikolas Mitrosbaras",
+   "actualizado": "2026-12-27T22:13:46.887Z"
   },
   {
    "id": "exito-sin-alcohol",
@@ -972,10 +972,10 @@
    "categoria": "Bebidas",
    "producto": "Sidra sin alcohol o jugo de uva espumoso (brindis del niño y del tío que no toma)",
    "cantidad": "1 botella",
-   "comprado": false,
+   "comprado": true,
    "responsables": "",
    "comprado_por": "",
-   "actualizado": ""
+   "actualizado": "2026-12-27T22:51:11.946Z"
   },
   {
    "id": "c-mxcdag10sdoe",
@@ -983,10 +983,10 @@
    "categoria": "Carnes y pollo",
    "producto": "Salchichas rancheras desayunos",
    "cantidad": "2 paquetes",
-   "comprado": false,
+   "comprado": true,
    "responsables": "",
-   "comprado_por": "",
-   "actualizado": ""
+   "comprado_por": "Carlos Vargas",
+   "actualizado": "2026-12-27T21:16:07.380Z"
   },
   {
    "id": "c-mxcdevmmmga8",
@@ -994,10 +994,10 @@
    "categoria": "Despensa",
    "producto": "Cereal/ Froot loops- Chocapic",
    "cantidad": "2 cajas",
-   "comprado": false,
+   "comprado": true,
    "responsables": "",
-   "comprado_por": "",
-   "actualizado": ""
+   "comprado_por": "Carlos Vargas",
+   "actualizado": "2026-12-27T21:27:15.822Z"
   },
   {
    "id": "c-mxcgzklekh5w",
@@ -1005,10 +1005,10 @@
    "categoria": "Frutas y verduras",
    "producto": "Ají",
    "cantidad": "2 tarros",
-   "comprado": false,
+   "comprado": true,
    "responsables": "",
-   "comprado_por": "",
-   "actualizado": ""
+   "comprado_por": "Olga Sin",
+   "actualizado": "2026-12-27T22:40:02.268Z"
   },
   {
    "id": "c-mxch1uwyof9r",
@@ -1016,10 +1016,10 @@
    "categoria": "Frutas y verduras",
    "producto": "Brocoli",
    "cantidad": "1,5 kg",
-   "comprado": false,
+   "comprado": true,
    "responsables": "",
-   "comprado_por": "",
-   "actualizado": ""
+   "comprado_por": "Olga Sin",
+   "actualizado": "2026-12-27T22:33:03.345Z"
   },
   {
    "id": "c-mxch48lzqe5d",
@@ -1027,10 +1027,10 @@
    "categoria": "Frutas y verduras",
    "producto": "Coliflor",
    "cantidad": "1 kg (una cabeza grande)",
-   "comprado": false,
+   "comprado": true,
    "responsables": "",
-   "comprado_por": "",
-   "actualizado": ""
+   "comprado_por": "Olga Sin",
+   "actualizado": "2026-12-27T22:33:02.984Z"
   },
   {
    "id": "c-mxcj2vpb5cmk",
@@ -1038,10 +1038,10 @@
    "categoria": "Despensa",
    "producto": "Cafe instantaneo",
    "cantidad": "1 tarro",
-   "comprado": false,
+   "comprado": true,
    "responsables": "",
-   "comprado_por": "",
-   "actualizado": ""
+   "comprado_por": "Carlos Vargas",
+   "actualizado": "2026-12-27T21:24:30.723Z"
   },
   {
    "id": "c-mxcjvwy1zapt",
@@ -1049,10 +1049,10 @@
    "categoria": "Frutas y verduras",
    "producto": "Apio",
    "cantidad": "2 atado",
-   "comprado": false,
+   "comprado": true,
    "responsables": "",
-   "comprado_por": "",
-   "actualizado": ""
+   "comprado_por": "Olga Sin",
+   "actualizado": "2026-12-27T22:33:01.579Z"
   },
   {
    "id": "c-mxcjwzgek2oz",
@@ -1060,10 +1060,10 @@
    "categoria": "Frutas y verduras",
    "producto": "Pimenton",
    "cantidad": "6 unidades",
-   "comprado": false,
+   "comprado": true,
    "responsables": "",
-   "comprado_por": "",
-   "actualizado": ""
+   "comprado_por": "Olga Sin",
+   "actualizado": "2026-12-27T22:26:33.398Z"
   },
   {
    "id": "c-mxck3jvg11pn",
@@ -1071,10 +1071,10 @@
    "categoria": "Frutas y verduras",
    "producto": "Gengibre",
    "cantidad": "1 raiz",
-   "comprado": false,
+   "comprado": true,
    "responsables": "",
-   "comprado_por": "",
-   "actualizado": ""
+   "comprado_por": "Olga Sin",
+   "actualizado": "2026-12-27T22:37:24.847Z"
   },
   {
    "id": "c-mxck4hp5i88h",
@@ -1082,10 +1082,10 @@
    "categoria": "Despensa",
    "producto": "Leche de coco",
    "cantidad": "3 latas",
-   "comprado": false,
+   "comprado": true,
    "responsables": "",
    "comprado_por": "",
-   "actualizado": ""
+   "actualizado": "2026-12-27T22:02:46.445Z"
   },
   {
    "id": "c-mxckkpowugly",
@@ -1093,10 +1093,10 @@
    "categoria": "Despensa",
    "producto": "Suero costeño",
    "cantidad": "1 tarro",
-   "comprado": false,
+   "comprado": true,
    "responsables": "",
    "comprado_por": "",
-   "actualizado": ""
+   "actualizado": "2026-12-27T22:04:57.052Z"
   },
   {
    "id": "c-mxckmp3z3kys",
@@ -1104,10 +1104,10 @@
    "categoria": "Despensa",
    "producto": "Aceite de oliva",
    "cantidad": "1 botella",
-   "comprado": false,
+   "comprado": true,
    "responsables": "",
-   "comprado_por": "",
-   "actualizado": ""
+   "comprado_por": "Nikolas Mitrosbaras",
+   "actualizado": "2026-12-27T21:40:32.379Z"
   },
   {
    "id": "c-mxckmymj9331",
@@ -1115,10 +1115,10 @@
    "categoria": "Despensa",
    "producto": "Aceite balsámico",
    "cantidad": "1 tarro",
-   "comprado": false,
+   "comprado": true,
    "responsables": "",
-   "comprado_por": "",
-   "actualizado": ""
+   "comprado_por": "Nikolas Mitrosbaras",
+   "actualizado": "2026-12-27T21:47:16.106Z"
   },
   {
    "id": "c-mxckoewmv44x",
@@ -1137,10 +1137,10 @@
    "categoria": "Despensa",
    "producto": "Salsa de piña para los perros",
    "cantidad": "1 frasco",
-   "comprado": false,
+   "comprado": true,
    "responsables": "",
-   "comprado_por": "",
-   "actualizado": ""
+   "comprado_por": "Carlos Vargas",
+   "actualizado": "2026-12-27T21:26:58.847Z"
   },
   {
    "id": "c-mxckpvu6046b",
@@ -1159,10 +1159,10 @@
    "categoria": "Despensa",
    "producto": "Arequipe",
    "cantidad": "2 tarros",
-   "comprado": false,
+   "comprado": true,
    "responsables": "",
-   "comprado_por": "",
-   "actualizado": ""
+   "comprado_por": "Carlos Vargas",
+   "actualizado": "2026-12-27T21:54:14.432Z"
   },
   {
    "id": "c-mxckqyta8tg0",
@@ -1181,10 +1181,10 @@
    "categoria": "Despensa",
    "producto": "Salsa/mermalada de mora",
    "cantidad": "1 bolsita",
-   "comprado": false,
+   "comprado": true,
    "responsables": "",
-   "comprado_por": "",
-   "actualizado": ""
+   "comprado_por": "Carlos Vargas",
+   "actualizado": "2026-12-27T21:52:56.488Z"
   },
   {
    "id": "c-mxcks12ourv0",
@@ -1192,10 +1192,10 @@
    "categoria": "Despensa",
    "producto": "Helado vainilla, chocolate.",
    "cantidad": "4 litros",
-   "comprado": false,
+   "comprado": true,
    "responsables": "",
-   "comprado_por": "",
-   "actualizado": ""
+   "comprado_por": "Nikolas Mitrosbaras",
+   "actualizado": "2026-12-27T22:08:09.921Z"
   },
   {
    "id": "c-mxckuplq6i8d",
@@ -1203,10 +1203,10 @@
    "categoria": "Despensa",
    "producto": "Papel higiénico",
    "cantidad": "30 rollos (además de la dotación inicial de la finca)",
-   "comprado": false,
+   "comprado": true,
    "responsables": "",
-   "comprado_por": "",
-   "actualizado": ""
+   "comprado_por": "Nikolas Mitrosbaras",
+   "actualizado": "2026-12-27T22:11:03.847Z"
   },
   {
    "id": "c-mxckyod3o1qe",
@@ -1214,10 +1214,10 @@
    "categoria": "Carnes y pollo",
    "producto": "Pechuga de Pollo entera (arroz con pollo y tacos desmechados)",
    "cantidad": "7 kg",
-   "comprado": false,
+   "comprado": true,
    "responsables": "",
-   "comprado_por": "",
-   "actualizado": ""
+   "comprado_por": "Nikolas Mitrosbaras",
+   "actualizado": "2026-12-27T21:17:46.713Z"
   },
   {
    "id": "c-mxcl2dmxhm1c",
@@ -1236,10 +1236,10 @@
    "categoria": "Despensa",
    "producto": "Pan de hamburguesa",
    "cantidad": "24 unidades",
-   "comprado": false,
+   "comprado": true,
    "responsables": "",
    "comprado_por": "",
-   "actualizado": ""
+   "actualizado": "2026-12-27T22:53:03.225Z"
   },
   {
    "id": "c-mxcl8ayuh7uw",
@@ -1247,10 +1247,10 @@
    "categoria": "Snacks y tardes",
    "producto": "Papas fritas precocidas para hamburguesas",
    "cantidad": "3 kg",
-   "comprado": false,
+   "comprado": true,
    "responsables": "",
-   "comprado_por": "",
-   "actualizado": ""
+   "comprado_por": "Carlos Vargas",
+   "actualizado": "2026-12-27T21:31:38.251Z"
   },
   {
    "id": "c-mxclb77v7eaf",
@@ -1269,10 +1269,10 @@
    "categoria": "Despensa",
    "producto": "Salsa Soya",
    "cantidad": "2 tarros",
-   "comprado": false,
+   "comprado": true,
    "responsables": "",
-   "comprado_por": "",
-   "actualizado": ""
+   "comprado_por": "Nikolas Mitrosbaras",
+   "actualizado": "2026-12-27T21:54:50.940Z"
   },
   {
    "id": "c-mxcld3wlko2c",
@@ -1280,10 +1280,10 @@
    "categoria": "Despensa",
    "producto": "Salsa de ciruelas listas",
    "cantidad": "2 tarros",
-   "comprado": false,
+   "comprado": true,
    "responsables": "",
-   "comprado_por": "",
-   "actualizado": ""
+   "comprado_por": "Carlos Vargas",
+   "actualizado": "2026-12-27T22:06:13.324Z"
   },
   {
    "id": "c-mxclds5l8nmv",
@@ -1291,10 +1291,10 @@
    "categoria": "Frutas y verduras",
    "producto": "Champiñones",
    "cantidad": "2 bandejas",
-   "comprado": false,
+   "comprado": true,
    "responsables": "",
-   "comprado_por": "",
-   "actualizado": ""
+   "comprado_por": "Olga Sin",
+   "actualizado": "2026-12-27T22:37:27.172Z"
   },
   {
    "id": "c-mxclf39v03sl",
@@ -1302,10 +1302,10 @@
    "categoria": "Despensa",
    "producto": "Torta negra de navidad",
    "cantidad": "1 torta grande",
-   "comprado": false,
+   "comprado": true,
    "responsables": "",
-   "comprado_por": "",
-   "actualizado": ""
+   "comprado_por": "Nikolas Mitrosbaras",
+   "actualizado": "2026-12-27T22:04:32.295Z"
   },
   {
    "id": "c-mxclj1id0q8m",
@@ -1313,10 +1313,10 @@
    "categoria": "Despensa",
    "producto": "Fideos",
    "cantidad": "1 bolsa",
-   "comprado": false,
+   "comprado": true,
    "responsables": "",
-   "comprado_por": "",
-   "actualizado": ""
+   "comprado_por": "Nikolas Mitrosbaras",
+   "actualizado": "2026-12-27T21:55:36.266Z"
   },
   {
    "id": "c-mxclmxgyieo1",
@@ -1324,10 +1324,10 @@
    "categoria": "Despensa",
    "producto": "Cerveza para adobar",
    "cantidad": "1 six pack",
-   "comprado": false,
+   "comprado": true,
    "responsables": "",
-   "comprado_por": "",
-   "actualizado": ""
+   "comprado_por": "Nikolas Mitrosbaras",
+   "actualizado": "2026-12-27T22:00:01.078Z"
   },
   {
    "id": "c-mxclx857is8u",
@@ -1335,10 +1335,10 @@
    "categoria": "Despensa",
    "producto": "Sobres de Clight (limon y demás)",
    "cantidad": "1 caja",
-   "comprado": false,
+   "comprado": true,
    "responsables": "",
-   "comprado_por": "",
-   "actualizado": ""
+   "comprado_por": "Nikolas Mitrosbaras",
+   "actualizado": "2026-12-27T21:56:35.935Z"
   },
   {
    "id": "exito-costilla",
@@ -1346,10 +1346,10 @@
    "categoria": "Carnes y pollo",
    "producto": "Costilla de res (sancocho del 28 de diciembre)",
    "cantidad": "2 kg",
-   "comprado": false,
+   "comprado": true,
    "responsables": "",
-   "comprado_por": "",
-   "actualizado": ""
+   "comprado_por": "Nikolas Mitrosbaras",
+   "actualizado": "2026-12-27T21:17:47.716Z"
   },
   {
    "id": "ara_d1-vegetales",
@@ -1357,10 +1357,10 @@
    "categoria": "Aseo y cocina",
    "producto": "Líquido para limpiar y desinfectar frutas y verduras",
    "cantidad": "1 frasco grande",
-   "comprado": false,
+   "comprado": true,
    "responsables": "",
-   "comprado_por": "",
-   "actualizado": ""
+   "comprado_por": "Carlos Vargas",
+   "actualizado": "2026-12-27T22:12:00.063Z"
   },
   {
    "id": "otro-hielo",
@@ -1372,6 +1372,17 @@
    "responsables": "Nikolas Mitrosbaras, Virginia Vargas, Mariela Vargas, Carlos Vargas, Silvia Borda, Costantino Mitrosbaras",
    "comprado_por": "",
    "actualizado": ""
+  },
+  {
+   "id": "c-my6dtf6obg3p",
+   "super": "exito",
+   "categoria": "Despensa",
+   "producto": "Vinagre blanco",
+   "cantidad": "1 tarro",
+   "comprado": true,
+   "responsables": "",
+   "comprado_por": "Nikolas Mitrosbaras",
+   "actualizado": "2026-12-27T21:52:30.921Z"
   }
  ],
  "Supermercados": [
@@ -2039,7 +2050,7 @@
   },
   {
    "id": "tanda1:exito-33",
-   "valor": "4 kg (bandeja del 30)"
+   "valor": "2.5 kg (bandeja del 30)"
   },
   {
    "id": "tanda2:exito-34",
@@ -2295,6 +2306,30 @@
   },
   {
    "id": "tanda2:exito-14",
+   "valor": ""
+  },
+  {
+   "id": "tanda2:exito-33",
+   "valor": ""
+  },
+  {
+   "id": "tanda2:exito-12",
+   "valor": ""
+  },
+  {
+   "id": "tanda1:c-my6dtf6obg3p",
+   "valor": "1 tarro"
+  },
+  {
+   "id": "tanda2:c-my6dtf6obg3p",
+   "valor": ""
+  },
+  {
+   "id": "hecho2:c-my6dtf6obg3p",
+   "valor": ""
+  },
+  {
+   "id": "hecho2:mercar-02",
    "valor": ""
   }
  ]
