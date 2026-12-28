@@ -367,10 +367,10 @@
    "categoria": "Frutas y verduras",
    "producto": "Maíz tierno desgranado (mazorcada del 2 de enero y para huevos al desayuno)",
    "cantidad": "2,5 kg",
-   "comprado": false,
+   "comprado": true,
    "responsables": "",
-   "comprado_por": "",
-   "actualizado": ""
+   "comprado_por": "Olga Sin",
+   "actualizado": "2026-12-28T17:29:21.550Z"
   },
   {
    "id": "mercar-08",
