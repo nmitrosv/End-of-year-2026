@@ -355,7 +355,7 @@
    "super": "mercar",
    "categoria": "Frutas y verduras",
    "producto": "Mazorca tierna (sancocho y asado)",
-   "cantidad": "22 unidades",
+   "cantidad": "11 unidades",
    "comprado": true,
    "responsables": "Silvia Borda",
    "comprado_por": "Olga Sin",
@@ -412,7 +412,7 @@
    "producto": "Tomate chonto (hogao, pericos, ensaladas)",
    "cantidad": "8 kg",
    "comprado": true,
-   "responsables": "",
+   "responsables": "Mariela Vargas",
    "comprado_por": "Olga Sin",
    "actualizado": "2026-12-27T22:21:02.129Z"
   },
@@ -488,10 +488,10 @@
    "categoria": "Lácteos y huevos",
    "producto": "Huevos (7 desayunos x 23 pers. x 2 + extras de bandeja y calentado)",
    "cantidad": "11 cubetas de 30",
-   "comprado": true,
-   "responsables": "",
+   "comprado": false,
+   "responsables": "Mariela Vargas",
    "comprado_por": "",
-   "actualizado": "2026-12-27T21:56:22.478Z"
+   "actualizado": ""
   },
   {
    "id": "exito-02",
@@ -501,8 +501,8 @@
    "cantidad": "9 kg",
    "comprado": true,
    "responsables": "",
-   "comprado_por": "",
-   "actualizado": "2026-12-27T21:25:52.752Z"
+   "comprado_por": "Olga Sin",
+   "actualizado": "2026-12-30T14:01:19.753Z"
   },
   {
    "id": "exito-03",
@@ -511,9 +511,9 @@
    "producto": "Leche deslactosada (natilla, chocolate, café)",
    "cantidad": "20 litros",
    "comprado": true,
-   "responsables": "",
-   "comprado_por": "",
-   "actualizado": "2026-12-27T21:41:31.247Z"
+   "responsables": "Mariela Vargas",
+   "comprado_por": "Olga Sin",
+   "actualizado": "2026-12-30T14:01:21.695Z"
   },
   {
    "id": "exito-04",
@@ -543,10 +543,10 @@
    "categoria": "Granos y despensa",
    "producto": "Fríjol cargamanto (bandeja paisa y calentado)",
    "cantidad": "3,5 kg",
-   "comprado": false,
+   "comprado": true,
    "responsables": "",
-   "comprado_por": "",
-   "actualizado": ""
+   "comprado_por": "Olga Sin",
+   "actualizado": "2026-12-30T14:01:24.751Z"
   },
   {
    "id": "exito-09",
@@ -687,7 +687,7 @@
    "producto": "Arepas listas empacadas (solo calentar)",
    "cantidad": "35 paquetes de 5 (unas 175 arepas)",
    "comprado": true,
-   "responsables": "",
+   "responsables": "Mariela Vargas",
    "comprado_por": "",
    "actualizado": "2026-12-27T21:17:58.147Z"
   },
@@ -696,9 +696,9 @@
    "super": "exito",
    "categoria": "Carnes y pollo",
    "producto": "Salchichas para perros calientes (cena del 1 de enero)",
-   "cantidad": "25 unidades",
+   "cantidad": "25 para perros grandes o 50 para perros medianos",
    "comprado": false,
-   "responsables": "",
+   "responsables": "Mariela Vargas",
    "comprado_por": "",
    "actualizado": ""
   },
@@ -940,7 +940,7 @@
    "producto": "Servilletas, papel scotch, papel aluminio y bolsas para basura",
    "cantidad": "2 paquetes de cada uno",
    "comprado": true,
-   "responsables": "",
+   "responsables": "Mariela Vargas",
    "comprado_por": "",
    "actualizado": "2026-12-27T22:11:17.282Z"
   },
@@ -1383,6 +1383,39 @@
    "responsables": "",
    "comprado_por": "Nikolas Mitrosbaras",
    "actualizado": "2026-12-27T21:52:30.921Z"
+  },
+  {
+   "id": "c-mya7zazx25ze",
+   "super": "exito",
+   "categoria": "Despensa",
+   "producto": "Mayonesa mediana para los perros",
+   "cantidad": "",
+   "comprado": false,
+   "responsables": "Mariela Vargas",
+   "comprado_por": "",
+   "actualizado": ""
+  },
+  {
+   "id": "c-mya8bszs6of1",
+   "super": "ara_d1",
+   "categoria": "Despensa",
+   "producto": "Jabón de loza",
+   "cantidad": "",
+   "comprado": false,
+   "responsables": "",
+   "comprado_por": "",
+   "actualizado": ""
+  },
+  {
+   "id": "c-myacb4zyuqpn",
+   "super": "mercar",
+   "categoria": "Frutas y verduras",
+   "producto": "Papá Sabanera o R 12",
+   "cantidad": "3,5 kg (ensalada de papa del 31)",
+   "comprado": false,
+   "responsables": "Mariela Vargas",
+   "comprado_por": "",
+   "actualizado": ""
   }
  ],
  "Supermercados": [
@@ -1834,7 +1867,7 @@
   },
   {
    "id": "tanda2:mercar-03",
-   "valor": "3,5 kg (ensalada de papa del 31)"
+   "valor": ""
   },
   {
    "id": "tanda2:mercar-04",
@@ -1850,7 +1883,7 @@
   },
   {
    "id": "tanda2:mercar-06",
-   "valor": "14 (parrillada del 2)"
+   "valor": "3 (parrillada del 2)"
   },
   {
    "id": "tanda1:mercar-07",
@@ -1890,7 +1923,7 @@
   },
   {
    "id": "tanda2:mercar-11",
-   "valor": "4 kg"
+   "valor": "3 kg"
   },
   {
    "id": "tanda1:mercar-12",
@@ -1970,7 +2003,7 @@
   },
   {
    "id": "tanda2:exito-01",
-   "valor": "5 cubetas de 30"
+   "valor": "130 huevos"
   },
   {
    "id": "tanda1:exito-02",
@@ -1986,7 +2019,7 @@
   },
   {
    "id": "tanda2:exito-03",
-   "valor": "11 litros (incluye la natilla del 31)"
+   "valor": "3 deslactosada y 3 de entera"
   },
   {
    "id": "tanda1:exito-04",
@@ -2082,7 +2115,7 @@
   },
   {
    "id": "tanda2:c-mxckyod3o1qe",
-   "valor": "3,5 kg (arroz con pollo del 1)"
+   "valor": "4 pechugas 3,5 kg (arroz con pollo del 1)"
   },
   {
    "id": "tanda1:c-mxcl2dmxhm1c",
@@ -2102,7 +2135,7 @@
   },
   {
    "id": "tanda2:ara_d1-01",
-   "valor": "unas 66 mini (snack del 31): contar unidades por paquete"
+   "valor": ""
   },
   {
    "id": "tanda1:ara_d1-02",
@@ -2134,7 +2167,7 @@
   },
   {
    "id": "tanda1:exito-10",
-   "valor": "4 paquetes de 500 g"
+   "valor": "1 paquetes de 500 g"
   },
   {
    "id": "tanda1:exito-11",
@@ -2262,7 +2295,7 @@
   },
   {
    "id": "tanda1:c-mxckqyta8tg0",
-   "valor": "50 unidades"
+   "valor": ""
   },
   {
    "id": "tanda1:c-mxckrkin55xa",
@@ -2330,6 +2363,106 @@
   },
   {
    "id": "hecho2:mercar-02",
+   "valor": "si | Olga Sin | 2026-12-30T13:39:02.095Z"
+  },
+  {
+   "id": "hecho2:mercar-01",
+   "valor": ""
+  },
+  {
+   "id": "hecho2:exito-35",
+   "valor": ""
+  },
+  {
+   "id": "tanda1:exito-34",
+   "valor": ""
+  },
+  {
+   "id": "hecho2:mercar-07",
+   "valor": "si | Olga Sin | 2026-12-30T13:47:34.308Z"
+  },
+  {
+   "id": "hecho2:c-mxcjwzgek2oz",
+   "valor": "si | Olga Sin | 2026-12-30T13:56:49.129Z"
+  },
+  {
+   "id": "hecho2:exito-01",
+   "valor": ""
+  },
+  {
+   "id": "hecho2:exito-21",
+   "valor": ""
+  },
+  {
+   "id": "hecho2:exito-22",
+   "valor": ""
+  },
+  {
+   "id": "tanda1:exito-22",
+   "valor": ""
+  },
+  {
+   "id": "tanda1:c-mya7zazx25ze",
+   "valor": ""
+  },
+  {
+   "id": "tanda2:c-mya7zazx25ze",
+   "valor": "Mayonesa mediana"
+  },
+  {
+   "id": "hecho2:c-mya7zazx25ze",
+   "valor": ""
+  },
+  {
+   "id": "tanda2:ara_d1-07",
+   "valor": "2 paquetes de cada uno"
+  },
+  {
+   "id": "tanda2:exito-10",
+   "valor": "2 paquetes"
+  },
+  {
+   "id": "hecho2:exito-10",
+   "valor": ""
+  },
+  {
+   "id": "hecho2:exito-36",
+   "valor": ""
+  },
+  {
+   "id": "tanda1:c-mya8bszs6of1",
+   "valor": ""
+  },
+  {
+   "id": "tanda2:c-mya8bszs6of1",
+   "valor": ""
+  },
+  {
+   "id": "hecho2:c-mya8bszs6of1",
+   "valor": ""
+  },
+  {
+   "id": "tanda2:c-mxckqyta8tg0",
+   "valor": "50 unidades"
+  },
+  {
+   "id": "hecho2:mercar-08",
+   "valor": "si | Mariela Vargas | 2026-12-30T14:41:04.045Z"
+  },
+  {
+   "id": "hecho2:c-mxckqyta8tg0",
+   "valor": "si |  | 2026-12-30T16:00:47.557Z"
+  },
+  {
+   "id": "tanda1:c-myacb4zyuqpn",
+   "valor": ""
+  },
+  {
+   "id": "tanda2:c-myacb4zyuqpn",
+   "valor": "3,5 kg (ensalada de papa del 31)"
+  },
+  {
+   "id": "hecho2:c-myacb4zyuqpn",
    "valor": ""
   }
  ]
